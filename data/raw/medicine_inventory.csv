@@ -1,0 +1,501 @@
+medicine_id,medicine_name,category,quantity_available,unit_price,reorder_level,supplier
+1,Azithromycin,Pain Relief,419,407.08,51,Supplier_8
+2,Cetirizine,Antihistamine,338,22.44,40,Supplier_10
+3,Metformin,Diabetes,259,388.39,87,Supplier_1
+4,Vitamin C,Diabetes,285,351.0,64,Supplier_10
+5,Omeprazole,Antihistamine,152,359.24,24,Supplier_5
+6,Paracetamol,Gastrointestinal,186,464.83,81,Supplier_3
+7,Cetirizine,Cardiovascular,248,35.3,30,Supplier_7
+8,Pantoprazole,Antihistamine,329,330.75,53,Supplier_9
+9,Cetirizine,Vitamin,438,94.76,85,Supplier_4
+10,Vitamin C,Cardiovascular,220,389.43,55,Supplier_4
+11,Cetirizine,Pain Relief,396,271.41,25,Supplier_8
+12,Pantoprazole,Vitamin,79,274.47,65,Supplier_3
+13,Azithromycin,Pain Relief,111,77.96,37,Supplier_2
+14,Losartan,Pain Relief,40,278.13,22,Supplier_2
+15,Losartan,Pain Relief,193,348.79,33,Supplier_1
+16,Azithromycin,Vitamin,178,181.89,80,Supplier_6
+17,Pantoprazole,Vitamin,234,199.23,78,Supplier_1
+18,Metformin,Antibiotic,420,219.61,88,Supplier_4
+19,Cetirizine,Gastrointestinal,106,444.15,87,Supplier_6
+20,Metformin,Antibiotic,77,77.82,31,Supplier_8
+21,Amoxicillin,Pain Relief,444,135.42,39,Supplier_4
+22,Azithromycin,Antibiotic,364,415.9,52,Supplier_1
+23,Cetirizine,Cardiovascular,495,65.8,41,Supplier_9
+24,Azithromycin,Diabetes,110,414.43,38,Supplier_1
+25,Losartan,Cardiovascular,282,444.51,31,Supplier_6
+26,Amlodipine,Pain Relief,92,213.88,20,Supplier_3
+27,Omeprazole,Diabetes,180,150.08,76,Supplier_8
+28,Paracetamol,Pain Relief,60,436.56,62,Supplier_5
+29,Omeprazole,Gastrointestinal,389,439.02,38,Supplier_8
+30,Paracetamol,Vitamin,198,81.8,29,Supplier_7
+31,Vitamin C,Gastrointestinal,418,121.21,29,Supplier_5
+32,Cetirizine,Gastrointestinal,115,75.01,66,Supplier_1
+33,Amoxicillin,Diabetes,462,31.81,23,Supplier_6
+34,Omeprazole,Pain Relief,21,390.44,65,Supplier_3
+35,Amlodipine,Cardiovascular,404,211.56,40,Supplier_5
+36,Cetirizine,Antibiotic,67,95.94,32,Supplier_3
+37,Amlodipine,Vitamin,104,366.9,86,Supplier_3
+38,Vitamin C,Gastrointestinal,218,275.67,68,Supplier_2
+39,Azithromycin,Pain Relief,100,19.24,20,Supplier_9
+40,Amlodipine,Gastrointestinal,227,140.61,63,Supplier_5
+41,Amlodipine,Gastrointestinal,25,452.99,48,Supplier_4
+42,Azithromycin,Gastrointestinal,42,267.49,39,Supplier_7
+43,Atorvastatin,Antibiotic,414,413.3,93,Supplier_10
+44,Omeprazole,Vitamin,7,130.39,83,Supplier_3
+45,Amlodipine,Cardiovascular,493,144.59,81,Supplier_9
+46,Paracetamol,Antibiotic,452,457.24,36,Supplier_1
+47,Paracetamol,Antibiotic,279,64.16,100,Supplier_4
+48,Losartan,Pain Relief,14,161.26,99,Supplier_2
+49,Paracetamol,Gastrointestinal,79,316.06,36,Supplier_1
+50,Paracetamol,Antibiotic,384,264.11,30,Supplier_1
+51,Amlodipine,Gastrointestinal,236,129.71,49,Supplier_6
+52,Amoxicillin,Gastrointestinal,321,28.9,99,Supplier_8
+53,Azithromycin,Diabetes,228,380.13,91,Supplier_4
+54,Cetirizine,Gastrointestinal,169,299.44,100,Supplier_9
+55,Pantoprazole,Antibiotic,287,473.27,24,Supplier_4
+56,Paracetamol,Gastrointestinal,421,366.89,60,Supplier_6
+57,Pantoprazole,Antibiotic,388,312.15,29,Supplier_10
+58,Atorvastatin,Cardiovascular,248,259.17,77,Supplier_8
+59,Cetirizine,Cardiovascular,300,384.93,24,Supplier_3
+60,Paracetamol,Antibiotic,269,312.06,55,Supplier_1
+61,Cetirizine,Pain Relief,228,368.1,95,Supplier_10
+62,Amoxicillin,Pain Relief,350,288.56,99,Supplier_6
+63,Ibuprofen,Antihistamine,254,330.52,85,Supplier_1
+64,Ibuprofen,Cardiovascular,232,227.43,74,Supplier_4
+65,Amlodipine,Cardiovascular,190,175.28,80,Supplier_6
+66,Paracetamol,Pain Relief,240,195.45,90,Supplier_3
+67,Amoxicillin,Antihistamine,292,432.95,21,Supplier_8
+68,Atorvastatin,Gastrointestinal,490,272.13,29,Supplier_8
+69,Atorvastatin,Pain Relief,139,236.12,54,Supplier_7
+70,Amoxicillin,Diabetes,239,122.69,29,Supplier_1
+71,Amlodipine,Vitamin,301,493.8,89,Supplier_9
+72,Vitamin C,Pain Relief,291,196.92,67,Supplier_10
+73,Ibuprofen,Antihistamine,40,153.98,89,Supplier_2
+74,Pantoprazole,Pain Relief,31,22.2,80,Supplier_7
+75,Azithromycin,Vitamin,261,327.04,76,Supplier_5
+76,Atorvastatin,Pain Relief,276,247.96,59,Supplier_5
+77,Cetirizine,Pain Relief,47,213.96,77,Supplier_5
+78,Amoxicillin,Antihistamine,433,59.07,79,Supplier_8
+79,Ibuprofen,Cardiovascular,343,459.41,91,Supplier_9
+80,Amoxicillin,Vitamin,443,267.76,27,Supplier_4
+81,Ibuprofen,Cardiovascular,371,425.61,31,Supplier_9
+82,Cetirizine,Gastrointestinal,335,380.57,72,Supplier_2
+83,Losartan,Antihistamine,378,191.97,56,Supplier_3
+84,Azithromycin,Gastrointestinal,319,283.97,49,Supplier_1
+85,Ibuprofen,Diabetes,451,269.07,79,Supplier_7
+86,Paracetamol,Antibiotic,406,356.32,59,Supplier_10
+87,Azithromycin,Cardiovascular,19,90.11,54,Supplier_2
+88,Atorvastatin,Antibiotic,41,496.83,37,Supplier_10
+89,Losartan,Pain Relief,212,368.42,36,Supplier_7
+90,Metformin,Cardiovascular,467,185.47,85,Supplier_10
+91,Azithromycin,Diabetes,493,125.45,58,Supplier_7
+92,Pantoprazole,Vitamin,478,306.48,23,Supplier_9
+93,Amlodipine,Antihistamine,139,117.82,46,Supplier_3
+94,Azithromycin,Antihistamine,108,143.38,78,Supplier_9
+95,Cetirizine,Antihistamine,179,122.02,60,Supplier_1
+96,Pantoprazole,Cardiovascular,266,388.58,97,Supplier_10
+97,Pantoprazole,Antibiotic,72,446.4,46,Supplier_4
+98,Azithromycin,Vitamin,154,51.76,66,Supplier_6
+99,Amoxicillin,Antihistamine,405,146.25,53,Supplier_1
+100,Amlodipine,Vitamin,442,69.85,95,Supplier_7
+101,Azithromycin,Cardiovascular,448,432.26,56,Supplier_8
+102,Omeprazole,Cardiovascular,235,317.27,43,Supplier_7
+103,Ibuprofen,Antibiotic,159,290.57,36,Supplier_3
+104,Pantoprazole,Cardiovascular,429,341.3,90,Supplier_7
+105,Omeprazole,Antihistamine,328,363.92,31,Supplier_3
+106,Cetirizine,Pain Relief,118,289.73,30,Supplier_8
+107,Amoxicillin,Vitamin,72,11.05,89,Supplier_8
+108,Pantoprazole,Diabetes,239,182.04,72,Supplier_1
+109,Metformin,Antihistamine,269,216.98,54,Supplier_5
+110,Losartan,Cardiovascular,426,451.28,44,Supplier_9
+111,Azithromycin,Vitamin,345,243.43,72,Supplier_7
+112,Metformin,Vitamin,460,61.43,57,Supplier_10
+113,Paracetamol,Vitamin,215,467.85,54,Supplier_8
+114,Amoxicillin,Vitamin,296,482.51,51,Supplier_3
+115,Cetirizine,Pain Relief,234,476.87,52,Supplier_4
+116,Omeprazole,Antibiotic,212,84.93,46,Supplier_6
+117,Atorvastatin,Cardiovascular,376,296.27,77,Supplier_10
+118,Vitamin C,Cardiovascular,312,205.44,41,Supplier_5
+119,Vitamin C,Pain Relief,111,219.18,84,Supplier_7
+120,Amlodipine,Antihistamine,27,132.23,57,Supplier_3
+121,Atorvastatin,Pain Relief,150,365.73,57,Supplier_7
+122,Amlodipine,Cardiovascular,328,236.63,39,Supplier_5
+123,Metformin,Cardiovascular,75,163.47,52,Supplier_4
+124,Pantoprazole,Diabetes,99,396.69,83,Supplier_5
+125,Atorvastatin,Vitamin,132,267.87,94,Supplier_1
+126,Metformin,Pain Relief,226,438.34,94,Supplier_3
+127,Ibuprofen,Antihistamine,109,281.24,81,Supplier_10
+128,Ibuprofen,Antihistamine,440,228.97,21,Supplier_9
+129,Vitamin C,Pain Relief,99,95.2,68,Supplier_7
+130,Amoxicillin,Cardiovascular,219,254.72,43,Supplier_7
+131,Azithromycin,Diabetes,454,281.86,62,Supplier_4
+132,Amoxicillin,Antihistamine,235,260.83,38,Supplier_2
+133,Amoxicillin,Cardiovascular,304,281.24,85,Supplier_5
+134,Pantoprazole,Gastrointestinal,345,199.64,86,Supplier_5
+135,Pantoprazole,Diabetes,376,140.66,98,Supplier_8
+136,Losartan,Pain Relief,8,8.63,29,Supplier_4
+137,Atorvastatin,Antihistamine,441,359.99,44,Supplier_4
+138,Metformin,Cardiovascular,482,53.68,25,Supplier_9
+139,Paracetamol,Antibiotic,274,122.83,43,Supplier_4
+140,Amoxicillin,Diabetes,70,245.24,57,Supplier_2
+141,Omeprazole,Gastrointestinal,209,425.7,74,Supplier_2
+142,Paracetamol,Cardiovascular,227,444.87,36,Supplier_6
+143,Omeprazole,Vitamin,193,485.16,75,Supplier_4
+144,Losartan,Pain Relief,67,449.41,97,Supplier_5
+145,Metformin,Antibiotic,148,324.34,47,Supplier_10
+146,Azithromycin,Antihistamine,381,434.05,90,Supplier_9
+147,Paracetamol,Cardiovascular,368,80.37,55,Supplier_10
+148,Vitamin C,Antibiotic,191,217.62,86,Supplier_8
+149,Azithromycin,Antibiotic,406,361.98,46,Supplier_4
+150,Cetirizine,Antibiotic,172,219.99,21,Supplier_4
+151,Amoxicillin,Pain Relief,69,279.53,60,Supplier_4
+152,Losartan,Antihistamine,199,175.25,41,Supplier_1
+153,Amlodipine,Antihistamine,400,184.92,46,Supplier_2
+154,Paracetamol,Gastrointestinal,241,139.65,51,Supplier_4
+155,Pantoprazole,Vitamin,435,456.28,74,Supplier_4
+156,Atorvastatin,Antibiotic,20,283.11,62,Supplier_10
+157,Paracetamol,Gastrointestinal,359,185.25,36,Supplier_3
+158,Azithromycin,Pain Relief,384,81.46,49,Supplier_10
+159,Pantoprazole,Pain Relief,488,341.31,25,Supplier_9
+160,Vitamin C,Gastrointestinal,445,255.85,44,Supplier_2
+161,Losartan,Vitamin,342,70.77,86,Supplier_9
+162,Losartan,Antihistamine,387,248.78,67,Supplier_10
+163,Amoxicillin,Antihistamine,17,254.6,50,Supplier_5
+164,Vitamin C,Cardiovascular,235,231.18,41,Supplier_9
+165,Azithromycin,Vitamin,19,87.48,35,Supplier_8
+166,Paracetamol,Diabetes,179,347.81,36,Supplier_8
+167,Amlodipine,Diabetes,57,223.19,74,Supplier_10
+168,Omeprazole,Vitamin,274,244.66,26,Supplier_4
+169,Cetirizine,Antibiotic,186,30.21,47,Supplier_2
+170,Vitamin C,Pain Relief,411,405.96,89,Supplier_5
+171,Omeprazole,Vitamin,221,325.17,47,Supplier_9
+172,Losartan,Antihistamine,119,357.58,83,Supplier_2
+173,Amlodipine,Antibiotic,414,64.04,84,Supplier_4
+174,Metformin,Antibiotic,338,143.71,74,Supplier_9
+175,Metformin,Vitamin,123,134.04,66,Supplier_10
+176,Vitamin C,Pain Relief,471,343.36,86,Supplier_8
+177,Paracetamol,Gastrointestinal,466,110.46,53,Supplier_10
+178,Metformin,Cardiovascular,138,461.99,25,Supplier_10
+179,Azithromycin,Diabetes,11,348.18,34,Supplier_8
+180,Omeprazole,Diabetes,448,298.58,57,Supplier_8
+181,Azithromycin,Antihistamine,142,495.33,52,Supplier_9
+182,Amlodipine,Vitamin,17,56.69,67,Supplier_8
+183,Cetirizine,Pain Relief,309,254.06,90,Supplier_6
+184,Paracetamol,Antibiotic,329,33.29,86,Supplier_2
+185,Ibuprofen,Diabetes,281,257.46,20,Supplier_9
+186,Losartan,Vitamin,423,380.22,20,Supplier_1
+187,Azithromycin,Cardiovascular,0,30.12,32,Supplier_2
+188,Pantoprazole,Cardiovascular,288,238.35,46,Supplier_3
+189,Paracetamol,Diabetes,434,486.01,83,Supplier_10
+190,Azithromycin,Gastrointestinal,450,70.79,25,Supplier_3
+191,Pantoprazole,Diabetes,438,193.29,80,Supplier_3
+192,Ibuprofen,Diabetes,8,61.77,83,Supplier_3
+193,Paracetamol,Diabetes,221,144.07,95,Supplier_1
+194,Ibuprofen,Antibiotic,57,473.06,50,Supplier_10
+195,Metformin,Cardiovascular,199,204.74,57,Supplier_9
+196,Vitamin C,Cardiovascular,27,367.28,57,Supplier_9
+197,Omeprazole,Pain Relief,147,115.85,77,Supplier_3
+198,Metformin,Diabetes,191,76.77,73,Supplier_9
+199,Ibuprofen,Diabetes,272,174.74,87,Supplier_5
+200,Ibuprofen,Cardiovascular,461,140.86,84,Supplier_4
+201,Omeprazole,Diabetes,12,245.98,78,Supplier_3
+202,Metformin,Vitamin,202,28.13,34,Supplier_1
+203,Omeprazole,Vitamin,12,81.48,27,Supplier_6
+204,Omeprazole,Cardiovascular,295,457.69,65,Supplier_6
+205,Azithromycin,Vitamin,381,339.34,44,Supplier_5
+206,Amlodipine,Antibiotic,341,488.6,100,Supplier_4
+207,Cetirizine,Antibiotic,482,75.61,36,Supplier_10
+208,Azithromycin,Antihistamine,316,469.84,93,Supplier_5
+209,Metformin,Vitamin,263,55.62,30,Supplier_1
+210,Cetirizine,Antihistamine,146,180.13,69,Supplier_4
+211,Metformin,Pain Relief,458,410.11,76,Supplier_5
+212,Paracetamol,Pain Relief,222,45.03,91,Supplier_10
+213,Atorvastatin,Pain Relief,347,254.91,50,Supplier_5
+214,Metformin,Antibiotic,357,79.05,57,Supplier_10
+215,Amoxicillin,Pain Relief,309,207.88,65,Supplier_9
+216,Pantoprazole,Pain Relief,229,227.2,89,Supplier_8
+217,Vitamin C,Vitamin,375,130.44,91,Supplier_9
+218,Losartan,Vitamin,217,115.57,65,Supplier_7
+219,Paracetamol,Vitamin,112,28.51,85,Supplier_9
+220,Cetirizine,Cardiovascular,13,389.26,75,Supplier_10
+221,Amoxicillin,Vitamin,39,345.64,26,Supplier_8
+222,Metformin,Vitamin,189,292.88,37,Supplier_6
+223,Amlodipine,Antihistamine,117,58.86,86,Supplier_4
+224,Ibuprofen,Antihistamine,122,290.47,50,Supplier_3
+225,Azithromycin,Antibiotic,288,479.7,32,Supplier_8
+226,Vitamin C,Antihistamine,209,463.01,30,Supplier_5
+227,Pantoprazole,Gastrointestinal,314,275.17,76,Supplier_8
+228,Amlodipine,Vitamin,115,336.95,38,Supplier_6
+229,Paracetamol,Diabetes,201,129.84,47,Supplier_1
+230,Cetirizine,Antihistamine,136,40.4,72,Supplier_6
+231,Omeprazole,Antihistamine,255,426.31,20,Supplier_3
+232,Ibuprofen,Antibiotic,161,433.57,43,Supplier_6
+233,Losartan,Antibiotic,275,270.76,50,Supplier_3
+234,Metformin,Pain Relief,134,402.14,92,Supplier_1
+235,Metformin,Cardiovascular,139,239.45,94,Supplier_10
+236,Atorvastatin,Pain Relief,4,456.82,74,Supplier_8
+237,Pantoprazole,Pain Relief,100,16.52,90,Supplier_3
+238,Amlodipine,Antibiotic,186,116.2,81,Supplier_3
+239,Amoxicillin,Gastrointestinal,116,73.18,61,Supplier_2
+240,Amlodipine,Antibiotic,94,93.22,37,Supplier_6
+241,Pantoprazole,Antibiotic,340,297.74,84,Supplier_7
+242,Amlodipine,Cardiovascular,431,427.46,47,Supplier_10
+243,Vitamin C,Gastrointestinal,140,404.83,78,Supplier_10
+244,Atorvastatin,Pain Relief,165,460.98,78,Supplier_9
+245,Omeprazole,Gastrointestinal,165,382.45,59,Supplier_5
+246,Azithromycin,Pain Relief,112,272.39,64,Supplier_2
+247,Losartan,Cardiovascular,496,91.52,66,Supplier_8
+248,Amlodipine,Pain Relief,161,93.88,97,Supplier_7
+249,Metformin,Diabetes,136,65.71,24,Supplier_2
+250,Atorvastatin,Vitamin,149,79.87,23,Supplier_3
+251,Ibuprofen,Diabetes,341,241.38,56,Supplier_5
+252,Amlodipine,Diabetes,359,136.2,74,Supplier_4
+253,Metformin,Cardiovascular,19,6.0,59,Supplier_4
+254,Ibuprofen,Gastrointestinal,295,51.58,36,Supplier_2
+255,Azithromycin,Antihistamine,54,459.08,39,Supplier_7
+256,Omeprazole,Pain Relief,471,245.25,91,Supplier_8
+257,Amlodipine,Antihistamine,344,56.05,77,Supplier_1
+258,Ibuprofen,Antibiotic,275,115.56,72,Supplier_7
+259,Azithromycin,Antibiotic,456,117.34,50,Supplier_7
+260,Metformin,Vitamin,96,469.65,98,Supplier_2
+261,Amlodipine,Antihistamine,124,176.1,87,Supplier_1
+262,Metformin,Diabetes,492,462.72,65,Supplier_4
+263,Pantoprazole,Gastrointestinal,264,16.96,96,Supplier_8
+264,Atorvastatin,Gastrointestinal,71,436.49,93,Supplier_9
+265,Amoxicillin,Cardiovascular,132,175.33,22,Supplier_6
+266,Azithromycin,Antihistamine,41,458.2,45,Supplier_9
+267,Omeprazole,Pain Relief,245,334.91,84,Supplier_8
+268,Pantoprazole,Vitamin,453,253.88,40,Supplier_9
+269,Amoxicillin,Gastrointestinal,367,36.38,58,Supplier_7
+270,Atorvastatin,Antibiotic,96,121.83,29,Supplier_9
+271,Vitamin C,Antihistamine,237,273.75,33,Supplier_2
+272,Paracetamol,Pain Relief,192,38.06,82,Supplier_3
+273,Amlodipine,Antibiotic,285,368.48,58,Supplier_4
+274,Losartan,Antibiotic,351,305.64,85,Supplier_8
+275,Omeprazole,Gastrointestinal,271,358.92,82,Supplier_5
+276,Paracetamol,Gastrointestinal,196,36.78,70,Supplier_5
+277,Ibuprofen,Diabetes,338,152.7,23,Supplier_10
+278,Metformin,Gastrointestinal,288,104.66,99,Supplier_3
+279,Atorvastatin,Vitamin,479,54.23,21,Supplier_4
+280,Amoxicillin,Pain Relief,162,285.5,26,Supplier_6
+281,Amlodipine,Cardiovascular,453,417.59,34,Supplier_4
+282,Paracetamol,Pain Relief,275,20.36,35,Supplier_5
+283,Cetirizine,Gastrointestinal,353,144.05,43,Supplier_2
+284,Amlodipine,Cardiovascular,241,326.4,79,Supplier_5
+285,Metformin,Antihistamine,363,233.86,42,Supplier_6
+286,Cetirizine,Cardiovascular,78,254.42,89,Supplier_9
+287,Cetirizine,Antibiotic,371,169.65,61,Supplier_5
+288,Atorvastatin,Pain Relief,74,302.63,64,Supplier_7
+289,Losartan,Vitamin,185,285.45,55,Supplier_7
+290,Cetirizine,Vitamin,335,16.13,53,Supplier_5
+291,Amoxicillin,Antihistamine,144,65.37,29,Supplier_4
+292,Atorvastatin,Pain Relief,12,201.74,39,Supplier_8
+293,Pantoprazole,Gastrointestinal,412,412.64,57,Supplier_1
+294,Ibuprofen,Cardiovascular,192,246.8,58,Supplier_5
+295,Atorvastatin,Antibiotic,321,187.74,31,Supplier_6
+296,Amlodipine,Antibiotic,152,469.07,26,Supplier_9
+297,Azithromycin,Gastrointestinal,275,112.73,100,Supplier_2
+298,Pantoprazole,Pain Relief,180,135.21,84,Supplier_2
+299,Metformin,Gastrointestinal,436,43.79,82,Supplier_7
+300,Ibuprofen,Diabetes,425,335.3,74,Supplier_10
+301,Atorvastatin,Antihistamine,253,351.6,89,Supplier_4
+302,Omeprazole,Antihistamine,35,291.62,28,Supplier_1
+303,Pantoprazole,Antibiotic,22,200.9,41,Supplier_1
+304,Cetirizine,Antihistamine,46,32.69,72,Supplier_8
+305,Ibuprofen,Antihistamine,9,126.99,58,Supplier_4
+306,Amlodipine,Pain Relief,103,435.7,41,Supplier_5
+307,Paracetamol,Gastrointestinal,338,306.62,37,Supplier_8
+308,Amlodipine,Cardiovascular,277,148.12,65,Supplier_8
+309,Amoxicillin,Antibiotic,192,414.54,66,Supplier_8
+310,Losartan,Diabetes,178,130.94,88,Supplier_7
+311,Pantoprazole,Pain Relief,376,398.41,53,Supplier_2
+312,Cetirizine,Cardiovascular,272,55.96,67,Supplier_2
+313,Amoxicillin,Diabetes,23,406.69,42,Supplier_2
+314,Cetirizine,Gastrointestinal,101,79.5,26,Supplier_1
+315,Atorvastatin,Vitamin,295,94.28,47,Supplier_3
+316,Atorvastatin,Gastrointestinal,204,31.4,54,Supplier_3
+317,Omeprazole,Cardiovascular,399,236.33,30,Supplier_3
+318,Amoxicillin,Diabetes,187,31.72,27,Supplier_4
+319,Losartan,Cardiovascular,457,327.1,67,Supplier_8
+320,Atorvastatin,Antihistamine,442,301.62,79,Supplier_2
+321,Azithromycin,Vitamin,298,333.89,91,Supplier_3
+322,Amoxicillin,Antihistamine,425,176.49,24,Supplier_7
+323,Cetirizine,Vitamin,477,354.58,73,Supplier_7
+324,Pantoprazole,Diabetes,222,205.22,83,Supplier_10
+325,Amoxicillin,Gastrointestinal,62,242.97,54,Supplier_8
+326,Metformin,Antihistamine,343,420.24,94,Supplier_4
+327,Losartan,Gastrointestinal,476,332.2,69,Supplier_3
+328,Metformin,Pain Relief,493,210.31,78,Supplier_1
+329,Metformin,Pain Relief,210,244.67,35,Supplier_8
+330,Vitamin C,Gastrointestinal,288,392.25,31,Supplier_1
+331,Omeprazole,Vitamin,31,248.22,68,Supplier_2
+332,Pantoprazole,Pain Relief,235,232.89,83,Supplier_2
+333,Azithromycin,Antihistamine,410,54.73,92,Supplier_9
+334,Vitamin C,Pain Relief,333,43.81,63,Supplier_7
+335,Pantoprazole,Gastrointestinal,411,236.86,52,Supplier_9
+336,Omeprazole,Antibiotic,494,190.83,24,Supplier_3
+337,Metformin,Gastrointestinal,427,381.88,23,Supplier_7
+338,Atorvastatin,Antibiotic,417,462.98,63,Supplier_5
+339,Metformin,Vitamin,193,224.17,94,Supplier_4
+340,Azithromycin,Diabetes,391,189.48,59,Supplier_7
+341,Amoxicillin,Antihistamine,403,293.97,68,Supplier_6
+342,Paracetamol,Pain Relief,443,335.58,60,Supplier_7
+343,Azithromycin,Antibiotic,452,100.89,89,Supplier_5
+344,Amlodipine,Antihistamine,256,51.17,96,Supplier_2
+345,Atorvastatin,Pain Relief,86,61.28,97,Supplier_6
+346,Ibuprofen,Antihistamine,72,443.16,25,Supplier_7
+347,Losartan,Antihistamine,94,145.27,31,Supplier_6
+348,Amlodipine,Vitamin,484,131.1,55,Supplier_1
+349,Vitamin C,Antibiotic,72,490.84,92,Supplier_5
+350,Losartan,Cardiovascular,47,234.28,91,Supplier_10
+351,Losartan,Antihistamine,165,402.91,90,Supplier_7
+352,Cetirizine,Cardiovascular,478,347.67,85,Supplier_1
+353,Atorvastatin,Antihistamine,388,104.11,75,Supplier_3
+354,Vitamin C,Diabetes,464,39.54,25,Supplier_4
+355,Atorvastatin,Pain Relief,214,190.29,56,Supplier_6
+356,Omeprazole,Gastrointestinal,123,372.75,20,Supplier_1
+357,Atorvastatin,Antihistamine,419,184.58,21,Supplier_9
+358,Amoxicillin,Cardiovascular,145,493.11,24,Supplier_4
+359,Vitamin C,Gastrointestinal,233,185.98,76,Supplier_5
+360,Paracetamol,Antihistamine,378,269.04,66,Supplier_8
+361,Metformin,Vitamin,340,51.98,24,Supplier_3
+362,Paracetamol,Vitamin,283,12.95,64,Supplier_8
+363,Ibuprofen,Antihistamine,60,279.08,78,Supplier_8
+364,Amlodipine,Vitamin,389,102.29,76,Supplier_3
+365,Amlodipine,Antibiotic,96,354.01,51,Supplier_1
+366,Pantoprazole,Gastrointestinal,378,486.79,75,Supplier_3
+367,Paracetamol,Antibiotic,459,265.56,100,Supplier_7
+368,Pantoprazole,Vitamin,486,11.66,89,Supplier_6
+369,Pantoprazole,Pain Relief,395,14.82,83,Supplier_8
+370,Atorvastatin,Antihistamine,379,63.76,65,Supplier_9
+371,Ibuprofen,Pain Relief,324,298.5,94,Supplier_2
+372,Paracetamol,Diabetes,118,451.37,99,Supplier_4
+373,Azithromycin,Antihistamine,108,240.3,30,Supplier_3
+374,Metformin,Antihistamine,198,288.14,58,Supplier_1
+375,Omeprazole,Vitamin,249,443.97,51,Supplier_6
+376,Cetirizine,Gastrointestinal,487,228.34,45,Supplier_10
+377,Pantoprazole,Gastrointestinal,146,50.28,61,Supplier_4
+378,Omeprazole,Gastrointestinal,356,9.62,84,Supplier_6
+379,Azithromycin,Antibiotic,397,46.56,73,Supplier_1
+380,Paracetamol,Diabetes,235,472.37,27,Supplier_8
+381,Azithromycin,Cardiovascular,231,133.46,43,Supplier_7
+382,Pantoprazole,Vitamin,322,164.51,32,Supplier_6
+383,Azithromycin,Vitamin,42,402.08,97,Supplier_10
+384,Pantoprazole,Pain Relief,44,187.29,58,Supplier_1
+385,Atorvastatin,Cardiovascular,33,120.36,79,Supplier_5
+386,Amoxicillin,Antihistamine,148,210.98,42,Supplier_9
+387,Omeprazole,Antihistamine,427,228.69,98,Supplier_6
+388,Pantoprazole,Diabetes,14,290.87,51,Supplier_5
+389,Vitamin C,Cardiovascular,201,428.79,27,Supplier_2
+390,Ibuprofen,Gastrointestinal,174,381.98,91,Supplier_10
+391,Amoxicillin,Pain Relief,36,148.31,93,Supplier_10
+392,Losartan,Gastrointestinal,71,49.02,62,Supplier_5
+393,Pantoprazole,Pain Relief,255,308.58,29,Supplier_4
+394,Ibuprofen,Antibiotic,378,393.77,46,Supplier_8
+395,Atorvastatin,Antibiotic,163,363.54,70,Supplier_8
+396,Metformin,Vitamin,427,342.38,99,Supplier_3
+397,Omeprazole,Pain Relief,469,110.02,60,Supplier_1
+398,Losartan,Gastrointestinal,334,329.83,80,Supplier_8
+399,Azithromycin,Gastrointestinal,469,201.44,61,Supplier_3
+400,Amlodipine,Pain Relief,461,393.38,45,Supplier_10
+401,Azithromycin,Vitamin,241,309.03,20,Supplier_7
+402,Ibuprofen,Diabetes,71,288.49,87,Supplier_9
+403,Ibuprofen,Antibiotic,362,305.0,100,Supplier_1
+404,Paracetamol,Pain Relief,420,136.29,43,Supplier_5
+405,Atorvastatin,Cardiovascular,299,429.57,59,Supplier_7
+406,Amoxicillin,Antibiotic,466,435.69,42,Supplier_3
+407,Cetirizine,Antihistamine,80,342.36,67,Supplier_9
+408,Atorvastatin,Cardiovascular,415,207.74,37,Supplier_7
+409,Omeprazole,Cardiovascular,144,336.61,39,Supplier_7
+410,Cetirizine,Diabetes,286,465.32,71,Supplier_9
+411,Paracetamol,Vitamin,138,499.13,57,Supplier_9
+412,Amoxicillin,Pain Relief,175,123.59,33,Supplier_4
+413,Pantoprazole,Cardiovascular,281,221.28,78,Supplier_9
+414,Pantoprazole,Vitamin,354,458.06,69,Supplier_5
+415,Azithromycin,Gastrointestinal,318,236.22,22,Supplier_3
+416,Azithromycin,Vitamin,194,333.4,78,Supplier_8
+417,Azithromycin,Antihistamine,420,475.79,86,Supplier_9
+418,Metformin,Pain Relief,241,373.92,93,Supplier_10
+419,Cetirizine,Antibiotic,141,39.2,62,Supplier_1
+420,Pantoprazole,Diabetes,484,45.13,46,Supplier_6
+421,Azithromycin,Gastrointestinal,12,322.87,81,Supplier_6
+422,Vitamin C,Antibiotic,434,200.09,40,Supplier_1
+423,Paracetamol,Cardiovascular,172,183.82,81,Supplier_9
+424,Pantoprazole,Vitamin,223,56.7,36,Supplier_4
+425,Losartan,Diabetes,374,338.3,77,Supplier_4
+426,Losartan,Diabetes,115,215.56,89,Supplier_4
+427,Amoxicillin,Pain Relief,456,431.32,73,Supplier_6
+428,Atorvastatin,Vitamin,367,9.65,21,Supplier_9
+429,Omeprazole,Gastrointestinal,238,30.94,62,Supplier_5
+430,Azithromycin,Antihistamine,488,431.07,45,Supplier_8
+431,Metformin,Diabetes,271,470.3,56,Supplier_9
+432,Losartan,Diabetes,326,145.29,54,Supplier_6
+433,Amlodipine,Antihistamine,183,491.79,91,Supplier_2
+434,Atorvastatin,Vitamin,483,142.56,97,Supplier_10
+435,Paracetamol,Cardiovascular,207,150.01,98,Supplier_9
+436,Amlodipine,Antihistamine,8,255.42,29,Supplier_2
+437,Amoxicillin,Antibiotic,364,466.4,22,Supplier_8
+438,Paracetamol,Vitamin,232,175.9,79,Supplier_8
+439,Cetirizine,Cardiovascular,493,48.46,63,Supplier_8
+440,Amlodipine,Cardiovascular,209,166.22,32,Supplier_9
+441,Metformin,Antihistamine,313,49.38,82,Supplier_6
+442,Paracetamol,Antibiotic,54,352.49,29,Supplier_2
+443,Paracetamol,Antibiotic,173,384.06,39,Supplier_5
+444,Metformin,Diabetes,129,457.01,51,Supplier_6
+445,Paracetamol,Diabetes,156,357.95,32,Supplier_1
+446,Vitamin C,Gastrointestinal,238,358.74,23,Supplier_2
+447,Omeprazole,Antihistamine,437,291.58,42,Supplier_5
+448,Metformin,Vitamin,30,86.76,85,Supplier_2
+449,Cetirizine,Diabetes,373,288.64,22,Supplier_8
+450,Amoxicillin,Antihistamine,241,81.7,78,Supplier_10
+451,Losartan,Pain Relief,410,70.48,56,Supplier_10
+452,Cetirizine,Antihistamine,73,299.29,73,Supplier_1
+453,Vitamin C,Diabetes,1,426.02,94,Supplier_3
+454,Amoxicillin,Diabetes,108,299.54,50,Supplier_8
+455,Cetirizine,Cardiovascular,2,211.29,40,Supplier_6
+456,Paracetamol,Cardiovascular,485,152.43,94,Supplier_1
+457,Atorvastatin,Antibiotic,430,424.8,31,Supplier_10
+458,Amlodipine,Antihistamine,374,285.43,59,Supplier_3
+459,Ibuprofen,Diabetes,13,464.77,74,Supplier_2
+460,Cetirizine,Cardiovascular,296,460.73,35,Supplier_6
+461,Cetirizine,Pain Relief,206,165.01,90,Supplier_2
+462,Paracetamol,Pain Relief,193,215.02,75,Supplier_5
+463,Vitamin C,Antihistamine,23,165.3,55,Supplier_4
+464,Pantoprazole,Gastrointestinal,224,105.68,52,Supplier_7
+465,Paracetamol,Antibiotic,369,268.86,84,Supplier_8
+466,Omeprazole,Antihistamine,336,37.53,48,Supplier_10
+467,Vitamin C,Gastrointestinal,458,489.03,69,Supplier_10
+468,Pantoprazole,Pain Relief,62,210.44,31,Supplier_3
+469,Pantoprazole,Antihistamine,281,200.82,60,Supplier_8
+470,Metformin,Antibiotic,435,182.44,50,Supplier_3
+471,Azithromycin,Pain Relief,6,378.65,45,Supplier_10
+472,Amlodipine,Antihistamine,434,101.28,87,Supplier_2
+473,Metformin,Antibiotic,389,61.88,46,Supplier_1
+474,Paracetamol,Antihistamine,95,438.25,57,Supplier_7
+475,Metformin,Gastrointestinal,191,81.47,67,Supplier_10
+476,Amoxicillin,Cardiovascular,277,248.44,74,Supplier_5
+477,Amlodipine,Pain Relief,173,135.57,69,Supplier_3
+478,Vitamin C,Antibiotic,80,64.2,93,Supplier_8
+479,Vitamin C,Antihistamine,162,456.61,84,Supplier_2
+480,Cetirizine,Vitamin,74,122.15,97,Supplier_4
+481,Omeprazole,Antihistamine,307,492.98,64,Supplier_1
+482,Losartan,Gastrointestinal,41,455.17,30,Supplier_5
+483,Omeprazole,Diabetes,455,314.16,83,Supplier_2
+484,Ibuprofen,Cardiovascular,155,489.64,72,Supplier_6
+485,Pantoprazole,Pain Relief,180,253.95,45,Supplier_8
+486,Omeprazole,Cardiovascular,128,297.95,90,Supplier_9
+487,Paracetamol,Cardiovascular,250,408.89,43,Supplier_2
+488,Amoxicillin,Cardiovascular,498,398.72,39,Supplier_2
+489,Vitamin C,Antihistamine,71,387.4,51,Supplier_4
+490,Paracetamol,Antihistamine,75,166.97,79,Supplier_3
+491,Amlodipine,Diabetes,95,297.24,80,Supplier_3
+492,Amoxicillin,Gastrointestinal,135,391.91,75,Supplier_5
+493,Atorvastatin,Cardiovascular,16,158.91,23,Supplier_1
+494,Paracetamol,Antihistamine,149,308.76,97,Supplier_3
+495,Azithromycin,Vitamin,155,37.28,32,Supplier_6
+496,Ibuprofen,Vitamin,37,249.39,20,Supplier_2
+497,Omeprazole,Cardiovascular,327,236.45,33,Supplier_7
+498,Metformin,Cardiovascular,133,223.51,31,Supplier_2
+499,Omeprazole,Antibiotic,47,262.37,71,Supplier_5
+500,Vitamin C,Cardiovascular,384,338.62,67,Supplier_7

@@ -1,0 +1,2001 @@
+feedback_id,patient_id,department,rating,feedback_text,sentiment
+1,33801,Orthopedics,1,The service was not satisfactory.,Negative
+2,8312,Neurology,4,Excellent service and clean environment.,Positive
+3,18973,Neurology,3,The consultation was okay.,Neutral
+4,8158,Orthopedics,3,The overall experience was normal.,Neutral
+5,32578,General Medicine,1,There was a delay in the appointment.,Negative
+6,35617,Pediatrics,3,The consultation was okay.,Neutral
+7,8937,Pediatrics,3,The appointment was completed.,Neutral
+8,1514,General Medicine,4,The hospital staff were very helpful.,Positive
+9,19006,Cardiology,2,There was a delay in the appointment.,Negative
+10,36486,Orthopedics,1,The staff response was poor.,Negative
+11,349,Pediatrics,3,The facilities were satisfactory.,Neutral
+12,37334,General Medicine,4,Very good patient care.,Positive
+13,3886,Orthopedics,5,The doctor explained everything clearly.,Positive
+14,34624,Cardiology,1,There was a delay in the appointment.,Negative
+15,35851,Cardiology,3,The appointment was completed.,Neutral
+16,39215,Orthopedics,5,The appointment process was smooth.,Positive
+17,14068,Cardiology,5,The appointment process was smooth.,Positive
+18,40067,Pediatrics,4,The hospital staff were very helpful.,Positive
+19,3101,Orthopedics,3,The facilities were satisfactory.,Neutral
+20,25459,Neurology,5,The appointment process was smooth.,Positive
+21,5525,Pediatrics,1,There was a delay in the appointment.,Negative
+22,32267,General Medicine,2,The hospital was crowded.,Negative
+23,12749,Pediatrics,1,The service was not satisfactory.,Negative
+24,15559,Neurology,4,The hospital staff were very helpful.,Positive
+25,11672,General Medicine,3,The appointment was completed.,Neutral
+26,1776,Cardiology,5,Very good patient care.,Positive
+27,17413,General Medicine,1,There was a delay in the appointment.,Negative
+28,22919,Neurology,1,The service was not satisfactory.,Negative
+29,3901,General Medicine,5,The appointment process was smooth.,Positive
+30,60,Cardiology,4,The doctor explained everything clearly.,Positive
+31,35186,Pediatrics,4,The hospital staff were very helpful.,Positive
+32,24677,Orthopedics,4,The hospital staff were very helpful.,Positive
+33,24357,Neurology,5,The doctor explained everything clearly.,Positive
+34,26736,Neurology,4,Excellent service and clean environment.,Positive
+35,28286,Neurology,5,Excellent service and clean environment.,Positive
+36,39727,Neurology,3,The facilities were satisfactory.,Neutral
+37,27671,Orthopedics,2,The waiting time was too long.,Negative
+38,12928,Pediatrics,2,The hospital was crowded.,Negative
+39,27909,General Medicine,2,There was a delay in the appointment.,Negative
+40,373,Neurology,4,Very good patient care.,Positive
+41,34994,Neurology,3,The appointment was completed.,Neutral
+42,14274,General Medicine,5,The appointment process was smooth.,Positive
+43,16623,Orthopedics,5,The appointment process was smooth.,Positive
+44,38880,General Medicine,2,There was a delay in the appointment.,Negative
+45,35003,Pediatrics,2,The waiting time was too long.,Negative
+46,28608,Pediatrics,2,The hospital was crowded.,Negative
+47,29901,General Medicine,5,The hospital staff were very helpful.,Positive
+48,32309,Pediatrics,4,Very good patient care.,Positive
+49,22324,Pediatrics,3,The consultation was okay.,Neutral
+50,8653,Cardiology,3,The hospital service was average.,Neutral
+51,37585,Neurology,2,The staff response was poor.,Negative
+52,22166,Neurology,5,The hospital staff were very helpful.,Positive
+53,1988,General Medicine,5,Very good patient care.,Positive
+54,2534,Cardiology,5,Very good patient care.,Positive
+55,7337,General Medicine,4,The appointment process was smooth.,Positive
+56,32600,Pediatrics,5,Excellent service and clean environment.,Positive
+57,26926,Orthopedics,5,Excellent service and clean environment.,Positive
+58,22980,Pediatrics,2,The waiting time was too long.,Negative
+59,2464,Pediatrics,2,The staff response was poor.,Negative
+60,15907,Orthopedics,4,The doctor explained everything clearly.,Positive
+61,30509,Pediatrics,4,The hospital staff were very helpful.,Positive
+62,2088,General Medicine,5,Excellent service and clean environment.,Positive
+63,37918,Orthopedics,4,The appointment process was smooth.,Positive
+64,30813,Orthopedics,5,The hospital staff were very helpful.,Positive
+65,36393,General Medicine,5,The appointment process was smooth.,Positive
+66,22603,General Medicine,1,There was a delay in the appointment.,Negative
+67,21998,Orthopedics,3,The hospital service was average.,Neutral
+68,35004,Pediatrics,2,There was a delay in the appointment.,Negative
+69,39503,Cardiology,5,The doctor explained everything clearly.,Positive
+70,26148,Cardiology,4,Very good patient care.,Positive
+71,9804,Cardiology,5,Very good patient care.,Positive
+72,28413,Cardiology,1,The staff response was poor.,Negative
+73,17426,Orthopedics,1,The service was not satisfactory.,Negative
+74,29375,General Medicine,2,The staff response was poor.,Negative
+75,10554,Orthopedics,3,The consultation was okay.,Neutral
+76,2222,General Medicine,3,The hospital service was average.,Neutral
+77,36512,Pediatrics,5,The appointment process was smooth.,Positive
+78,313,General Medicine,5,Very good patient care.,Positive
+79,12566,Cardiology,4,Excellent service and clean environment.,Positive
+80,26753,General Medicine,5,The appointment process was smooth.,Positive
+81,26912,General Medicine,2,The waiting time was too long.,Negative
+82,24041,Cardiology,3,The facilities were satisfactory.,Neutral
+83,36685,General Medicine,2,The staff response was poor.,Negative
+84,6069,General Medicine,2,The staff response was poor.,Negative
+85,26238,Orthopedics,3,The consultation was okay.,Neutral
+86,3556,Cardiology,2,The service was not satisfactory.,Negative
+87,36255,Pediatrics,1,The service was not satisfactory.,Negative
+88,31312,Neurology,2,The service was not satisfactory.,Negative
+89,23659,Pediatrics,3,The facilities were satisfactory.,Neutral
+90,19328,General Medicine,5,The doctor explained everything clearly.,Positive
+91,10250,Cardiology,5,Excellent service and clean environment.,Positive
+92,19400,Neurology,1,There was a delay in the appointment.,Negative
+93,34981,Cardiology,2,The waiting time was too long.,Negative
+94,9884,General Medicine,3,The hospital service was average.,Neutral
+95,9429,General Medicine,4,The hospital staff were very helpful.,Positive
+96,5450,Pediatrics,2,There was a delay in the appointment.,Negative
+97,36299,Neurology,5,The doctor explained everything clearly.,Positive
+98,37714,General Medicine,1,The service was not satisfactory.,Negative
+99,26258,Pediatrics,2,There was a delay in the appointment.,Negative
+100,1698,Pediatrics,1,The waiting time was too long.,Negative
+101,18503,Orthopedics,2,There was a delay in the appointment.,Negative
+102,10470,Neurology,1,The service was not satisfactory.,Negative
+103,16648,Pediatrics,4,Excellent service and clean environment.,Positive
+104,20224,Pediatrics,4,Very good patient care.,Positive
+105,25949,Orthopedics,3,The facilities were satisfactory.,Neutral
+106,25996,Neurology,5,The doctor explained everything clearly.,Positive
+107,28929,Pediatrics,4,The appointment process was smooth.,Positive
+108,17704,Neurology,1,The waiting time was too long.,Negative
+109,37550,Neurology,4,Excellent service and clean environment.,Positive
+110,10887,General Medicine,4,The doctor explained everything clearly.,Positive
+111,23647,General Medicine,3,The overall experience was normal.,Neutral
+112,16450,General Medicine,3,The overall experience was normal.,Neutral
+113,8068,Pediatrics,1,The staff response was poor.,Negative
+114,21082,Pediatrics,1,The hospital was crowded.,Negative
+115,5661,Neurology,1,There was a delay in the appointment.,Negative
+116,38911,General Medicine,1,The hospital was crowded.,Negative
+117,835,General Medicine,1,The hospital was crowded.,Negative
+118,38368,Orthopedics,4,The doctor explained everything clearly.,Positive
+119,24365,General Medicine,2,The staff response was poor.,Negative
+120,2615,Orthopedics,4,Very good patient care.,Positive
+121,28454,Pediatrics,3,The hospital service was average.,Neutral
+122,3537,Orthopedics,5,The appointment process was smooth.,Positive
+123,2584,Cardiology,3,The hospital service was average.,Neutral
+124,37138,General Medicine,3,The appointment was completed.,Neutral
+125,10355,Pediatrics,4,The hospital staff were very helpful.,Positive
+126,26050,Orthopedics,3,The appointment was completed.,Neutral
+127,38234,Cardiology,4,The appointment process was smooth.,Positive
+128,33943,Orthopedics,4,Very good patient care.,Positive
+129,3697,Orthopedics,2,The service was not satisfactory.,Negative
+130,34944,Cardiology,4,Excellent service and clean environment.,Positive
+131,15805,Neurology,3,The hospital service was average.,Neutral
+132,2064,Orthopedics,3,The facilities were satisfactory.,Neutral
+133,34132,Neurology,3,The facilities were satisfactory.,Neutral
+134,328,Cardiology,2,There was a delay in the appointment.,Negative
+135,18735,Neurology,3,The overall experience was normal.,Neutral
+136,12651,Cardiology,5,The appointment process was smooth.,Positive
+137,33228,General Medicine,2,The service was not satisfactory.,Negative
+138,2917,Cardiology,5,The hospital staff were very helpful.,Positive
+139,18008,General Medicine,1,The hospital was crowded.,Negative
+140,925,Cardiology,3,The overall experience was normal.,Neutral
+141,36431,Cardiology,2,The waiting time was too long.,Negative
+142,2418,General Medicine,4,Very good patient care.,Positive
+143,11998,Pediatrics,3,The consultation was okay.,Neutral
+144,17875,Orthopedics,3,The hospital service was average.,Neutral
+145,3878,Pediatrics,2,There was a delay in the appointment.,Negative
+146,9802,General Medicine,2,The waiting time was too long.,Negative
+147,15645,Orthopedics,3,The consultation was okay.,Neutral
+148,6926,General Medicine,1,There was a delay in the appointment.,Negative
+149,28502,Neurology,2,The staff response was poor.,Negative
+150,38955,Cardiology,1,The staff response was poor.,Negative
+151,10667,Cardiology,3,The overall experience was normal.,Neutral
+152,1769,Cardiology,4,The hospital staff were very helpful.,Positive
+153,40196,Pediatrics,5,The doctor explained everything clearly.,Positive
+154,13129,Cardiology,5,The doctor explained everything clearly.,Positive
+155,40132,Orthopedics,4,The appointment process was smooth.,Positive
+156,6064,General Medicine,5,The hospital staff were very helpful.,Positive
+157,33755,General Medicine,1,The service was not satisfactory.,Negative
+158,27629,General Medicine,2,The service was not satisfactory.,Negative
+159,31614,Pediatrics,3,The appointment was completed.,Neutral
+160,18688,Pediatrics,4,The hospital staff were very helpful.,Positive
+161,39834,Pediatrics,5,Very good patient care.,Positive
+162,13030,Pediatrics,3,The appointment was completed.,Neutral
+163,38252,Cardiology,2,The hospital was crowded.,Negative
+164,19183,Pediatrics,3,The hospital service was average.,Neutral
+165,10490,General Medicine,4,The doctor explained everything clearly.,Positive
+166,34565,Cardiology,3,The facilities were satisfactory.,Neutral
+167,8557,Neurology,3,The hospital service was average.,Neutral
+168,33880,Orthopedics,5,The doctor explained everything clearly.,Positive
+169,4615,Cardiology,1,The hospital was crowded.,Negative
+170,38875,Neurology,4,The hospital staff were very helpful.,Positive
+171,39752,Orthopedics,1,The staff response was poor.,Negative
+172,18351,Orthopedics,3,The overall experience was normal.,Neutral
+173,24495,Pediatrics,2,There was a delay in the appointment.,Negative
+174,8863,Pediatrics,3,The consultation was okay.,Neutral
+175,24842,General Medicine,2,The waiting time was too long.,Negative
+176,7730,Cardiology,4,The hospital staff were very helpful.,Positive
+177,16316,Pediatrics,1,The service was not satisfactory.,Negative
+178,38331,Orthopedics,2,The staff response was poor.,Negative
+179,6082,Pediatrics,4,The hospital staff were very helpful.,Positive
+180,31307,Orthopedics,5,The hospital staff were very helpful.,Positive
+181,3701,Orthopedics,2,The waiting time was too long.,Negative
+182,10543,General Medicine,2,The hospital was crowded.,Negative
+183,34389,Neurology,2,The service was not satisfactory.,Negative
+184,11506,Cardiology,5,The doctor explained everything clearly.,Positive
+185,987,Orthopedics,1,The waiting time was too long.,Negative
+186,31890,Orthopedics,1,The service was not satisfactory.,Negative
+187,23640,Cardiology,2,The hospital was crowded.,Negative
+188,14783,General Medicine,3,The hospital service was average.,Neutral
+189,34292,Orthopedics,5,Very good patient care.,Positive
+190,18278,Pediatrics,2,The staff response was poor.,Negative
+191,2594,General Medicine,5,The hospital staff were very helpful.,Positive
+192,1345,Cardiology,1,The service was not satisfactory.,Negative
+193,9530,Orthopedics,2,There was a delay in the appointment.,Negative
+194,22945,General Medicine,4,Excellent service and clean environment.,Positive
+195,21643,General Medicine,2,The service was not satisfactory.,Negative
+196,19810,Neurology,2,The staff response was poor.,Negative
+197,38910,Cardiology,2,The hospital was crowded.,Negative
+198,8072,Cardiology,3,The consultation was okay.,Neutral
+199,15149,Orthopedics,3,The appointment was completed.,Neutral
+200,4575,Pediatrics,1,The waiting time was too long.,Negative
+201,2281,Pediatrics,1,The service was not satisfactory.,Negative
+202,31674,General Medicine,5,Very good patient care.,Positive
+203,1746,Pediatrics,4,The appointment process was smooth.,Positive
+204,35635,Orthopedics,4,Very good patient care.,Positive
+205,23524,Pediatrics,1,The hospital was crowded.,Negative
+206,8585,Cardiology,5,The doctor explained everything clearly.,Positive
+207,14967,Neurology,2,There was a delay in the appointment.,Negative
+208,34651,Neurology,5,Very good patient care.,Positive
+209,11535,Cardiology,5,The doctor explained everything clearly.,Positive
+210,906,Cardiology,2,The service was not satisfactory.,Negative
+211,26888,Pediatrics,1,The hospital was crowded.,Negative
+212,10111,General Medicine,5,Excellent service and clean environment.,Positive
+213,18546,Neurology,2,The hospital was crowded.,Negative
+214,31554,Orthopedics,2,The hospital was crowded.,Negative
+215,35470,Cardiology,1,The service was not satisfactory.,Negative
+216,8528,Cardiology,2,The service was not satisfactory.,Negative
+217,23863,Cardiology,3,The hospital service was average.,Neutral
+218,29522,Cardiology,3,The facilities were satisfactory.,Neutral
+219,14136,General Medicine,1,The waiting time was too long.,Negative
+220,16499,Pediatrics,3,The hospital service was average.,Neutral
+221,33460,Cardiology,2,The staff response was poor.,Negative
+222,36436,Neurology,2,There was a delay in the appointment.,Negative
+223,2657,General Medicine,5,The hospital staff were very helpful.,Positive
+224,589,Cardiology,3,The hospital service was average.,Neutral
+225,18682,Cardiology,4,The doctor explained everything clearly.,Positive
+226,1949,Neurology,2,The service was not satisfactory.,Negative
+227,7787,Neurology,1,The staff response was poor.,Negative
+228,27770,General Medicine,1,The hospital was crowded.,Negative
+229,11347,Neurology,5,The hospital staff were very helpful.,Positive
+230,38413,Pediatrics,2,The staff response was poor.,Negative
+231,310,Neurology,4,The hospital staff were very helpful.,Positive
+232,37404,Neurology,2,The hospital was crowded.,Negative
+233,30727,Neurology,1,The hospital was crowded.,Negative
+234,12479,Pediatrics,1,The waiting time was too long.,Negative
+235,37360,Orthopedics,2,The waiting time was too long.,Negative
+236,28936,Cardiology,5,The appointment process was smooth.,Positive
+237,27981,Orthopedics,3,The overall experience was normal.,Neutral
+238,18782,Pediatrics,4,The hospital staff were very helpful.,Positive
+239,32531,General Medicine,3,The overall experience was normal.,Neutral
+240,5972,Cardiology,3,The consultation was okay.,Neutral
+241,29568,Orthopedics,5,Excellent service and clean environment.,Positive
+242,38303,Neurology,3,The overall experience was normal.,Neutral
+243,8631,General Medicine,5,Excellent service and clean environment.,Positive
+244,12672,General Medicine,5,The doctor explained everything clearly.,Positive
+245,26240,Cardiology,2,There was a delay in the appointment.,Negative
+246,13018,Pediatrics,1,The service was not satisfactory.,Negative
+247,15266,Cardiology,1,There was a delay in the appointment.,Negative
+248,39153,Cardiology,2,The staff response was poor.,Negative
+249,4737,Pediatrics,4,Very good patient care.,Positive
+250,37078,Cardiology,5,Excellent service and clean environment.,Positive
+251,31760,Cardiology,1,The service was not satisfactory.,Negative
+252,13293,Neurology,5,Excellent service and clean environment.,Positive
+253,31021,Orthopedics,5,The hospital staff were very helpful.,Positive
+254,30462,Pediatrics,3,The appointment was completed.,Neutral
+255,28717,General Medicine,4,Excellent service and clean environment.,Positive
+256,37591,Cardiology,4,Excellent service and clean environment.,Positive
+257,7416,Neurology,2,The service was not satisfactory.,Negative
+258,25820,Cardiology,3,The overall experience was normal.,Neutral
+259,21488,Pediatrics,1,The waiting time was too long.,Negative
+260,21285,Orthopedics,2,The waiting time was too long.,Negative
+261,17343,Pediatrics,5,The appointment process was smooth.,Positive
+262,24340,General Medicine,2,The waiting time was too long.,Negative
+263,4648,Neurology,2,The hospital was crowded.,Negative
+264,4707,Pediatrics,5,The hospital staff were very helpful.,Positive
+265,33290,Cardiology,4,Excellent service and clean environment.,Positive
+266,2812,General Medicine,2,There was a delay in the appointment.,Negative
+267,25079,Orthopedics,3,The hospital service was average.,Neutral
+268,3110,Cardiology,4,Very good patient care.,Positive
+269,10949,Cardiology,1,The staff response was poor.,Negative
+270,4638,Orthopedics,5,The appointment process was smooth.,Positive
+271,32404,Pediatrics,4,Excellent service and clean environment.,Positive
+272,38550,Cardiology,2,There was a delay in the appointment.,Negative
+273,31609,General Medicine,4,Excellent service and clean environment.,Positive
+274,23264,Orthopedics,3,The facilities were satisfactory.,Neutral
+275,9486,Pediatrics,2,There was a delay in the appointment.,Negative
+276,12411,Neurology,1,The waiting time was too long.,Negative
+277,38019,General Medicine,2,The staff response was poor.,Negative
+278,40111,Neurology,2,The waiting time was too long.,Negative
+279,25371,General Medicine,4,The doctor explained everything clearly.,Positive
+280,20437,General Medicine,1,The staff response was poor.,Negative
+281,32722,Orthopedics,3,The hospital service was average.,Neutral
+282,14329,Orthopedics,5,Very good patient care.,Positive
+283,3857,Pediatrics,4,The doctor explained everything clearly.,Positive
+284,39215,Cardiology,4,The doctor explained everything clearly.,Positive
+285,35191,Cardiology,2,The hospital was crowded.,Negative
+286,14347,Cardiology,5,The appointment process was smooth.,Positive
+287,9528,Pediatrics,4,The hospital staff were very helpful.,Positive
+288,24103,General Medicine,5,The doctor explained everything clearly.,Positive
+289,24269,General Medicine,1,The hospital was crowded.,Negative
+290,68,Cardiology,1,The waiting time was too long.,Negative
+291,8791,Neurology,3,The hospital service was average.,Neutral
+292,12644,Neurology,1,The staff response was poor.,Negative
+293,11184,General Medicine,1,The service was not satisfactory.,Negative
+294,18812,Neurology,5,Excellent service and clean environment.,Positive
+295,16781,General Medicine,5,The appointment process was smooth.,Positive
+296,38593,Orthopedics,2,There was a delay in the appointment.,Negative
+297,5897,General Medicine,5,The appointment process was smooth.,Positive
+298,39969,Pediatrics,1,There was a delay in the appointment.,Negative
+299,17406,General Medicine,3,The facilities were satisfactory.,Neutral
+300,25409,Cardiology,4,The hospital staff were very helpful.,Positive
+301,7423,Pediatrics,1,The waiting time was too long.,Negative
+302,6617,Neurology,5,The hospital staff were very helpful.,Positive
+303,34042,Orthopedics,1,The service was not satisfactory.,Negative
+304,9733,Cardiology,1,The hospital was crowded.,Negative
+305,6908,Pediatrics,2,There was a delay in the appointment.,Negative
+306,34803,General Medicine,2,The hospital was crowded.,Negative
+307,27236,Neurology,2,The waiting time was too long.,Negative
+308,35311,Pediatrics,4,The appointment process was smooth.,Positive
+309,21571,Cardiology,5,Excellent service and clean environment.,Positive
+310,29149,Cardiology,5,The hospital staff were very helpful.,Positive
+311,7983,Cardiology,2,The staff response was poor.,Negative
+312,20986,Cardiology,3,The hospital service was average.,Neutral
+313,28470,Cardiology,5,The hospital staff were very helpful.,Positive
+314,12054,Cardiology,3,The hospital service was average.,Neutral
+315,30990,Orthopedics,3,The overall experience was normal.,Neutral
+316,37777,Pediatrics,5,Excellent service and clean environment.,Positive
+317,2249,Pediatrics,5,The hospital staff were very helpful.,Positive
+318,30856,Orthopedics,3,The facilities were satisfactory.,Neutral
+319,38684,General Medicine,1,The staff response was poor.,Negative
+320,685,Cardiology,4,The doctor explained everything clearly.,Positive
+321,39239,Cardiology,2,The service was not satisfactory.,Negative
+322,9287,Cardiology,4,The appointment process was smooth.,Positive
+323,9057,Pediatrics,4,The doctor explained everything clearly.,Positive
+324,39368,Pediatrics,3,The consultation was okay.,Neutral
+325,8873,Pediatrics,5,The hospital staff were very helpful.,Positive
+326,30296,Neurology,3,The facilities were satisfactory.,Neutral
+327,37567,Neurology,3,The hospital service was average.,Neutral
+328,2621,Orthopedics,3,The consultation was okay.,Neutral
+329,29410,Cardiology,4,Excellent service and clean environment.,Positive
+330,14858,Orthopedics,5,The doctor explained everything clearly.,Positive
+331,39196,Orthopedics,2,The hospital was crowded.,Negative
+332,1535,Neurology,4,The appointment process was smooth.,Positive
+333,17233,General Medicine,4,The hospital staff were very helpful.,Positive
+334,30959,Pediatrics,1,The service was not satisfactory.,Negative
+335,24872,Neurology,1,The waiting time was too long.,Negative
+336,32886,Neurology,1,The hospital was crowded.,Negative
+337,27796,Neurology,5,The hospital staff were very helpful.,Positive
+338,10938,Cardiology,4,Excellent service and clean environment.,Positive
+339,37387,Cardiology,2,The service was not satisfactory.,Negative
+340,6024,Neurology,2,There was a delay in the appointment.,Negative
+341,6742,Neurology,3,The consultation was okay.,Neutral
+342,17656,Pediatrics,1,The waiting time was too long.,Negative
+343,26100,Neurology,4,The doctor explained everything clearly.,Positive
+344,36597,Pediatrics,5,Very good patient care.,Positive
+345,8123,Orthopedics,4,Very good patient care.,Positive
+346,2410,Orthopedics,2,The staff response was poor.,Negative
+347,23891,Orthopedics,5,The appointment process was smooth.,Positive
+348,39853,Neurology,5,Very good patient care.,Positive
+349,3347,Neurology,5,Very good patient care.,Positive
+350,16284,Pediatrics,4,Very good patient care.,Positive
+351,15510,Neurology,5,Very good patient care.,Positive
+352,20304,General Medicine,3,The consultation was okay.,Neutral
+353,9752,Cardiology,1,The hospital was crowded.,Negative
+354,3552,Cardiology,2,There was a delay in the appointment.,Negative
+355,25515,General Medicine,5,The doctor explained everything clearly.,Positive
+356,12500,General Medicine,5,The doctor explained everything clearly.,Positive
+357,16775,General Medicine,4,Very good patient care.,Positive
+358,35737,Neurology,5,The doctor explained everything clearly.,Positive
+359,39953,Orthopedics,3,The consultation was okay.,Neutral
+360,29443,Orthopedics,5,The appointment process was smooth.,Positive
+361,27673,Cardiology,1,The waiting time was too long.,Negative
+362,24524,General Medicine,1,The waiting time was too long.,Negative
+363,34649,General Medicine,1,The waiting time was too long.,Negative
+364,32706,Neurology,2,There was a delay in the appointment.,Negative
+365,5158,Neurology,4,Excellent service and clean environment.,Positive
+366,12730,Neurology,4,The doctor explained everything clearly.,Positive
+367,35444,General Medicine,5,The doctor explained everything clearly.,Positive
+368,1660,General Medicine,5,The hospital staff were very helpful.,Positive
+369,29083,Pediatrics,3,The appointment was completed.,Neutral
+370,8288,General Medicine,5,Excellent service and clean environment.,Positive
+371,30374,Pediatrics,3,The overall experience was normal.,Neutral
+372,8123,General Medicine,5,The appointment process was smooth.,Positive
+373,16043,General Medicine,1,The service was not satisfactory.,Negative
+374,21512,Orthopedics,5,The hospital staff were very helpful.,Positive
+375,36315,General Medicine,5,The hospital staff were very helpful.,Positive
+376,16424,Cardiology,5,Very good patient care.,Positive
+377,7756,Cardiology,5,The appointment process was smooth.,Positive
+378,666,Neurology,5,The doctor explained everything clearly.,Positive
+379,13936,Orthopedics,2,The staff response was poor.,Negative
+380,4252,Orthopedics,1,The waiting time was too long.,Negative
+381,3455,General Medicine,2,The staff response was poor.,Negative
+382,16330,General Medicine,2,There was a delay in the appointment.,Negative
+383,5662,Neurology,3,The hospital service was average.,Neutral
+384,16877,General Medicine,1,The service was not satisfactory.,Negative
+385,32253,Neurology,4,The doctor explained everything clearly.,Positive
+386,4021,General Medicine,2,There was a delay in the appointment.,Negative
+387,31188,Pediatrics,1,The waiting time was too long.,Negative
+388,3824,Orthopedics,2,The staff response was poor.,Negative
+389,23227,Cardiology,5,Excellent service and clean environment.,Positive
+390,31948,General Medicine,4,Very good patient care.,Positive
+391,2021,Cardiology,2,The staff response was poor.,Negative
+392,3948,Neurology,4,The doctor explained everything clearly.,Positive
+393,5553,Neurology,5,Excellent service and clean environment.,Positive
+394,26428,Pediatrics,1,The service was not satisfactory.,Negative
+395,29870,General Medicine,2,The hospital was crowded.,Negative
+396,6058,Orthopedics,3,The appointment was completed.,Neutral
+397,9832,Neurology,3,The consultation was okay.,Neutral
+398,27220,General Medicine,1,The staff response was poor.,Negative
+399,23847,Pediatrics,1,There was a delay in the appointment.,Negative
+400,23596,Pediatrics,5,The hospital staff were very helpful.,Positive
+401,17490,Pediatrics,1,There was a delay in the appointment.,Negative
+402,4264,Pediatrics,5,The appointment process was smooth.,Positive
+403,36200,Pediatrics,1,The staff response was poor.,Negative
+404,17653,Orthopedics,5,Excellent service and clean environment.,Positive
+405,15611,Orthopedics,1,The hospital was crowded.,Negative
+406,20250,Neurology,5,Very good patient care.,Positive
+407,458,Neurology,2,There was a delay in the appointment.,Negative
+408,21029,Neurology,3,The facilities were satisfactory.,Neutral
+409,32361,General Medicine,2,The hospital was crowded.,Negative
+410,13149,Cardiology,5,Excellent service and clean environment.,Positive
+411,13817,Neurology,3,The appointment was completed.,Neutral
+412,7003,Neurology,3,The facilities were satisfactory.,Neutral
+413,12913,Pediatrics,3,The consultation was okay.,Neutral
+414,5744,Pediatrics,5,The hospital staff were very helpful.,Positive
+415,29214,General Medicine,5,The hospital staff were very helpful.,Positive
+416,10734,Pediatrics,1,The service was not satisfactory.,Negative
+417,24843,Pediatrics,4,Excellent service and clean environment.,Positive
+418,18105,Orthopedics,4,Excellent service and clean environment.,Positive
+419,19520,General Medicine,5,Very good patient care.,Positive
+420,16769,Cardiology,5,Excellent service and clean environment.,Positive
+421,10802,Neurology,2,The waiting time was too long.,Negative
+422,17209,Pediatrics,1,The staff response was poor.,Negative
+423,9797,Orthopedics,2,The waiting time was too long.,Negative
+424,15729,General Medicine,1,There was a delay in the appointment.,Negative
+425,14032,Cardiology,5,The appointment process was smooth.,Positive
+426,37348,Neurology,3,The appointment was completed.,Neutral
+427,17578,Cardiology,5,The hospital staff were very helpful.,Positive
+428,38021,Pediatrics,5,Excellent service and clean environment.,Positive
+429,14580,Neurology,5,Excellent service and clean environment.,Positive
+430,11872,General Medicine,1,The hospital was crowded.,Negative
+431,16864,Orthopedics,2,There was a delay in the appointment.,Negative
+432,33420,Orthopedics,4,The hospital staff were very helpful.,Positive
+433,30060,Cardiology,3,The appointment was completed.,Neutral
+434,33565,Pediatrics,2,The service was not satisfactory.,Negative
+435,35577,Neurology,4,The doctor explained everything clearly.,Positive
+436,5913,General Medicine,1,The hospital was crowded.,Negative
+437,3666,General Medicine,1,The service was not satisfactory.,Negative
+438,5728,Orthopedics,4,Very good patient care.,Positive
+439,27975,Pediatrics,4,Excellent service and clean environment.,Positive
+440,27855,Cardiology,5,Excellent service and clean environment.,Positive
+441,11131,Cardiology,1,The hospital was crowded.,Negative
+442,17217,Cardiology,3,The hospital service was average.,Neutral
+443,8714,Cardiology,4,Excellent service and clean environment.,Positive
+444,16022,Neurology,4,The appointment process was smooth.,Positive
+445,30076,Cardiology,2,The waiting time was too long.,Negative
+446,19013,Orthopedics,3,The facilities were satisfactory.,Neutral
+447,20938,Pediatrics,1,The hospital was crowded.,Negative
+448,24876,General Medicine,3,The facilities were satisfactory.,Neutral
+449,73,Cardiology,3,The appointment was completed.,Neutral
+450,27547,Neurology,2,The waiting time was too long.,Negative
+451,27501,Orthopedics,5,Very good patient care.,Positive
+452,35054,Cardiology,3,The hospital service was average.,Neutral
+453,34975,Neurology,3,The facilities were satisfactory.,Neutral
+454,15113,Pediatrics,1,There was a delay in the appointment.,Negative
+455,13477,Orthopedics,2,The hospital was crowded.,Negative
+456,18067,Cardiology,5,Excellent service and clean environment.,Positive
+457,27567,General Medicine,3,The appointment was completed.,Neutral
+458,38733,Cardiology,5,Very good patient care.,Positive
+459,1246,Orthopedics,3,The hospital service was average.,Neutral
+460,23290,General Medicine,4,The hospital staff were very helpful.,Positive
+461,6207,Pediatrics,1,There was a delay in the appointment.,Negative
+462,27601,Neurology,2,There was a delay in the appointment.,Negative
+463,36849,Pediatrics,4,The hospital staff were very helpful.,Positive
+464,9152,Pediatrics,3,The appointment was completed.,Neutral
+465,36543,Neurology,5,The hospital staff were very helpful.,Positive
+466,30048,Neurology,2,The waiting time was too long.,Negative
+467,13499,Cardiology,3,The consultation was okay.,Neutral
+468,15176,Pediatrics,3,The hospital service was average.,Neutral
+469,12863,General Medicine,4,Excellent service and clean environment.,Positive
+470,21791,Pediatrics,3,The appointment was completed.,Neutral
+471,30139,Cardiology,5,The doctor explained everything clearly.,Positive
+472,20648,Neurology,4,Excellent service and clean environment.,Positive
+473,38488,Pediatrics,3,The hospital service was average.,Neutral
+474,5957,Orthopedics,2,The service was not satisfactory.,Negative
+475,39439,Cardiology,3,The consultation was okay.,Neutral
+476,3928,Neurology,2,The staff response was poor.,Negative
+477,1867,Neurology,4,The doctor explained everything clearly.,Positive
+478,16649,Orthopedics,2,The waiting time was too long.,Negative
+479,12956,Orthopedics,4,The appointment process was smooth.,Positive
+480,1330,Pediatrics,2,The service was not satisfactory.,Negative
+481,16225,Pediatrics,3,The appointment was completed.,Neutral
+482,19039,General Medicine,2,The staff response was poor.,Negative
+483,32420,Cardiology,1,The hospital was crowded.,Negative
+484,40172,Pediatrics,4,Very good patient care.,Positive
+485,39838,Pediatrics,1,The waiting time was too long.,Negative
+486,5057,Orthopedics,5,The hospital staff were very helpful.,Positive
+487,29578,Neurology,4,The doctor explained everything clearly.,Positive
+488,39165,Orthopedics,4,The appointment process was smooth.,Positive
+489,40088,General Medicine,3,The appointment was completed.,Neutral
+490,32189,General Medicine,1,The staff response was poor.,Negative
+491,2120,Cardiology,5,Excellent service and clean environment.,Positive
+492,35603,General Medicine,2,There was a delay in the appointment.,Negative
+493,4813,Neurology,2,The staff response was poor.,Negative
+494,25130,Pediatrics,2,There was a delay in the appointment.,Negative
+495,17751,Pediatrics,4,The doctor explained everything clearly.,Positive
+496,2638,Pediatrics,5,The doctor explained everything clearly.,Positive
+497,39619,Orthopedics,2,There was a delay in the appointment.,Negative
+498,26377,Neurology,1,The service was not satisfactory.,Negative
+499,6208,Orthopedics,3,The consultation was okay.,Neutral
+500,25082,Orthopedics,4,The hospital staff were very helpful.,Positive
+501,21525,Orthopedics,3,The hospital service was average.,Neutral
+502,38229,Neurology,1,There was a delay in the appointment.,Negative
+503,19847,Neurology,4,Very good patient care.,Positive
+504,16078,Orthopedics,3,The facilities were satisfactory.,Neutral
+505,4781,Orthopedics,5,Excellent service and clean environment.,Positive
+506,15945,General Medicine,5,The appointment process was smooth.,Positive
+507,2029,Cardiology,3,The overall experience was normal.,Neutral
+508,19281,Cardiology,2,There was a delay in the appointment.,Negative
+509,38730,General Medicine,4,Very good patient care.,Positive
+510,21313,Pediatrics,2,The service was not satisfactory.,Negative
+511,30526,Pediatrics,2,There was a delay in the appointment.,Negative
+512,9722,General Medicine,1,The hospital was crowded.,Negative
+513,4027,Orthopedics,5,The appointment process was smooth.,Positive
+514,4097,Pediatrics,5,The appointment process was smooth.,Positive
+515,33860,Cardiology,3,The hospital service was average.,Neutral
+516,16693,Pediatrics,4,The doctor explained everything clearly.,Positive
+517,19064,General Medicine,2,The hospital was crowded.,Negative
+518,9520,Pediatrics,5,Very good patient care.,Positive
+519,34975,General Medicine,5,The hospital staff were very helpful.,Positive
+520,27584,Orthopedics,4,Very good patient care.,Positive
+521,8641,Pediatrics,4,Very good patient care.,Positive
+522,39032,Orthopedics,3,The consultation was okay.,Neutral
+523,1582,General Medicine,1,The hospital was crowded.,Negative
+524,38798,Orthopedics,4,Very good patient care.,Positive
+525,7706,General Medicine,5,The hospital staff were very helpful.,Positive
+526,35969,Pediatrics,2,The staff response was poor.,Negative
+527,22170,Cardiology,1,The staff response was poor.,Negative
+528,9940,Neurology,5,The doctor explained everything clearly.,Positive
+529,9614,Orthopedics,1,The staff response was poor.,Negative
+530,10022,Neurology,3,The appointment was completed.,Neutral
+531,2715,General Medicine,5,The appointment process was smooth.,Positive
+532,38016,Pediatrics,2,The staff response was poor.,Negative
+533,21548,Neurology,4,Very good patient care.,Positive
+534,29923,Orthopedics,3,The appointment was completed.,Neutral
+535,32554,General Medicine,3,The hospital service was average.,Neutral
+536,9128,General Medicine,1,The hospital was crowded.,Negative
+537,3242,General Medicine,3,The hospital service was average.,Neutral
+538,23831,Cardiology,1,The service was not satisfactory.,Negative
+539,12790,Cardiology,2,There was a delay in the appointment.,Negative
+540,21009,Orthopedics,3,The facilities were satisfactory.,Neutral
+541,37587,General Medicine,4,The doctor explained everything clearly.,Positive
+542,31994,Cardiology,2,There was a delay in the appointment.,Negative
+543,23528,Neurology,1,The waiting time was too long.,Negative
+544,37555,General Medicine,4,The doctor explained everything clearly.,Positive
+545,3391,Cardiology,1,There was a delay in the appointment.,Negative
+546,28558,General Medicine,3,The consultation was okay.,Neutral
+547,9704,General Medicine,5,The doctor explained everything clearly.,Positive
+548,32115,Orthopedics,3,The overall experience was normal.,Neutral
+549,16756,Neurology,2,The hospital was crowded.,Negative
+550,4669,Orthopedics,1,The waiting time was too long.,Negative
+551,15312,General Medicine,5,Very good patient care.,Positive
+552,12187,General Medicine,2,The service was not satisfactory.,Negative
+553,868,Pediatrics,1,The service was not satisfactory.,Negative
+554,6415,Cardiology,2,The staff response was poor.,Negative
+555,38572,General Medicine,1,There was a delay in the appointment.,Negative
+556,5106,Orthopedics,3,The appointment was completed.,Neutral
+557,1401,Pediatrics,4,The appointment process was smooth.,Positive
+558,36807,Cardiology,4,The appointment process was smooth.,Positive
+559,16004,Pediatrics,1,The waiting time was too long.,Negative
+560,10979,Orthopedics,2,The staff response was poor.,Negative
+561,32586,Neurology,4,Excellent service and clean environment.,Positive
+562,5581,Pediatrics,3,The appointment was completed.,Neutral
+563,5329,Neurology,5,The hospital staff were very helpful.,Positive
+564,36895,Orthopedics,1,The staff response was poor.,Negative
+565,9083,General Medicine,5,Very good patient care.,Positive
+566,26327,Neurology,5,Excellent service and clean environment.,Positive
+567,6567,Neurology,3,The facilities were satisfactory.,Neutral
+568,12508,Orthopedics,1,The hospital was crowded.,Negative
+569,37674,Neurology,2,There was a delay in the appointment.,Negative
+570,34031,Pediatrics,1,The waiting time was too long.,Negative
+571,19697,General Medicine,4,The hospital staff were very helpful.,Positive
+572,13743,Orthopedics,5,The hospital staff were very helpful.,Positive
+573,18052,Orthopedics,3,The overall experience was normal.,Neutral
+574,13968,Pediatrics,2,The service was not satisfactory.,Negative
+575,39966,General Medicine,4,Very good patient care.,Positive
+576,38442,Neurology,3,The consultation was okay.,Neutral
+577,13669,General Medicine,5,Excellent service and clean environment.,Positive
+578,21593,Pediatrics,5,Very good patient care.,Positive
+579,32372,Pediatrics,1,The staff response was poor.,Negative
+580,25775,Orthopedics,3,The facilities were satisfactory.,Neutral
+581,34324,Orthopedics,5,Excellent service and clean environment.,Positive
+582,1756,Cardiology,4,The doctor explained everything clearly.,Positive
+583,33479,Orthopedics,3,The facilities were satisfactory.,Neutral
+584,32277,Cardiology,3,The hospital service was average.,Neutral
+585,29623,Pediatrics,2,The hospital was crowded.,Negative
+586,34417,Cardiology,3,The appointment was completed.,Neutral
+587,11401,Pediatrics,3,The overall experience was normal.,Neutral
+588,22857,Pediatrics,2,The service was not satisfactory.,Negative
+589,34521,General Medicine,5,Excellent service and clean environment.,Positive
+590,402,Pediatrics,5,The doctor explained everything clearly.,Positive
+591,14130,Neurology,2,There was a delay in the appointment.,Negative
+592,26141,Neurology,4,The appointment process was smooth.,Positive
+593,25879,Cardiology,4,Excellent service and clean environment.,Positive
+594,21633,Pediatrics,2,The waiting time was too long.,Negative
+595,4062,Orthopedics,4,Excellent service and clean environment.,Positive
+596,25859,General Medicine,3,The hospital service was average.,Neutral
+597,35536,Neurology,2,The waiting time was too long.,Negative
+598,38503,Orthopedics,5,Excellent service and clean environment.,Positive
+599,28450,General Medicine,1,The service was not satisfactory.,Negative
+600,9157,Cardiology,5,Excellent service and clean environment.,Positive
+601,2414,Neurology,2,The hospital was crowded.,Negative
+602,31098,Neurology,3,The facilities were satisfactory.,Neutral
+603,21017,Cardiology,2,The staff response was poor.,Negative
+604,35067,Neurology,1,The waiting time was too long.,Negative
+605,12557,Orthopedics,5,The appointment process was smooth.,Positive
+606,7126,General Medicine,4,The hospital staff were very helpful.,Positive
+607,17713,Orthopedics,4,The hospital staff were very helpful.,Positive
+608,30112,Cardiology,3,The consultation was okay.,Neutral
+609,7348,Cardiology,3,The hospital service was average.,Neutral
+610,13449,General Medicine,3,The facilities were satisfactory.,Neutral
+611,9484,Orthopedics,4,The hospital staff were very helpful.,Positive
+612,16687,Cardiology,2,The hospital was crowded.,Negative
+613,11148,Orthopedics,5,The doctor explained everything clearly.,Positive
+614,22876,Pediatrics,3,The facilities were satisfactory.,Neutral
+615,35609,Orthopedics,4,Excellent service and clean environment.,Positive
+616,38057,Pediatrics,4,Excellent service and clean environment.,Positive
+617,12229,Neurology,5,Excellent service and clean environment.,Positive
+618,33219,Neurology,4,Excellent service and clean environment.,Positive
+619,35183,Neurology,5,The doctor explained everything clearly.,Positive
+620,20496,General Medicine,2,The staff response was poor.,Negative
+621,9116,Orthopedics,3,The overall experience was normal.,Neutral
+622,26094,General Medicine,3,The hospital service was average.,Neutral
+623,6749,General Medicine,5,Excellent service and clean environment.,Positive
+624,20041,General Medicine,2,There was a delay in the appointment.,Negative
+625,37205,Cardiology,1,The service was not satisfactory.,Negative
+626,35480,Cardiology,1,The staff response was poor.,Negative
+627,12929,Orthopedics,4,The appointment process was smooth.,Positive
+628,5210,Neurology,4,Very good patient care.,Positive
+629,39706,Pediatrics,4,Very good patient care.,Positive
+630,35083,General Medicine,4,The doctor explained everything clearly.,Positive
+631,23784,Cardiology,4,Very good patient care.,Positive
+632,33831,Cardiology,4,The hospital staff were very helpful.,Positive
+633,33447,Neurology,5,The doctor explained everything clearly.,Positive
+634,2824,Pediatrics,1,The hospital was crowded.,Negative
+635,10308,Orthopedics,4,Very good patient care.,Positive
+636,5867,Orthopedics,3,The overall experience was normal.,Neutral
+637,191,Pediatrics,5,The appointment process was smooth.,Positive
+638,19101,Neurology,3,The facilities were satisfactory.,Neutral
+639,1389,Orthopedics,3,The consultation was okay.,Neutral
+640,37107,Cardiology,5,The appointment process was smooth.,Positive
+641,873,Neurology,5,The hospital staff were very helpful.,Positive
+642,2057,Cardiology,2,The waiting time was too long.,Negative
+643,25214,Cardiology,3,The appointment was completed.,Neutral
+644,25432,General Medicine,3,The consultation was okay.,Neutral
+645,18988,Neurology,4,The hospital staff were very helpful.,Positive
+646,36560,Orthopedics,3,The consultation was okay.,Neutral
+647,1833,Neurology,4,Excellent service and clean environment.,Positive
+648,28439,Orthopedics,2,The staff response was poor.,Negative
+649,22772,General Medicine,1,The waiting time was too long.,Negative
+650,7029,Pediatrics,2,The service was not satisfactory.,Negative
+651,10153,Pediatrics,5,The doctor explained everything clearly.,Positive
+652,26401,Neurology,5,The appointment process was smooth.,Positive
+653,31560,Neurology,4,The appointment process was smooth.,Positive
+654,19329,Pediatrics,3,The hospital service was average.,Neutral
+655,20093,Neurology,4,The hospital staff were very helpful.,Positive
+656,2022,Cardiology,2,The staff response was poor.,Negative
+657,12897,Pediatrics,4,The hospital staff were very helpful.,Positive
+658,6870,General Medicine,5,The appointment process was smooth.,Positive
+659,25635,Pediatrics,1,There was a delay in the appointment.,Negative
+660,28507,Orthopedics,5,Excellent service and clean environment.,Positive
+661,27793,Pediatrics,2,The hospital was crowded.,Negative
+662,37526,Orthopedics,5,The appointment process was smooth.,Positive
+663,31371,Neurology,1,There was a delay in the appointment.,Negative
+664,36723,General Medicine,5,Excellent service and clean environment.,Positive
+665,1697,General Medicine,1,There was a delay in the appointment.,Negative
+666,19278,Orthopedics,1,There was a delay in the appointment.,Negative
+667,8462,Orthopedics,2,The staff response was poor.,Negative
+668,11184,Neurology,1,There was a delay in the appointment.,Negative
+669,7895,Orthopedics,1,There was a delay in the appointment.,Negative
+670,486,Cardiology,3,The overall experience was normal.,Neutral
+671,17951,General Medicine,3,The facilities were satisfactory.,Neutral
+672,22826,Neurology,3,The facilities were satisfactory.,Neutral
+673,25994,Cardiology,2,The waiting time was too long.,Negative
+674,8553,Cardiology,4,Very good patient care.,Positive
+675,37295,Neurology,4,The appointment process was smooth.,Positive
+676,4281,Pediatrics,2,The service was not satisfactory.,Negative
+677,7683,Cardiology,4,The hospital staff were very helpful.,Positive
+678,23053,Neurology,4,The hospital staff were very helpful.,Positive
+679,30186,Cardiology,2,There was a delay in the appointment.,Negative
+680,21224,Cardiology,1,The service was not satisfactory.,Negative
+681,15686,General Medicine,3,The consultation was okay.,Neutral
+682,21994,Cardiology,1,There was a delay in the appointment.,Negative
+683,28846,Pediatrics,4,The appointment process was smooth.,Positive
+684,34494,Pediatrics,2,The service was not satisfactory.,Negative
+685,39544,Cardiology,2,The hospital was crowded.,Negative
+686,33019,Orthopedics,2,The waiting time was too long.,Negative
+687,33696,Pediatrics,2,The waiting time was too long.,Negative
+688,9922,General Medicine,2,There was a delay in the appointment.,Negative
+689,26308,Orthopedics,5,The hospital staff were very helpful.,Positive
+690,5151,Cardiology,5,The hospital staff were very helpful.,Positive
+691,7157,Cardiology,5,Very good patient care.,Positive
+692,19327,Neurology,1,The waiting time was too long.,Negative
+693,27365,Cardiology,1,The staff response was poor.,Negative
+694,14805,Neurology,3,The consultation was okay.,Neutral
+695,10563,Pediatrics,5,The appointment process was smooth.,Positive
+696,4704,Orthopedics,5,The doctor explained everything clearly.,Positive
+697,7122,Pediatrics,3,The overall experience was normal.,Neutral
+698,19859,Orthopedics,2,The staff response was poor.,Negative
+699,32174,General Medicine,2,The staff response was poor.,Negative
+700,22703,Pediatrics,1,The service was not satisfactory.,Negative
+701,9454,General Medicine,3,The consultation was okay.,Neutral
+702,24567,Neurology,2,The staff response was poor.,Negative
+703,37053,Pediatrics,2,The service was not satisfactory.,Negative
+704,8451,Pediatrics,1,The staff response was poor.,Negative
+705,30515,Pediatrics,1,The service was not satisfactory.,Negative
+706,28890,General Medicine,3,The hospital service was average.,Neutral
+707,39786,Pediatrics,3,The appointment was completed.,Neutral
+708,20095,Cardiology,3,The consultation was okay.,Neutral
+709,34793,Pediatrics,2,The staff response was poor.,Negative
+710,30088,Orthopedics,4,Very good patient care.,Positive
+711,5397,Neurology,4,Excellent service and clean environment.,Positive
+712,24146,Cardiology,4,The appointment process was smooth.,Positive
+713,4141,Orthopedics,4,Very good patient care.,Positive
+714,13589,Cardiology,1,The hospital was crowded.,Negative
+715,17154,Orthopedics,5,The doctor explained everything clearly.,Positive
+716,8532,Pediatrics,1,The service was not satisfactory.,Negative
+717,12378,Cardiology,2,The service was not satisfactory.,Negative
+718,19782,Cardiology,3,The facilities were satisfactory.,Neutral
+719,38479,Cardiology,4,The doctor explained everything clearly.,Positive
+720,17417,Cardiology,2,There was a delay in the appointment.,Negative
+721,39610,Neurology,1,The waiting time was too long.,Negative
+722,2968,Orthopedics,2,The staff response was poor.,Negative
+723,21532,General Medicine,4,The doctor explained everything clearly.,Positive
+724,38725,Pediatrics,4,The appointment process was smooth.,Positive
+725,7957,Neurology,3,The facilities were satisfactory.,Neutral
+726,13272,Pediatrics,4,The doctor explained everything clearly.,Positive
+727,6197,Pediatrics,1,The service was not satisfactory.,Negative
+728,18954,Pediatrics,2,There was a delay in the appointment.,Negative
+729,37541,Cardiology,2,The service was not satisfactory.,Negative
+730,39058,Cardiology,4,The hospital staff were very helpful.,Positive
+731,10056,Pediatrics,3,The hospital service was average.,Neutral
+732,34016,Orthopedics,5,Very good patient care.,Positive
+733,26059,Cardiology,3,The hospital service was average.,Neutral
+734,16829,Neurology,2,The hospital was crowded.,Negative
+735,9561,Orthopedics,5,The doctor explained everything clearly.,Positive
+736,27279,Cardiology,2,The staff response was poor.,Negative
+737,22463,Orthopedics,2,The waiting time was too long.,Negative
+738,8875,Cardiology,2,There was a delay in the appointment.,Negative
+739,27189,Neurology,5,The hospital staff were very helpful.,Positive
+740,33684,General Medicine,4,The appointment process was smooth.,Positive
+741,2366,General Medicine,5,The appointment process was smooth.,Positive
+742,33768,Cardiology,1,The hospital was crowded.,Negative
+743,24411,Neurology,3,The overall experience was normal.,Neutral
+744,12554,Orthopedics,1,There was a delay in the appointment.,Negative
+745,26249,Cardiology,4,The appointment process was smooth.,Positive
+746,31297,Orthopedics,4,Excellent service and clean environment.,Positive
+747,20225,Cardiology,2,The service was not satisfactory.,Negative
+748,35199,Neurology,5,Very good patient care.,Positive
+749,18346,General Medicine,5,The doctor explained everything clearly.,Positive
+750,37004,Orthopedics,3,The consultation was okay.,Neutral
+751,35854,Orthopedics,1,The hospital was crowded.,Negative
+752,9157,General Medicine,4,Very good patient care.,Positive
+753,20508,Orthopedics,4,The doctor explained everything clearly.,Positive
+754,12550,Cardiology,1,The staff response was poor.,Negative
+755,25534,Cardiology,4,The appointment process was smooth.,Positive
+756,790,Neurology,5,Very good patient care.,Positive
+757,4826,Cardiology,5,The hospital staff were very helpful.,Positive
+758,35936,Orthopedics,2,The waiting time was too long.,Negative
+759,25981,Pediatrics,4,The hospital staff were very helpful.,Positive
+760,38310,Neurology,4,Very good patient care.,Positive
+761,16724,Orthopedics,2,The staff response was poor.,Negative
+762,40169,Cardiology,4,The appointment process was smooth.,Positive
+763,35163,Orthopedics,2,The hospital was crowded.,Negative
+764,23207,Orthopedics,2,The hospital was crowded.,Negative
+765,23290,Cardiology,5,The hospital staff were very helpful.,Positive
+766,39389,Pediatrics,5,Very good patient care.,Positive
+767,3818,General Medicine,1,There was a delay in the appointment.,Negative
+768,13649,Pediatrics,2,There was a delay in the appointment.,Negative
+769,37119,Orthopedics,5,The doctor explained everything clearly.,Positive
+770,23159,General Medicine,5,The hospital staff were very helpful.,Positive
+771,17649,Neurology,1,The hospital was crowded.,Negative
+772,14479,Orthopedics,1,The service was not satisfactory.,Negative
+773,5564,Orthopedics,2,The waiting time was too long.,Negative
+774,37385,Neurology,1,The waiting time was too long.,Negative
+775,34076,Neurology,1,The staff response was poor.,Negative
+776,12930,Cardiology,2,There was a delay in the appointment.,Negative
+777,4979,Orthopedics,1,The hospital was crowded.,Negative
+778,35652,Neurology,3,The appointment was completed.,Neutral
+779,1268,Orthopedics,3,The consultation was okay.,Neutral
+780,16649,General Medicine,2,The waiting time was too long.,Negative
+781,9277,Pediatrics,5,The hospital staff were very helpful.,Positive
+782,22663,General Medicine,1,The hospital was crowded.,Negative
+783,25400,Orthopedics,2,The staff response was poor.,Negative
+784,16277,Pediatrics,4,The appointment process was smooth.,Positive
+785,32763,Neurology,5,The hospital staff were very helpful.,Positive
+786,21709,Pediatrics,1,The service was not satisfactory.,Negative
+787,10707,General Medicine,3,The hospital service was average.,Neutral
+788,9018,Pediatrics,5,The doctor explained everything clearly.,Positive
+789,270,Neurology,3,The overall experience was normal.,Neutral
+790,38784,Pediatrics,4,The hospital staff were very helpful.,Positive
+791,3713,Cardiology,1,The staff response was poor.,Negative
+792,14525,General Medicine,3,The hospital service was average.,Neutral
+793,5672,Cardiology,2,The staff response was poor.,Negative
+794,34918,Cardiology,5,The doctor explained everything clearly.,Positive
+795,9925,Pediatrics,1,The hospital was crowded.,Negative
+796,38977,Cardiology,3,The overall experience was normal.,Neutral
+797,12548,Orthopedics,3,The appointment was completed.,Neutral
+798,8288,Pediatrics,4,The hospital staff were very helpful.,Positive
+799,12316,Orthopedics,5,Excellent service and clean environment.,Positive
+800,38900,General Medicine,5,The hospital staff were very helpful.,Positive
+801,18604,Cardiology,4,Excellent service and clean environment.,Positive
+802,13342,Cardiology,2,There was a delay in the appointment.,Negative
+803,19076,Neurology,3,The facilities were satisfactory.,Neutral
+804,27837,Neurology,3,The consultation was okay.,Neutral
+805,26215,Orthopedics,2,The staff response was poor.,Negative
+806,35707,Orthopedics,1,The hospital was crowded.,Negative
+807,5931,Neurology,3,The overall experience was normal.,Neutral
+808,15852,Pediatrics,2,The service was not satisfactory.,Negative
+809,29354,General Medicine,2,The waiting time was too long.,Negative
+810,3739,Neurology,4,Very good patient care.,Positive
+811,37321,General Medicine,1,The waiting time was too long.,Negative
+812,31390,Cardiology,2,The staff response was poor.,Negative
+813,32352,Pediatrics,5,Very good patient care.,Positive
+814,7380,Neurology,2,The waiting time was too long.,Negative
+815,12771,Orthopedics,1,The service was not satisfactory.,Negative
+816,11747,Orthopedics,1,The waiting time was too long.,Negative
+817,32986,Cardiology,3,The hospital service was average.,Neutral
+818,3461,Pediatrics,3,The overall experience was normal.,Neutral
+819,38072,Neurology,5,Very good patient care.,Positive
+820,2925,Neurology,3,The appointment was completed.,Neutral
+821,21311,Cardiology,5,The appointment process was smooth.,Positive
+822,29898,Pediatrics,3,The appointment was completed.,Neutral
+823,31435,General Medicine,3,The appointment was completed.,Neutral
+824,4820,Orthopedics,2,The hospital was crowded.,Negative
+825,37401,Cardiology,1,The hospital was crowded.,Negative
+826,9719,Pediatrics,1,The staff response was poor.,Negative
+827,656,Cardiology,1,The staff response was poor.,Negative
+828,9824,Orthopedics,2,There was a delay in the appointment.,Negative
+829,15225,Pediatrics,1,The service was not satisfactory.,Negative
+830,12001,Orthopedics,5,The appointment process was smooth.,Positive
+831,30574,Pediatrics,5,The appointment process was smooth.,Positive
+832,1311,General Medicine,1,The staff response was poor.,Negative
+833,20825,General Medicine,4,The doctor explained everything clearly.,Positive
+834,37076,Pediatrics,5,The appointment process was smooth.,Positive
+835,29029,Cardiology,3,The hospital service was average.,Neutral
+836,16951,Neurology,3,The facilities were satisfactory.,Neutral
+837,31281,Orthopedics,1,The service was not satisfactory.,Negative
+838,1796,Pediatrics,1,The staff response was poor.,Negative
+839,10533,Neurology,4,Very good patient care.,Positive
+840,9232,General Medicine,3,The facilities were satisfactory.,Neutral
+841,36634,Orthopedics,3,The consultation was okay.,Neutral
+842,10819,General Medicine,5,The doctor explained everything clearly.,Positive
+843,5251,Orthopedics,4,Excellent service and clean environment.,Positive
+844,13518,Pediatrics,3,The overall experience was normal.,Neutral
+845,19421,General Medicine,5,The appointment process was smooth.,Positive
+846,28106,Orthopedics,3,The consultation was okay.,Neutral
+847,27644,Neurology,2,The service was not satisfactory.,Negative
+848,28958,Orthopedics,4,The hospital staff were very helpful.,Positive
+849,39180,Orthopedics,4,Very good patient care.,Positive
+850,29862,Cardiology,1,The waiting time was too long.,Negative
+851,5768,Orthopedics,4,The doctor explained everything clearly.,Positive
+852,38416,Neurology,3,The overall experience was normal.,Neutral
+853,14074,Pediatrics,3,The overall experience was normal.,Neutral
+854,34485,Orthopedics,2,There was a delay in the appointment.,Negative
+855,9669,Cardiology,2,The staff response was poor.,Negative
+856,23140,Pediatrics,2,There was a delay in the appointment.,Negative
+857,27630,Orthopedics,3,The hospital service was average.,Neutral
+858,39787,Pediatrics,3,The consultation was okay.,Neutral
+859,34855,Cardiology,4,The doctor explained everything clearly.,Positive
+860,22560,Neurology,3,The appointment was completed.,Neutral
+861,33442,Cardiology,4,Excellent service and clean environment.,Positive
+862,16888,Cardiology,4,Excellent service and clean environment.,Positive
+863,26939,Cardiology,2,The staff response was poor.,Negative
+864,18344,Neurology,5,The hospital staff were very helpful.,Positive
+865,33272,Orthopedics,3,The consultation was okay.,Neutral
+866,6203,Pediatrics,2,The hospital was crowded.,Negative
+867,2028,Pediatrics,1,The staff response was poor.,Negative
+868,2624,Orthopedics,5,Very good patient care.,Positive
+869,38119,Orthopedics,1,The staff response was poor.,Negative
+870,810,Neurology,4,Excellent service and clean environment.,Positive
+871,4147,General Medicine,1,The waiting time was too long.,Negative
+872,21617,Pediatrics,1,There was a delay in the appointment.,Negative
+873,19398,Cardiology,4,The appointment process was smooth.,Positive
+874,29729,Orthopedics,3,The facilities were satisfactory.,Neutral
+875,1003,Pediatrics,4,The appointment process was smooth.,Positive
+876,11227,Pediatrics,5,The hospital staff were very helpful.,Positive
+877,29265,Cardiology,3,The hospital service was average.,Neutral
+878,27464,Pediatrics,3,The overall experience was normal.,Neutral
+879,33355,Neurology,1,The service was not satisfactory.,Negative
+880,33696,Pediatrics,2,The waiting time was too long.,Negative
+881,6377,Pediatrics,4,The appointment process was smooth.,Positive
+882,10771,Pediatrics,3,The facilities were satisfactory.,Neutral
+883,36565,Neurology,4,Excellent service and clean environment.,Positive
+884,23725,Orthopedics,1,The hospital was crowded.,Negative
+885,20863,General Medicine,4,The doctor explained everything clearly.,Positive
+886,33147,Orthopedics,5,The hospital staff were very helpful.,Positive
+887,37609,General Medicine,5,The doctor explained everything clearly.,Positive
+888,7225,General Medicine,5,The hospital staff were very helpful.,Positive
+889,21417,Orthopedics,3,The facilities were satisfactory.,Neutral
+890,13119,Cardiology,4,The appointment process was smooth.,Positive
+891,3099,General Medicine,5,Very good patient care.,Positive
+892,19552,Cardiology,4,The appointment process was smooth.,Positive
+893,8906,Neurology,3,The facilities were satisfactory.,Neutral
+894,28398,Pediatrics,1,The hospital was crowded.,Negative
+895,11262,Cardiology,4,Very good patient care.,Positive
+896,27533,Orthopedics,1,The staff response was poor.,Negative
+897,4561,General Medicine,1,The waiting time was too long.,Negative
+898,4689,Neurology,5,Very good patient care.,Positive
+899,22045,Pediatrics,3,The overall experience was normal.,Neutral
+900,29478,Neurology,1,There was a delay in the appointment.,Negative
+901,29066,Pediatrics,2,The service was not satisfactory.,Negative
+902,16301,Cardiology,1,The staff response was poor.,Negative
+903,7933,Pediatrics,4,The appointment process was smooth.,Positive
+904,8320,General Medicine,3,The facilities were satisfactory.,Neutral
+905,34334,General Medicine,3,The appointment was completed.,Neutral
+906,25535,Neurology,4,The appointment process was smooth.,Positive
+907,10097,Pediatrics,5,The hospital staff were very helpful.,Positive
+908,39086,Orthopedics,3,The overall experience was normal.,Neutral
+909,39319,Cardiology,2,There was a delay in the appointment.,Negative
+910,20338,Orthopedics,4,Very good patient care.,Positive
+911,17946,Neurology,3,The hospital service was average.,Neutral
+912,3540,Neurology,4,The doctor explained everything clearly.,Positive
+913,24592,General Medicine,4,The appointment process was smooth.,Positive
+914,39492,Orthopedics,2,There was a delay in the appointment.,Negative
+915,24513,Pediatrics,1,The staff response was poor.,Negative
+916,15021,Cardiology,5,The hospital staff were very helpful.,Positive
+917,30948,Orthopedics,4,The doctor explained everything clearly.,Positive
+918,32083,Neurology,3,The consultation was okay.,Neutral
+919,19795,General Medicine,1,The staff response was poor.,Negative
+920,26428,Neurology,5,Excellent service and clean environment.,Positive
+921,4697,Cardiology,2,The hospital was crowded.,Negative
+922,6455,Neurology,4,The doctor explained everything clearly.,Positive
+923,27496,Pediatrics,2,The hospital was crowded.,Negative
+924,13102,Orthopedics,5,Excellent service and clean environment.,Positive
+925,6657,Orthopedics,5,The doctor explained everything clearly.,Positive
+926,36978,Orthopedics,3,The consultation was okay.,Neutral
+927,34820,General Medicine,1,The hospital was crowded.,Negative
+928,30088,Neurology,1,The waiting time was too long.,Negative
+929,3583,Pediatrics,4,Excellent service and clean environment.,Positive
+930,13312,Pediatrics,3,The hospital service was average.,Neutral
+931,20635,Neurology,5,The hospital staff were very helpful.,Positive
+932,7149,Orthopedics,2,The waiting time was too long.,Negative
+933,2469,Pediatrics,3,The facilities were satisfactory.,Neutral
+934,5806,Orthopedics,5,Excellent service and clean environment.,Positive
+935,29340,Orthopedics,2,The service was not satisfactory.,Negative
+936,9459,Cardiology,5,The appointment process was smooth.,Positive
+937,7653,Cardiology,5,Very good patient care.,Positive
+938,8350,Orthopedics,4,The hospital staff were very helpful.,Positive
+939,29652,Pediatrics,2,The staff response was poor.,Negative
+940,22575,Cardiology,4,The doctor explained everything clearly.,Positive
+941,11187,General Medicine,2,The waiting time was too long.,Negative
+942,20040,Pediatrics,2,The service was not satisfactory.,Negative
+943,30443,Cardiology,2,The service was not satisfactory.,Negative
+944,36581,Pediatrics,4,Excellent service and clean environment.,Positive
+945,23688,Cardiology,1,The waiting time was too long.,Negative
+946,35702,General Medicine,5,The hospital staff were very helpful.,Positive
+947,32719,Pediatrics,3,The overall experience was normal.,Neutral
+948,19571,Neurology,1,The hospital was crowded.,Negative
+949,38160,Neurology,5,Excellent service and clean environment.,Positive
+950,18315,Neurology,1,The staff response was poor.,Negative
+951,27046,General Medicine,1,The waiting time was too long.,Negative
+952,21739,Neurology,2,There was a delay in the appointment.,Negative
+953,20757,Orthopedics,1,The waiting time was too long.,Negative
+954,25754,Cardiology,2,The waiting time was too long.,Negative
+955,27271,Pediatrics,5,The appointment process was smooth.,Positive
+956,37287,General Medicine,4,The hospital staff were very helpful.,Positive
+957,22551,Orthopedics,4,The appointment process was smooth.,Positive
+958,9052,Pediatrics,3,The appointment was completed.,Neutral
+959,9439,Pediatrics,5,Very good patient care.,Positive
+960,15152,General Medicine,1,The hospital was crowded.,Negative
+961,1002,Neurology,1,The staff response was poor.,Negative
+962,26216,Neurology,2,The hospital was crowded.,Negative
+963,8783,Pediatrics,5,Very good patient care.,Positive
+964,37519,General Medicine,3,The hospital service was average.,Neutral
+965,15768,General Medicine,5,Excellent service and clean environment.,Positive
+966,30093,Pediatrics,2,The service was not satisfactory.,Negative
+967,18826,Neurology,1,There was a delay in the appointment.,Negative
+968,1532,Neurology,4,The doctor explained everything clearly.,Positive
+969,38623,Orthopedics,3,The facilities were satisfactory.,Neutral
+970,12740,Orthopedics,4,The appointment process was smooth.,Positive
+971,21169,Orthopedics,3,The consultation was okay.,Neutral
+972,2838,General Medicine,3,The facilities were satisfactory.,Neutral
+973,17231,Cardiology,1,The service was not satisfactory.,Negative
+974,1010,General Medicine,2,The staff response was poor.,Negative
+975,14599,Neurology,3,The facilities were satisfactory.,Neutral
+976,32046,Neurology,2,The hospital was crowded.,Negative
+977,20993,Neurology,2,The waiting time was too long.,Negative
+978,15886,General Medicine,4,Very good patient care.,Positive
+979,11020,Neurology,4,Excellent service and clean environment.,Positive
+980,9439,Neurology,4,Excellent service and clean environment.,Positive
+981,21410,Orthopedics,2,The staff response was poor.,Negative
+982,39586,Neurology,5,Very good patient care.,Positive
+983,8484,Pediatrics,2,The staff response was poor.,Negative
+984,30693,Cardiology,5,The appointment process was smooth.,Positive
+985,33075,Pediatrics,3,The overall experience was normal.,Neutral
+986,8493,Orthopedics,3,The hospital service was average.,Neutral
+987,33126,Orthopedics,5,The appointment process was smooth.,Positive
+988,22905,General Medicine,3,The appointment was completed.,Neutral
+989,25211,Orthopedics,5,The appointment process was smooth.,Positive
+990,26673,Orthopedics,2,The service was not satisfactory.,Negative
+991,1589,Orthopedics,4,Very good patient care.,Positive
+992,8115,Neurology,1,The hospital was crowded.,Negative
+993,18947,Cardiology,1,The hospital was crowded.,Negative
+994,34067,Orthopedics,5,The appointment process was smooth.,Positive
+995,23085,Cardiology,2,There was a delay in the appointment.,Negative
+996,17962,Orthopedics,4,The hospital staff were very helpful.,Positive
+997,16910,Pediatrics,5,Excellent service and clean environment.,Positive
+998,9314,Neurology,4,Very good patient care.,Positive
+999,35854,Pediatrics,1,The service was not satisfactory.,Negative
+1000,25977,Pediatrics,5,Excellent service and clean environment.,Positive
+1001,36213,Pediatrics,3,The appointment was completed.,Neutral
+1002,28428,Cardiology,5,The hospital staff were very helpful.,Positive
+1003,143,Pediatrics,5,Very good patient care.,Positive
+1004,2453,Orthopedics,2,The staff response was poor.,Negative
+1005,36439,Neurology,2,There was a delay in the appointment.,Negative
+1006,13602,Orthopedics,3,The overall experience was normal.,Neutral
+1007,18849,Orthopedics,1,There was a delay in the appointment.,Negative
+1008,9087,Neurology,5,Excellent service and clean environment.,Positive
+1009,14801,General Medicine,3,The appointment was completed.,Neutral
+1010,873,General Medicine,2,The service was not satisfactory.,Negative
+1011,4496,Cardiology,1,There was a delay in the appointment.,Negative
+1012,16926,General Medicine,4,The doctor explained everything clearly.,Positive
+1013,36888,General Medicine,1,The service was not satisfactory.,Negative
+1014,17556,Pediatrics,5,The appointment process was smooth.,Positive
+1015,10672,Neurology,4,The appointment process was smooth.,Positive
+1016,18633,Cardiology,4,Very good patient care.,Positive
+1017,8664,Neurology,3,The facilities were satisfactory.,Neutral
+1018,39295,Cardiology,2,The staff response was poor.,Negative
+1019,3104,Orthopedics,4,The doctor explained everything clearly.,Positive
+1020,11082,Orthopedics,3,The consultation was okay.,Neutral
+1021,37846,Orthopedics,5,The doctor explained everything clearly.,Positive
+1022,918,General Medicine,2,The hospital was crowded.,Negative
+1023,24173,Cardiology,5,The doctor explained everything clearly.,Positive
+1024,5353,Cardiology,3,The consultation was okay.,Neutral
+1025,1274,General Medicine,2,The staff response was poor.,Negative
+1026,5470,Neurology,3,The consultation was okay.,Neutral
+1027,2668,General Medicine,3,The appointment was completed.,Neutral
+1028,36398,General Medicine,4,Very good patient care.,Positive
+1029,25477,Orthopedics,4,The hospital staff were very helpful.,Positive
+1030,16313,Pediatrics,5,The hospital staff were very helpful.,Positive
+1031,18388,General Medicine,1,The hospital was crowded.,Negative
+1032,13993,Orthopedics,1,The hospital was crowded.,Negative
+1033,4022,General Medicine,4,Excellent service and clean environment.,Positive
+1034,10721,Pediatrics,2,The waiting time was too long.,Negative
+1035,16014,General Medicine,3,The appointment was completed.,Neutral
+1036,16272,Orthopedics,1,There was a delay in the appointment.,Negative
+1037,29398,Pediatrics,3,The facilities were satisfactory.,Neutral
+1038,19234,Neurology,5,Excellent service and clean environment.,Positive
+1039,838,Cardiology,2,The waiting time was too long.,Negative
+1040,15654,Neurology,3,The hospital service was average.,Neutral
+1041,20021,General Medicine,2,The hospital was crowded.,Negative
+1042,11796,Neurology,5,The appointment process was smooth.,Positive
+1043,15544,General Medicine,5,Very good patient care.,Positive
+1044,37683,Neurology,5,The hospital staff were very helpful.,Positive
+1045,6516,Orthopedics,4,Very good patient care.,Positive
+1046,5525,Neurology,5,The hospital staff were very helpful.,Positive
+1047,37638,Neurology,2,The staff response was poor.,Negative
+1048,16690,Orthopedics,4,The appointment process was smooth.,Positive
+1049,39842,Cardiology,5,The doctor explained everything clearly.,Positive
+1050,36824,Neurology,1,The service was not satisfactory.,Negative
+1051,4587,Cardiology,2,The service was not satisfactory.,Negative
+1052,13796,Cardiology,1,The waiting time was too long.,Negative
+1053,18564,Orthopedics,4,Excellent service and clean environment.,Positive
+1054,34085,General Medicine,1,The staff response was poor.,Negative
+1055,58,Orthopedics,4,Very good patient care.,Positive
+1056,7568,Cardiology,2,The hospital was crowded.,Negative
+1057,36429,Cardiology,5,Excellent service and clean environment.,Positive
+1058,7663,Orthopedics,2,The waiting time was too long.,Negative
+1059,5880,Pediatrics,4,The doctor explained everything clearly.,Positive
+1060,9073,Neurology,2,The waiting time was too long.,Negative
+1061,1113,Pediatrics,3,The facilities were satisfactory.,Neutral
+1062,26276,Pediatrics,3,The overall experience was normal.,Neutral
+1063,15786,General Medicine,4,Very good patient care.,Positive
+1064,8072,Orthopedics,3,The appointment was completed.,Neutral
+1065,6627,Neurology,4,The doctor explained everything clearly.,Positive
+1066,36315,Neurology,3,The overall experience was normal.,Neutral
+1067,8019,Neurology,4,Very good patient care.,Positive
+1068,3346,Pediatrics,4,The hospital staff were very helpful.,Positive
+1069,7317,Pediatrics,4,Very good patient care.,Positive
+1070,38535,General Medicine,3,The facilities were satisfactory.,Neutral
+1071,32192,General Medicine,2,The staff response was poor.,Negative
+1072,39261,Neurology,3,The hospital service was average.,Neutral
+1073,39274,General Medicine,4,The hospital staff were very helpful.,Positive
+1074,15690,General Medicine,4,The hospital staff were very helpful.,Positive
+1075,32566,General Medicine,1,There was a delay in the appointment.,Negative
+1076,11342,General Medicine,3,The overall experience was normal.,Neutral
+1077,35151,Orthopedics,5,Excellent service and clean environment.,Positive
+1078,25742,Cardiology,1,The waiting time was too long.,Negative
+1079,26808,General Medicine,2,The hospital was crowded.,Negative
+1080,1245,General Medicine,5,Excellent service and clean environment.,Positive
+1081,31336,General Medicine,3,The consultation was okay.,Neutral
+1082,39994,Cardiology,3,The overall experience was normal.,Neutral
+1083,8058,Neurology,1,The waiting time was too long.,Negative
+1084,7471,General Medicine,2,There was a delay in the appointment.,Negative
+1085,21330,Cardiology,2,There was a delay in the appointment.,Negative
+1086,37154,Orthopedics,2,There was a delay in the appointment.,Negative
+1087,22627,Orthopedics,4,Excellent service and clean environment.,Positive
+1088,21743,Cardiology,2,The service was not satisfactory.,Negative
+1089,14522,Pediatrics,3,The overall experience was normal.,Neutral
+1090,39651,General Medicine,4,Very good patient care.,Positive
+1091,8417,Neurology,1,There was a delay in the appointment.,Negative
+1092,10100,Pediatrics,5,The hospital staff were very helpful.,Positive
+1093,13716,Pediatrics,5,Excellent service and clean environment.,Positive
+1094,38738,General Medicine,3,The consultation was okay.,Neutral
+1095,38555,Pediatrics,1,The waiting time was too long.,Negative
+1096,26466,Pediatrics,1,There was a delay in the appointment.,Negative
+1097,20547,Orthopedics,4,The hospital staff were very helpful.,Positive
+1098,31416,General Medicine,2,There was a delay in the appointment.,Negative
+1099,22502,Pediatrics,1,The waiting time was too long.,Negative
+1100,32461,Neurology,5,The hospital staff were very helpful.,Positive
+1101,17458,Cardiology,5,Very good patient care.,Positive
+1102,5649,Orthopedics,5,Excellent service and clean environment.,Positive
+1103,2390,General Medicine,3,The facilities were satisfactory.,Neutral
+1104,37763,Neurology,2,The service was not satisfactory.,Negative
+1105,16377,Orthopedics,2,There was a delay in the appointment.,Negative
+1106,34089,Pediatrics,4,The appointment process was smooth.,Positive
+1107,24741,General Medicine,4,Very good patient care.,Positive
+1108,13321,Neurology,3,The consultation was okay.,Neutral
+1109,16228,Pediatrics,3,The overall experience was normal.,Neutral
+1110,16413,Pediatrics,4,The doctor explained everything clearly.,Positive
+1111,10136,General Medicine,4,The doctor explained everything clearly.,Positive
+1112,32424,General Medicine,5,The appointment process was smooth.,Positive
+1113,19575,Pediatrics,5,Very good patient care.,Positive
+1114,10739,Neurology,4,The doctor explained everything clearly.,Positive
+1115,38171,Cardiology,3,The appointment was completed.,Neutral
+1116,38896,General Medicine,3,The hospital service was average.,Neutral
+1117,20537,Cardiology,2,The hospital was crowded.,Negative
+1118,34834,Orthopedics,2,The waiting time was too long.,Negative
+1119,23079,General Medicine,2,The waiting time was too long.,Negative
+1120,23333,Cardiology,2,The hospital was crowded.,Negative
+1121,22130,General Medicine,3,The consultation was okay.,Neutral
+1122,34604,General Medicine,3,The appointment was completed.,Neutral
+1123,16090,Cardiology,2,The staff response was poor.,Negative
+1124,6089,Neurology,3,The facilities were satisfactory.,Neutral
+1125,7602,Orthopedics,4,The hospital staff were very helpful.,Positive
+1126,20377,General Medicine,2,The hospital was crowded.,Negative
+1127,5781,Neurology,3,The facilities were satisfactory.,Neutral
+1128,2032,General Medicine,4,The hospital staff were very helpful.,Positive
+1129,24652,Pediatrics,1,The hospital was crowded.,Negative
+1130,20881,Orthopedics,1,The staff response was poor.,Negative
+1131,22849,Orthopedics,4,The hospital staff were very helpful.,Positive
+1132,16522,Cardiology,4,The doctor explained everything clearly.,Positive
+1133,35855,Orthopedics,4,Excellent service and clean environment.,Positive
+1134,8709,Orthopedics,3,The appointment was completed.,Neutral
+1135,5258,General Medicine,3,The appointment was completed.,Neutral
+1136,1051,Orthopedics,1,The waiting time was too long.,Negative
+1137,1511,Cardiology,1,There was a delay in the appointment.,Negative
+1138,12031,General Medicine,1,The staff response was poor.,Negative
+1139,14950,Neurology,2,The service was not satisfactory.,Negative
+1140,9097,Cardiology,5,The appointment process was smooth.,Positive
+1141,10932,Pediatrics,3,The overall experience was normal.,Neutral
+1142,20740,Neurology,5,The doctor explained everything clearly.,Positive
+1143,3627,Orthopedics,4,Excellent service and clean environment.,Positive
+1144,10120,Neurology,2,The staff response was poor.,Negative
+1145,1511,Pediatrics,2,There was a delay in the appointment.,Negative
+1146,28432,Pediatrics,3,The hospital service was average.,Neutral
+1147,20710,Cardiology,1,The hospital was crowded.,Negative
+1148,36735,General Medicine,1,There was a delay in the appointment.,Negative
+1149,15989,General Medicine,3,The consultation was okay.,Neutral
+1150,19207,General Medicine,2,There was a delay in the appointment.,Negative
+1151,24498,Cardiology,4,The hospital staff were very helpful.,Positive
+1152,18875,Pediatrics,1,The waiting time was too long.,Negative
+1153,34141,Cardiology,1,The hospital was crowded.,Negative
+1154,39234,Cardiology,5,Very good patient care.,Positive
+1155,31904,General Medicine,2,The staff response was poor.,Negative
+1156,16422,Neurology,1,The hospital was crowded.,Negative
+1157,34396,General Medicine,1,The staff response was poor.,Negative
+1158,23614,Pediatrics,2,The service was not satisfactory.,Negative
+1159,31998,Neurology,1,There was a delay in the appointment.,Negative
+1160,25973,General Medicine,1,The service was not satisfactory.,Negative
+1161,5452,Neurology,3,The overall experience was normal.,Neutral
+1162,10806,General Medicine,4,Excellent service and clean environment.,Positive
+1163,21897,Cardiology,1,There was a delay in the appointment.,Negative
+1164,32707,General Medicine,5,The hospital staff were very helpful.,Positive
+1165,24216,General Medicine,2,The waiting time was too long.,Negative
+1166,15964,General Medicine,3,The overall experience was normal.,Neutral
+1167,22582,General Medicine,5,Very good patient care.,Positive
+1168,28460,General Medicine,4,Excellent service and clean environment.,Positive
+1169,28836,Orthopedics,3,The hospital service was average.,Neutral
+1170,10052,Neurology,1,There was a delay in the appointment.,Negative
+1171,27848,General Medicine,1,The waiting time was too long.,Negative
+1172,25756,Pediatrics,5,The hospital staff were very helpful.,Positive
+1173,31229,Neurology,2,The waiting time was too long.,Negative
+1174,3168,Orthopedics,5,The appointment process was smooth.,Positive
+1175,11960,Orthopedics,3,The appointment was completed.,Neutral
+1176,25540,Cardiology,2,There was a delay in the appointment.,Negative
+1177,36484,Cardiology,5,The doctor explained everything clearly.,Positive
+1178,30596,Neurology,3,The facilities were satisfactory.,Neutral
+1179,24913,Pediatrics,3,The consultation was okay.,Neutral
+1180,20891,General Medicine,3,The overall experience was normal.,Neutral
+1181,1860,Pediatrics,3,The facilities were satisfactory.,Neutral
+1182,4587,Pediatrics,2,The waiting time was too long.,Negative
+1183,35842,Cardiology,3,The appointment was completed.,Neutral
+1184,11442,Neurology,3,The appointment was completed.,Neutral
+1185,35260,Neurology,5,The hospital staff were very helpful.,Positive
+1186,32889,Cardiology,1,There was a delay in the appointment.,Negative
+1187,13011,Cardiology,5,The doctor explained everything clearly.,Positive
+1188,32479,Pediatrics,4,The hospital staff were very helpful.,Positive
+1189,19516,Cardiology,1,The waiting time was too long.,Negative
+1190,24182,General Medicine,3,The overall experience was normal.,Neutral
+1191,6676,General Medicine,5,The appointment process was smooth.,Positive
+1192,13692,Cardiology,2,The staff response was poor.,Negative
+1193,17110,Orthopedics,1,The waiting time was too long.,Negative
+1194,22310,Pediatrics,2,The staff response was poor.,Negative
+1195,8173,Orthopedics,5,Excellent service and clean environment.,Positive
+1196,21143,Neurology,4,The doctor explained everything clearly.,Positive
+1197,6265,Cardiology,3,The appointment was completed.,Neutral
+1198,11500,General Medicine,5,The appointment process was smooth.,Positive
+1199,29779,Orthopedics,3,The appointment was completed.,Neutral
+1200,8502,Pediatrics,1,There was a delay in the appointment.,Negative
+1201,29983,Pediatrics,5,The doctor explained everything clearly.,Positive
+1202,1913,General Medicine,5,Excellent service and clean environment.,Positive
+1203,18082,Pediatrics,2,The service was not satisfactory.,Negative
+1204,16540,Pediatrics,2,The staff response was poor.,Negative
+1205,1218,General Medicine,3,The consultation was okay.,Neutral
+1206,33581,Neurology,1,The staff response was poor.,Negative
+1207,17783,General Medicine,4,The appointment process was smooth.,Positive
+1208,37462,Orthopedics,5,The appointment process was smooth.,Positive
+1209,2464,General Medicine,5,Excellent service and clean environment.,Positive
+1210,17596,General Medicine,1,The staff response was poor.,Negative
+1211,20662,Pediatrics,4,Very good patient care.,Positive
+1212,11429,General Medicine,4,Excellent service and clean environment.,Positive
+1213,15864,General Medicine,4,The hospital staff were very helpful.,Positive
+1214,26730,General Medicine,2,The staff response was poor.,Negative
+1215,35267,General Medicine,2,The staff response was poor.,Negative
+1216,620,Pediatrics,5,Very good patient care.,Positive
+1217,35471,Orthopedics,2,The hospital was crowded.,Negative
+1218,28905,General Medicine,4,The appointment process was smooth.,Positive
+1219,21757,General Medicine,1,The staff response was poor.,Negative
+1220,4317,Orthopedics,5,Very good patient care.,Positive
+1221,19338,Neurology,3,The hospital service was average.,Neutral
+1222,9607,Neurology,3,The overall experience was normal.,Neutral
+1223,29065,Neurology,1,The hospital was crowded.,Negative
+1224,22211,Neurology,4,Excellent service and clean environment.,Positive
+1225,26561,Orthopedics,5,The appointment process was smooth.,Positive
+1226,569,Orthopedics,4,Excellent service and clean environment.,Positive
+1227,10515,Neurology,5,Excellent service and clean environment.,Positive
+1228,37988,Neurology,3,The consultation was okay.,Neutral
+1229,15861,Neurology,4,The hospital staff were very helpful.,Positive
+1230,15141,Orthopedics,2,The waiting time was too long.,Negative
+1231,15934,Neurology,5,Very good patient care.,Positive
+1232,21063,General Medicine,1,The waiting time was too long.,Negative
+1233,26922,Orthopedics,4,The appointment process was smooth.,Positive
+1234,36816,General Medicine,2,The staff response was poor.,Negative
+1235,38635,General Medicine,5,The hospital staff were very helpful.,Positive
+1236,919,Cardiology,4,The hospital staff were very helpful.,Positive
+1237,6570,Cardiology,5,Excellent service and clean environment.,Positive
+1238,31569,Neurology,5,The appointment process was smooth.,Positive
+1239,4893,Neurology,4,Very good patient care.,Positive
+1240,23664,Cardiology,2,The service was not satisfactory.,Negative
+1241,6289,Pediatrics,1,The hospital was crowded.,Negative
+1242,34885,Cardiology,3,The facilities were satisfactory.,Neutral
+1243,30852,Orthopedics,4,Excellent service and clean environment.,Positive
+1244,12681,General Medicine,2,The staff response was poor.,Negative
+1245,29306,General Medicine,3,The overall experience was normal.,Neutral
+1246,32992,Cardiology,4,Excellent service and clean environment.,Positive
+1247,22123,Pediatrics,3,The overall experience was normal.,Neutral
+1248,37258,Pediatrics,2,The hospital was crowded.,Negative
+1249,37189,Neurology,5,The hospital staff were very helpful.,Positive
+1250,19889,Pediatrics,1,The staff response was poor.,Negative
+1251,19049,Neurology,4,The appointment process was smooth.,Positive
+1252,17226,Pediatrics,1,The waiting time was too long.,Negative
+1253,36601,Pediatrics,4,The appointment process was smooth.,Positive
+1254,5295,General Medicine,5,The doctor explained everything clearly.,Positive
+1255,37074,General Medicine,1,The hospital was crowded.,Negative
+1256,22557,General Medicine,1,The hospital was crowded.,Negative
+1257,9495,Cardiology,2,The staff response was poor.,Negative
+1258,5150,Orthopedics,2,The waiting time was too long.,Negative
+1259,5624,Orthopedics,1,The staff response was poor.,Negative
+1260,6528,General Medicine,5,The appointment process was smooth.,Positive
+1261,33886,Cardiology,3,The appointment was completed.,Neutral
+1262,31048,General Medicine,4,Very good patient care.,Positive
+1263,19870,General Medicine,3,The overall experience was normal.,Neutral
+1264,19868,Neurology,2,There was a delay in the appointment.,Negative
+1265,2188,Neurology,2,The staff response was poor.,Negative
+1266,37799,General Medicine,4,Very good patient care.,Positive
+1267,15060,Orthopedics,5,The doctor explained everything clearly.,Positive
+1268,34045,General Medicine,1,The staff response was poor.,Negative
+1269,31259,General Medicine,1,The service was not satisfactory.,Negative
+1270,5098,Pediatrics,3,The hospital service was average.,Neutral
+1271,32035,Cardiology,4,The appointment process was smooth.,Positive
+1272,933,Orthopedics,5,Very good patient care.,Positive
+1273,5298,Neurology,4,The appointment process was smooth.,Positive
+1274,35225,General Medicine,4,Very good patient care.,Positive
+1275,9032,Cardiology,1,There was a delay in the appointment.,Negative
+1276,11493,General Medicine,3,The hospital service was average.,Neutral
+1277,25641,General Medicine,5,Very good patient care.,Positive
+1278,8302,Neurology,3,The appointment was completed.,Neutral
+1279,28641,Neurology,1,The staff response was poor.,Negative
+1280,7313,Cardiology,5,The hospital staff were very helpful.,Positive
+1281,2048,Orthopedics,1,The service was not satisfactory.,Negative
+1282,5006,Orthopedics,5,The appointment process was smooth.,Positive
+1283,24067,General Medicine,3,The facilities were satisfactory.,Neutral
+1284,32726,Cardiology,2,The waiting time was too long.,Negative
+1285,15958,Cardiology,2,The hospital was crowded.,Negative
+1286,31361,Orthopedics,3,The overall experience was normal.,Neutral
+1287,31287,General Medicine,4,Very good patient care.,Positive
+1288,28754,Pediatrics,1,The hospital was crowded.,Negative
+1289,33460,Orthopedics,2,The waiting time was too long.,Negative
+1290,30934,Cardiology,4,Excellent service and clean environment.,Positive
+1291,32391,Pediatrics,2,The service was not satisfactory.,Negative
+1292,7363,Cardiology,3,The facilities were satisfactory.,Neutral
+1293,18694,Cardiology,3,The appointment was completed.,Neutral
+1294,26415,Cardiology,4,The hospital staff were very helpful.,Positive
+1295,7268,Pediatrics,4,The hospital staff were very helpful.,Positive
+1296,10863,Cardiology,2,The waiting time was too long.,Negative
+1297,22775,Orthopedics,2,The waiting time was too long.,Negative
+1298,17720,General Medicine,3,The overall experience was normal.,Neutral
+1299,27200,Cardiology,2,The waiting time was too long.,Negative
+1300,7048,General Medicine,5,Excellent service and clean environment.,Positive
+1301,10727,Orthopedics,2,The hospital was crowded.,Negative
+1302,32487,Cardiology,2,The waiting time was too long.,Negative
+1303,19395,General Medicine,4,Very good patient care.,Positive
+1304,32464,Neurology,3,The consultation was okay.,Neutral
+1305,10181,General Medicine,1,The service was not satisfactory.,Negative
+1306,23011,Pediatrics,4,Very good patient care.,Positive
+1307,1003,Neurology,2,The service was not satisfactory.,Negative
+1308,454,Cardiology,2,The hospital was crowded.,Negative
+1309,11650,Orthopedics,2,There was a delay in the appointment.,Negative
+1310,5554,General Medicine,2,The service was not satisfactory.,Negative
+1311,21563,General Medicine,1,The staff response was poor.,Negative
+1312,39336,Neurology,2,The waiting time was too long.,Negative
+1313,39146,Orthopedics,3,The appointment was completed.,Neutral
+1314,21861,General Medicine,4,The hospital staff were very helpful.,Positive
+1315,27187,Neurology,4,The doctor explained everything clearly.,Positive
+1316,22894,Cardiology,1,The staff response was poor.,Negative
+1317,1275,General Medicine,4,The doctor explained everything clearly.,Positive
+1318,38943,Neurology,4,The appointment process was smooth.,Positive
+1319,15131,Pediatrics,1,The service was not satisfactory.,Negative
+1320,32174,Cardiology,1,The staff response was poor.,Negative
+1321,31927,Pediatrics,5,Very good patient care.,Positive
+1322,30915,Orthopedics,3,The consultation was okay.,Neutral
+1323,18663,Pediatrics,2,The hospital was crowded.,Negative
+1324,22202,Pediatrics,3,The hospital service was average.,Neutral
+1325,37191,Pediatrics,5,The appointment process was smooth.,Positive
+1326,8739,Neurology,3,The facilities were satisfactory.,Neutral
+1327,26260,Cardiology,5,Excellent service and clean environment.,Positive
+1328,28136,Pediatrics,4,The hospital staff were very helpful.,Positive
+1329,35385,Neurology,5,The hospital staff were very helpful.,Positive
+1330,22151,Cardiology,2,The waiting time was too long.,Negative
+1331,30073,General Medicine,2,There was a delay in the appointment.,Negative
+1332,24498,General Medicine,5,Excellent service and clean environment.,Positive
+1333,13993,Pediatrics,2,The hospital was crowded.,Negative
+1334,17427,Cardiology,5,Very good patient care.,Positive
+1335,16720,Orthopedics,3,The facilities were satisfactory.,Neutral
+1336,23660,Cardiology,1,The staff response was poor.,Negative
+1337,16061,Cardiology,5,The appointment process was smooth.,Positive
+1338,26759,Neurology,5,Very good patient care.,Positive
+1339,20886,Neurology,4,Very good patient care.,Positive
+1340,7330,Pediatrics,3,The hospital service was average.,Neutral
+1341,33135,General Medicine,3,The appointment was completed.,Neutral
+1342,9004,Neurology,2,There was a delay in the appointment.,Negative
+1343,17174,Pediatrics,2,The waiting time was too long.,Negative
+1344,20133,Cardiology,4,Excellent service and clean environment.,Positive
+1345,19115,Pediatrics,3,The facilities were satisfactory.,Neutral
+1346,20637,General Medicine,5,The appointment process was smooth.,Positive
+1347,39457,General Medicine,3,The hospital service was average.,Neutral
+1348,17724,Cardiology,4,The appointment process was smooth.,Positive
+1349,9599,Neurology,2,The service was not satisfactory.,Negative
+1350,34642,General Medicine,2,The hospital was crowded.,Negative
+1351,9653,Pediatrics,4,The hospital staff were very helpful.,Positive
+1352,6372,Cardiology,1,There was a delay in the appointment.,Negative
+1353,4478,General Medicine,3,The consultation was okay.,Neutral
+1354,32247,Cardiology,2,The hospital was crowded.,Negative
+1355,16537,General Medicine,5,The doctor explained everything clearly.,Positive
+1356,4402,General Medicine,5,The appointment process was smooth.,Positive
+1357,18374,Cardiology,4,The doctor explained everything clearly.,Positive
+1358,22830,Neurology,2,There was a delay in the appointment.,Negative
+1359,12931,Neurology,3,The consultation was okay.,Neutral
+1360,18481,Neurology,2,The service was not satisfactory.,Negative
+1361,5341,Pediatrics,2,The service was not satisfactory.,Negative
+1362,30718,Orthopedics,2,There was a delay in the appointment.,Negative
+1363,34783,General Medicine,1,The waiting time was too long.,Negative
+1364,13360,Cardiology,4,The doctor explained everything clearly.,Positive
+1365,18632,Pediatrics,1,The hospital was crowded.,Negative
+1366,14787,Neurology,5,Excellent service and clean environment.,Positive
+1367,6561,Cardiology,4,Excellent service and clean environment.,Positive
+1368,26634,Pediatrics,4,The hospital staff were very helpful.,Positive
+1369,27331,Orthopedics,4,The hospital staff were very helpful.,Positive
+1370,196,Neurology,3,The appointment was completed.,Neutral
+1371,39961,General Medicine,4,The hospital staff were very helpful.,Positive
+1372,8891,General Medicine,4,The doctor explained everything clearly.,Positive
+1373,11754,Pediatrics,3,The hospital service was average.,Neutral
+1374,23647,General Medicine,1,The service was not satisfactory.,Negative
+1375,36221,General Medicine,3,The facilities were satisfactory.,Neutral
+1376,1065,Orthopedics,3,The overall experience was normal.,Neutral
+1377,38176,Cardiology,1,The hospital was crowded.,Negative
+1378,26189,Pediatrics,3,The overall experience was normal.,Neutral
+1379,16368,General Medicine,2,The hospital was crowded.,Negative
+1380,529,General Medicine,5,Very good patient care.,Positive
+1381,26062,Pediatrics,2,The staff response was poor.,Negative
+1382,13418,Pediatrics,1,The staff response was poor.,Negative
+1383,24413,Orthopedics,3,The facilities were satisfactory.,Neutral
+1384,16033,Orthopedics,5,Excellent service and clean environment.,Positive
+1385,28011,Neurology,4,The appointment process was smooth.,Positive
+1386,25903,Cardiology,3,The facilities were satisfactory.,Neutral
+1387,10109,Neurology,4,The hospital staff were very helpful.,Positive
+1388,34646,Neurology,4,The appointment process was smooth.,Positive
+1389,3801,Orthopedics,1,The hospital was crowded.,Negative
+1390,7241,Cardiology,1,The waiting time was too long.,Negative
+1391,13835,Neurology,4,Very good patient care.,Positive
+1392,19580,Neurology,3,The overall experience was normal.,Neutral
+1393,6412,Neurology,2,The hospital was crowded.,Negative
+1394,18249,Orthopedics,4,The appointment process was smooth.,Positive
+1395,21300,Neurology,5,Excellent service and clean environment.,Positive
+1396,34490,Orthopedics,1,The service was not satisfactory.,Negative
+1397,31067,Orthopedics,4,Very good patient care.,Positive
+1398,13742,Neurology,1,There was a delay in the appointment.,Negative
+1399,27429,Cardiology,1,The staff response was poor.,Negative
+1400,5664,General Medicine,4,The doctor explained everything clearly.,Positive
+1401,29415,Neurology,2,The hospital was crowded.,Negative
+1402,23767,General Medicine,2,There was a delay in the appointment.,Negative
+1403,34595,Neurology,4,The appointment process was smooth.,Positive
+1404,7211,Cardiology,1,The staff response was poor.,Negative
+1405,17092,Neurology,1,The waiting time was too long.,Negative
+1406,37042,Orthopedics,4,Very good patient care.,Positive
+1407,31996,Cardiology,5,Very good patient care.,Positive
+1408,21613,Orthopedics,4,Excellent service and clean environment.,Positive
+1409,34418,Cardiology,3,The consultation was okay.,Neutral
+1410,10679,Pediatrics,2,The service was not satisfactory.,Negative
+1411,34776,Orthopedics,2,There was a delay in the appointment.,Negative
+1412,7155,General Medicine,3,The hospital service was average.,Neutral
+1413,702,Orthopedics,1,The hospital was crowded.,Negative
+1414,6135,Orthopedics,3,The facilities were satisfactory.,Neutral
+1415,37124,Cardiology,3,The appointment was completed.,Neutral
+1416,28950,Neurology,3,The facilities were satisfactory.,Neutral
+1417,39306,Neurology,5,The hospital staff were very helpful.,Positive
+1418,10719,Orthopedics,1,The service was not satisfactory.,Negative
+1419,19593,Pediatrics,5,The hospital staff were very helpful.,Positive
+1420,6463,Cardiology,1,The service was not satisfactory.,Negative
+1421,19336,Cardiology,3,The overall experience was normal.,Neutral
+1422,21064,General Medicine,4,The doctor explained everything clearly.,Positive
+1423,5092,Cardiology,2,The service was not satisfactory.,Negative
+1424,33907,Neurology,1,The service was not satisfactory.,Negative
+1425,32680,General Medicine,5,The doctor explained everything clearly.,Positive
+1426,15956,Pediatrics,5,Excellent service and clean environment.,Positive
+1427,21672,Pediatrics,3,The facilities were satisfactory.,Neutral
+1428,31542,Orthopedics,4,The hospital staff were very helpful.,Positive
+1429,9197,General Medicine,5,Very good patient care.,Positive
+1430,34458,Pediatrics,1,The hospital was crowded.,Negative
+1431,9540,Pediatrics,1,The hospital was crowded.,Negative
+1432,33925,Neurology,3,The consultation was okay.,Neutral
+1433,16544,Pediatrics,5,The appointment process was smooth.,Positive
+1434,27568,Orthopedics,5,Very good patient care.,Positive
+1435,37563,Pediatrics,4,The appointment process was smooth.,Positive
+1436,30021,Pediatrics,3,The consultation was okay.,Neutral
+1437,38306,General Medicine,3,The hospital service was average.,Neutral
+1438,11767,Orthopedics,3,The hospital service was average.,Neutral
+1439,20106,Orthopedics,3,The facilities were satisfactory.,Neutral
+1440,23997,Neurology,4,The appointment process was smooth.,Positive
+1441,1886,Orthopedics,3,The consultation was okay.,Neutral
+1442,15727,Orthopedics,3,The consultation was okay.,Neutral
+1443,29815,Orthopedics,5,The appointment process was smooth.,Positive
+1444,39333,Cardiology,2,The waiting time was too long.,Negative
+1445,28665,Cardiology,2,The hospital was crowded.,Negative
+1446,15317,Neurology,2,The hospital was crowded.,Negative
+1447,14731,Cardiology,5,The hospital staff were very helpful.,Positive
+1448,11265,Neurology,1,There was a delay in the appointment.,Negative
+1449,35418,Neurology,1,The waiting time was too long.,Negative
+1450,1023,General Medicine,1,The waiting time was too long.,Negative
+1451,3463,Pediatrics,3,The hospital service was average.,Neutral
+1452,8926,Neurology,2,There was a delay in the appointment.,Negative
+1453,23069,Neurology,3,The overall experience was normal.,Neutral
+1454,29229,Pediatrics,3,The hospital service was average.,Neutral
+1455,26947,Cardiology,4,The doctor explained everything clearly.,Positive
+1456,32310,General Medicine,3,The appointment was completed.,Neutral
+1457,14233,Orthopedics,2,The staff response was poor.,Negative
+1458,2762,Cardiology,5,Very good patient care.,Positive
+1459,11414,Orthopedics,5,The appointment process was smooth.,Positive
+1460,12064,General Medicine,5,The appointment process was smooth.,Positive
+1461,2103,Cardiology,1,The hospital was crowded.,Negative
+1462,25547,Cardiology,3,The overall experience was normal.,Neutral
+1463,27347,General Medicine,3,The overall experience was normal.,Neutral
+1464,18516,Orthopedics,5,Very good patient care.,Positive
+1465,36550,Neurology,4,Excellent service and clean environment.,Positive
+1466,23752,Cardiology,5,The doctor explained everything clearly.,Positive
+1467,12737,Orthopedics,3,The hospital service was average.,Neutral
+1468,33408,Cardiology,4,The doctor explained everything clearly.,Positive
+1469,26159,Pediatrics,5,Excellent service and clean environment.,Positive
+1470,1499,Cardiology,4,Very good patient care.,Positive
+1471,37860,Pediatrics,5,Excellent service and clean environment.,Positive
+1472,15803,General Medicine,4,Excellent service and clean environment.,Positive
+1473,15315,Cardiology,3,The hospital service was average.,Neutral
+1474,39623,Cardiology,5,Very good patient care.,Positive
+1475,16315,General Medicine,2,There was a delay in the appointment.,Negative
+1476,32180,Cardiology,1,There was a delay in the appointment.,Negative
+1477,27276,General Medicine,3,The hospital service was average.,Neutral
+1478,1961,Neurology,3,The appointment was completed.,Neutral
+1479,13595,Pediatrics,1,The staff response was poor.,Negative
+1480,11561,Pediatrics,2,The service was not satisfactory.,Negative
+1481,39664,General Medicine,4,The doctor explained everything clearly.,Positive
+1482,28825,Pediatrics,5,The doctor explained everything clearly.,Positive
+1483,24956,General Medicine,1,There was a delay in the appointment.,Negative
+1484,21520,General Medicine,3,The overall experience was normal.,Neutral
+1485,6359,Neurology,2,The hospital was crowded.,Negative
+1486,15452,Orthopedics,2,The staff response was poor.,Negative
+1487,15385,Cardiology,5,The doctor explained everything clearly.,Positive
+1488,39944,Cardiology,5,The appointment process was smooth.,Positive
+1489,19129,General Medicine,4,The hospital staff were very helpful.,Positive
+1490,29671,Cardiology,3,The consultation was okay.,Neutral
+1491,6127,General Medicine,3,The consultation was okay.,Neutral
+1492,23602,Cardiology,1,The service was not satisfactory.,Negative
+1493,10108,Pediatrics,1,The hospital was crowded.,Negative
+1494,39298,Neurology,5,The hospital staff were very helpful.,Positive
+1495,36306,General Medicine,1,The service was not satisfactory.,Negative
+1496,27722,Orthopedics,2,The staff response was poor.,Negative
+1497,1508,General Medicine,3,The overall experience was normal.,Neutral
+1498,29730,Cardiology,3,The overall experience was normal.,Neutral
+1499,8543,Orthopedics,1,The service was not satisfactory.,Negative
+1500,5616,Cardiology,5,The doctor explained everything clearly.,Positive
+1501,2145,Pediatrics,3,The appointment was completed.,Neutral
+1502,9843,Neurology,2,The service was not satisfactory.,Negative
+1503,26262,Pediatrics,1,There was a delay in the appointment.,Negative
+1504,24329,Neurology,2,There was a delay in the appointment.,Negative
+1505,9363,Pediatrics,4,Excellent service and clean environment.,Positive
+1506,35909,Cardiology,5,Excellent service and clean environment.,Positive
+1507,20870,Orthopedics,1,The service was not satisfactory.,Negative
+1508,38575,Orthopedics,3,The facilities were satisfactory.,Neutral
+1509,38485,General Medicine,1,The staff response was poor.,Negative
+1510,33423,Cardiology,4,Excellent service and clean environment.,Positive
+1511,1122,Orthopedics,1,The hospital was crowded.,Negative
+1512,15709,General Medicine,5,The hospital staff were very helpful.,Positive
+1513,13502,Cardiology,1,The hospital was crowded.,Negative
+1514,20432,Pediatrics,4,The doctor explained everything clearly.,Positive
+1515,24755,Orthopedics,1,The service was not satisfactory.,Negative
+1516,34581,Neurology,5,Excellent service and clean environment.,Positive
+1517,35536,General Medicine,4,The doctor explained everything clearly.,Positive
+1518,13283,Cardiology,4,The doctor explained everything clearly.,Positive
+1519,10840,Orthopedics,1,The waiting time was too long.,Negative
+1520,5479,Cardiology,2,The staff response was poor.,Negative
+1521,36039,Pediatrics,1,The staff response was poor.,Negative
+1522,40125,Pediatrics,2,The hospital was crowded.,Negative
+1523,13679,Neurology,3,The appointment was completed.,Neutral
+1524,14898,General Medicine,2,The service was not satisfactory.,Negative
+1525,23345,Pediatrics,4,Very good patient care.,Positive
+1526,9610,Neurology,1,The waiting time was too long.,Negative
+1527,32100,Pediatrics,3,The appointment was completed.,Neutral
+1528,30581,Orthopedics,1,The hospital was crowded.,Negative
+1529,2112,Cardiology,3,The facilities were satisfactory.,Neutral
+1530,19736,Orthopedics,1,The service was not satisfactory.,Negative
+1531,19729,Neurology,4,The doctor explained everything clearly.,Positive
+1532,21758,General Medicine,2,The waiting time was too long.,Negative
+1533,18891,Neurology,2,There was a delay in the appointment.,Negative
+1534,9238,Cardiology,5,The appointment process was smooth.,Positive
+1535,21662,Neurology,5,The appointment process was smooth.,Positive
+1536,284,Pediatrics,4,The doctor explained everything clearly.,Positive
+1537,6494,Neurology,1,The waiting time was too long.,Negative
+1538,23350,Pediatrics,1,The waiting time was too long.,Negative
+1539,33083,Neurology,5,Excellent service and clean environment.,Positive
+1540,27678,Cardiology,2,There was a delay in the appointment.,Negative
+1541,37956,Neurology,1,There was a delay in the appointment.,Negative
+1542,34314,Cardiology,3,The facilities were satisfactory.,Neutral
+1543,19240,General Medicine,2,The staff response was poor.,Negative
+1544,1925,General Medicine,4,The appointment process was smooth.,Positive
+1545,87,Cardiology,4,The hospital staff were very helpful.,Positive
+1546,33924,Cardiology,3,The appointment was completed.,Neutral
+1547,4575,Pediatrics,4,The doctor explained everything clearly.,Positive
+1548,14389,Orthopedics,2,The hospital was crowded.,Negative
+1549,18761,Pediatrics,4,The hospital staff were very helpful.,Positive
+1550,12835,Neurology,4,Excellent service and clean environment.,Positive
+1551,3670,Cardiology,2,There was a delay in the appointment.,Negative
+1552,21025,Pediatrics,5,The doctor explained everything clearly.,Positive
+1553,36297,Orthopedics,2,The staff response was poor.,Negative
+1554,12382,Orthopedics,4,The hospital staff were very helpful.,Positive
+1555,46,Neurology,2,The waiting time was too long.,Negative
+1556,18309,Neurology,2,The hospital was crowded.,Negative
+1557,39429,Pediatrics,2,The hospital was crowded.,Negative
+1558,24420,Cardiology,3,The facilities were satisfactory.,Neutral
+1559,1791,Neurology,3,The facilities were satisfactory.,Neutral
+1560,27282,Cardiology,5,Very good patient care.,Positive
+1561,18903,Pediatrics,5,The doctor explained everything clearly.,Positive
+1562,29436,Pediatrics,1,The staff response was poor.,Negative
+1563,19672,Orthopedics,2,The waiting time was too long.,Negative
+1564,14482,Orthopedics,2,The waiting time was too long.,Negative
+1565,16847,Neurology,1,The hospital was crowded.,Negative
+1566,30831,General Medicine,2,The waiting time was too long.,Negative
+1567,25879,Cardiology,1,There was a delay in the appointment.,Negative
+1568,23472,General Medicine,3,The hospital service was average.,Neutral
+1569,23207,General Medicine,4,Very good patient care.,Positive
+1570,11728,Orthopedics,5,Very good patient care.,Positive
+1571,12899,Cardiology,1,The hospital was crowded.,Negative
+1572,20567,General Medicine,5,The doctor explained everything clearly.,Positive
+1573,7459,Neurology,2,The staff response was poor.,Negative
+1574,20038,Cardiology,5,The doctor explained everything clearly.,Positive
+1575,939,General Medicine,1,The staff response was poor.,Negative
+1576,8319,Pediatrics,2,The waiting time was too long.,Negative
+1577,36583,Neurology,2,The service was not satisfactory.,Negative
+1578,31438,General Medicine,5,Excellent service and clean environment.,Positive
+1579,6365,Cardiology,2,The service was not satisfactory.,Negative
+1580,8625,Orthopedics,5,The doctor explained everything clearly.,Positive
+1581,1602,Neurology,4,Excellent service and clean environment.,Positive
+1582,754,Orthopedics,3,The overall experience was normal.,Neutral
+1583,30145,Cardiology,3,The facilities were satisfactory.,Neutral
+1584,9057,Neurology,5,Excellent service and clean environment.,Positive
+1585,23856,Cardiology,4,Very good patient care.,Positive
+1586,21492,Cardiology,5,Excellent service and clean environment.,Positive
+1587,29879,Neurology,3,The consultation was okay.,Neutral
+1588,37688,Orthopedics,5,The hospital staff were very helpful.,Positive
+1589,6245,Neurology,5,The appointment process was smooth.,Positive
+1590,26386,Cardiology,5,The hospital staff were very helpful.,Positive
+1591,37002,Cardiology,5,Excellent service and clean environment.,Positive
+1592,19484,Cardiology,1,The service was not satisfactory.,Negative
+1593,28555,General Medicine,1,The service was not satisfactory.,Negative
+1594,15059,Cardiology,4,The doctor explained everything clearly.,Positive
+1595,16550,Orthopedics,2,The waiting time was too long.,Negative
+1596,31415,Orthopedics,5,The doctor explained everything clearly.,Positive
+1597,17329,Cardiology,2,The service was not satisfactory.,Negative
+1598,10405,Pediatrics,1,The hospital was crowded.,Negative
+1599,17742,Neurology,3,The hospital service was average.,Neutral
+1600,26727,Neurology,1,The service was not satisfactory.,Negative
+1601,39345,Cardiology,3,The consultation was okay.,Neutral
+1602,8459,General Medicine,3,The overall experience was normal.,Neutral
+1603,907,Orthopedics,2,The staff response was poor.,Negative
+1604,22732,Cardiology,5,The doctor explained everything clearly.,Positive
+1605,38075,General Medicine,3,The consultation was okay.,Neutral
+1606,18293,Orthopedics,5,Excellent service and clean environment.,Positive
+1607,36789,Cardiology,1,The service was not satisfactory.,Negative
+1608,33485,General Medicine,3,The facilities were satisfactory.,Neutral
+1609,36762,Cardiology,2,There was a delay in the appointment.,Negative
+1610,3274,Neurology,4,Very good patient care.,Positive
+1611,13434,Cardiology,3,The overall experience was normal.,Neutral
+1612,22349,General Medicine,5,The hospital staff were very helpful.,Positive
+1613,1389,Pediatrics,3,The hospital service was average.,Neutral
+1614,10412,Cardiology,1,The waiting time was too long.,Negative
+1615,2411,Orthopedics,4,Very good patient care.,Positive
+1616,24287,Neurology,3,The facilities were satisfactory.,Neutral
+1617,14745,General Medicine,2,The waiting time was too long.,Negative
+1618,19597,Pediatrics,1,The service was not satisfactory.,Negative
+1619,31225,Cardiology,5,Very good patient care.,Positive
+1620,28422,General Medicine,2,The staff response was poor.,Negative
+1621,3429,Orthopedics,4,The hospital staff were very helpful.,Positive
+1622,32027,General Medicine,5,The doctor explained everything clearly.,Positive
+1623,717,Cardiology,5,The doctor explained everything clearly.,Positive
+1624,19328,Orthopedics,2,The hospital was crowded.,Negative
+1625,10591,Orthopedics,2,There was a delay in the appointment.,Negative
+1626,10932,Orthopedics,1,The staff response was poor.,Negative
+1627,22334,General Medicine,2,The hospital was crowded.,Negative
+1628,17546,Neurology,4,The appointment process was smooth.,Positive
+1629,1867,Pediatrics,2,The staff response was poor.,Negative
+1630,2130,Orthopedics,4,The appointment process was smooth.,Positive
+1631,22713,Orthopedics,5,Very good patient care.,Positive
+1632,13507,Pediatrics,3,The facilities were satisfactory.,Neutral
+1633,1326,General Medicine,3,The consultation was okay.,Neutral
+1634,13849,General Medicine,5,The appointment process was smooth.,Positive
+1635,7683,Orthopedics,1,The hospital was crowded.,Negative
+1636,25529,Pediatrics,2,The service was not satisfactory.,Negative
+1637,7025,Neurology,2,The hospital was crowded.,Negative
+1638,18901,Cardiology,5,Very good patient care.,Positive
+1639,37225,Pediatrics,1,There was a delay in the appointment.,Negative
+1640,10100,Orthopedics,2,The hospital was crowded.,Negative
+1641,20907,Orthopedics,1,The hospital was crowded.,Negative
+1642,25167,Pediatrics,3,The overall experience was normal.,Neutral
+1643,37991,Orthopedics,2,There was a delay in the appointment.,Negative
+1644,8042,Cardiology,5,Very good patient care.,Positive
+1645,28442,Cardiology,1,The hospital was crowded.,Negative
+1646,3591,Pediatrics,5,The hospital staff were very helpful.,Positive
+1647,7567,Cardiology,3,The consultation was okay.,Neutral
+1648,29121,Neurology,2,The service was not satisfactory.,Negative
+1649,28861,Neurology,3,The hospital service was average.,Neutral
+1650,21554,Pediatrics,5,Very good patient care.,Positive
+1651,11862,Neurology,4,The hospital staff were very helpful.,Positive
+1652,10414,Pediatrics,3,The hospital service was average.,Neutral
+1653,30191,Cardiology,4,Excellent service and clean environment.,Positive
+1654,17061,Neurology,5,The hospital staff were very helpful.,Positive
+1655,37321,Pediatrics,5,Excellent service and clean environment.,Positive
+1656,16576,General Medicine,5,The hospital staff were very helpful.,Positive
+1657,15618,Neurology,2,The waiting time was too long.,Negative
+1658,28703,Pediatrics,1,The service was not satisfactory.,Negative
+1659,15502,Neurology,2,The waiting time was too long.,Negative
+1660,40150,Neurology,2,The staff response was poor.,Negative
+1661,33149,General Medicine,5,Very good patient care.,Positive
+1662,4741,General Medicine,2,The waiting time was too long.,Negative
+1663,27399,Neurology,5,Very good patient care.,Positive
+1664,15996,Orthopedics,1,The hospital was crowded.,Negative
+1665,16104,Neurology,3,The hospital service was average.,Neutral
+1666,31020,Neurology,2,The staff response was poor.,Negative
+1667,14845,General Medicine,1,There was a delay in the appointment.,Negative
+1668,38108,Cardiology,4,The hospital staff were very helpful.,Positive
+1669,24857,Pediatrics,3,The consultation was okay.,Neutral
+1670,30334,Cardiology,1,The staff response was poor.,Negative
+1671,29698,Pediatrics,2,The staff response was poor.,Negative
+1672,25586,Pediatrics,1,The hospital was crowded.,Negative
+1673,4127,Pediatrics,5,Excellent service and clean environment.,Positive
+1674,28623,General Medicine,3,The appointment was completed.,Neutral
+1675,20676,Neurology,5,Very good patient care.,Positive
+1676,30434,Neurology,2,There was a delay in the appointment.,Negative
+1677,10826,Orthopedics,5,The appointment process was smooth.,Positive
+1678,37336,General Medicine,2,The waiting time was too long.,Negative
+1679,7782,Orthopedics,3,The facilities were satisfactory.,Neutral
+1680,28344,Orthopedics,2,The staff response was poor.,Negative
+1681,4816,Orthopedics,5,The doctor explained everything clearly.,Positive
+1682,27177,Orthopedics,2,The service was not satisfactory.,Negative
+1683,23662,Orthopedics,1,The hospital was crowded.,Negative
+1684,37739,General Medicine,1,There was a delay in the appointment.,Negative
+1685,34780,Pediatrics,5,The doctor explained everything clearly.,Positive
+1686,8351,General Medicine,1,The hospital was crowded.,Negative
+1687,2155,Cardiology,3,The facilities were satisfactory.,Neutral
+1688,28950,Cardiology,2,The staff response was poor.,Negative
+1689,32207,Cardiology,4,Excellent service and clean environment.,Positive
+1690,19251,General Medicine,1,There was a delay in the appointment.,Negative
+1691,23715,Orthopedics,5,The hospital staff were very helpful.,Positive
+1692,30867,Cardiology,1,The waiting time was too long.,Negative
+1693,9856,Cardiology,4,The hospital staff were very helpful.,Positive
+1694,38266,Cardiology,2,The waiting time was too long.,Negative
+1695,24236,Orthopedics,5,Excellent service and clean environment.,Positive
+1696,16383,Cardiology,3,The consultation was okay.,Neutral
+1697,35402,Orthopedics,5,Very good patient care.,Positive
+1698,5603,Pediatrics,2,There was a delay in the appointment.,Negative
+1699,35254,Neurology,3,The appointment was completed.,Neutral
+1700,15625,Neurology,3,The hospital service was average.,Neutral
+1701,39055,Orthopedics,5,The hospital staff were very helpful.,Positive
+1702,24682,Cardiology,5,Excellent service and clean environment.,Positive
+1703,12885,General Medicine,2,The staff response was poor.,Negative
+1704,7034,General Medicine,4,The appointment process was smooth.,Positive
+1705,1697,Orthopedics,1,The waiting time was too long.,Negative
+1706,24977,Orthopedics,3,The appointment was completed.,Neutral
+1707,23028,Neurology,3,The overall experience was normal.,Neutral
+1708,7784,General Medicine,1,The waiting time was too long.,Negative
+1709,16102,Orthopedics,3,The appointment was completed.,Neutral
+1710,21225,Cardiology,3,The overall experience was normal.,Neutral
+1711,19319,Orthopedics,4,The appointment process was smooth.,Positive
+1712,13579,Neurology,5,The hospital staff were very helpful.,Positive
+1713,8668,Orthopedics,3,The appointment was completed.,Neutral
+1714,4575,Pediatrics,1,There was a delay in the appointment.,Negative
+1715,21364,Cardiology,4,The doctor explained everything clearly.,Positive
+1716,602,Orthopedics,2,The waiting time was too long.,Negative
+1717,17512,Pediatrics,4,The appointment process was smooth.,Positive
+1718,3322,Cardiology,1,The hospital was crowded.,Negative
+1719,6187,General Medicine,3,The consultation was okay.,Neutral
+1720,12710,Neurology,1,The hospital was crowded.,Negative
+1721,25715,General Medicine,5,The appointment process was smooth.,Positive
+1722,12717,Orthopedics,3,The facilities were satisfactory.,Neutral
+1723,27341,Cardiology,4,The doctor explained everything clearly.,Positive
+1724,18743,Pediatrics,1,The service was not satisfactory.,Negative
+1725,19404,Orthopedics,2,The service was not satisfactory.,Negative
+1726,18296,Orthopedics,1,The staff response was poor.,Negative
+1727,36161,Cardiology,1,The hospital was crowded.,Negative
+1728,30524,Orthopedics,3,The appointment was completed.,Neutral
+1729,36552,Neurology,3,The facilities were satisfactory.,Neutral
+1730,40121,Neurology,1,There was a delay in the appointment.,Negative
+1731,18301,Neurology,1,The service was not satisfactory.,Negative
+1732,17137,General Medicine,1,There was a delay in the appointment.,Negative
+1733,24532,Pediatrics,5,The appointment process was smooth.,Positive
+1734,26626,Neurology,2,The staff response was poor.,Negative
+1735,26481,General Medicine,2,The service was not satisfactory.,Negative
+1736,19228,Neurology,2,The service was not satisfactory.,Negative
+1737,23151,Pediatrics,2,The service was not satisfactory.,Negative
+1738,24934,Orthopedics,5,Excellent service and clean environment.,Positive
+1739,2932,Orthopedics,2,The service was not satisfactory.,Negative
+1740,15434,Neurology,3,The appointment was completed.,Neutral
+1741,25435,General Medicine,3,The hospital service was average.,Neutral
+1742,12076,General Medicine,4,Excellent service and clean environment.,Positive
+1743,6716,Cardiology,4,The appointment process was smooth.,Positive
+1744,1016,Neurology,1,The staff response was poor.,Negative
+1745,22523,Orthopedics,4,Excellent service and clean environment.,Positive
+1746,34741,Pediatrics,2,There was a delay in the appointment.,Negative
+1747,40059,General Medicine,3,The overall experience was normal.,Neutral
+1748,24740,Cardiology,5,Very good patient care.,Positive
+1749,12843,Pediatrics,2,The hospital was crowded.,Negative
+1750,33613,Cardiology,5,The appointment process was smooth.,Positive
+1751,36478,Cardiology,3,The overall experience was normal.,Neutral
+1752,10714,Orthopedics,4,The appointment process was smooth.,Positive
+1753,8159,Neurology,5,The doctor explained everything clearly.,Positive
+1754,18830,Pediatrics,1,There was a delay in the appointment.,Negative
+1755,30855,Orthopedics,5,Excellent service and clean environment.,Positive
+1756,20412,Pediatrics,3,The facilities were satisfactory.,Neutral
+1757,10935,Cardiology,1,The waiting time was too long.,Negative
+1758,13064,Pediatrics,1,The staff response was poor.,Negative
+1759,36662,Neurology,5,The doctor explained everything clearly.,Positive
+1760,23122,Cardiology,1,There was a delay in the appointment.,Negative
+1761,18465,Orthopedics,5,The hospital staff were very helpful.,Positive
+1762,5921,Pediatrics,5,Excellent service and clean environment.,Positive
+1763,26846,General Medicine,5,The doctor explained everything clearly.,Positive
+1764,23440,Orthopedics,5,The doctor explained everything clearly.,Positive
+1765,14889,Orthopedics,5,The hospital staff were very helpful.,Positive
+1766,11665,Cardiology,4,Excellent service and clean environment.,Positive
+1767,37288,Cardiology,4,The doctor explained everything clearly.,Positive
+1768,8799,Cardiology,3,The appointment was completed.,Neutral
+1769,32430,Pediatrics,1,The staff response was poor.,Negative
+1770,33558,Orthopedics,5,Very good patient care.,Positive
+1771,3451,Cardiology,2,The waiting time was too long.,Negative
+1772,11808,Cardiology,4,Excellent service and clean environment.,Positive
+1773,18119,Orthopedics,1,There was a delay in the appointment.,Negative
+1774,902,Cardiology,1,There was a delay in the appointment.,Negative
+1775,36820,Neurology,3,The hospital service was average.,Neutral
+1776,13528,Pediatrics,2,The hospital was crowded.,Negative
+1777,16346,General Medicine,5,The hospital staff were very helpful.,Positive
+1778,6345,Orthopedics,1,The service was not satisfactory.,Negative
+1779,23135,Pediatrics,2,The hospital was crowded.,Negative
+1780,17361,Cardiology,2,There was a delay in the appointment.,Negative
+1781,21419,Neurology,5,The appointment process was smooth.,Positive
+1782,20894,Pediatrics,3,The appointment was completed.,Neutral
+1783,14030,Neurology,4,The hospital staff were very helpful.,Positive
+1784,16530,Neurology,4,The doctor explained everything clearly.,Positive
+1785,10423,General Medicine,5,The hospital staff were very helpful.,Positive
+1786,24353,Orthopedics,1,There was a delay in the appointment.,Negative
+1787,16696,Cardiology,2,The service was not satisfactory.,Negative
+1788,38304,Orthopedics,1,There was a delay in the appointment.,Negative
+1789,18896,General Medicine,3,The overall experience was normal.,Neutral
+1790,35927,Cardiology,3,The overall experience was normal.,Neutral
+1791,5318,Pediatrics,5,The hospital staff were very helpful.,Positive
+1792,39104,Cardiology,4,The hospital staff were very helpful.,Positive
+1793,32265,General Medicine,1,The waiting time was too long.,Negative
+1794,4424,General Medicine,3,The hospital service was average.,Neutral
+1795,433,Pediatrics,4,Excellent service and clean environment.,Positive
+1796,5474,General Medicine,1,The staff response was poor.,Negative
+1797,27892,Cardiology,1,There was a delay in the appointment.,Negative
+1798,12539,Pediatrics,2,The waiting time was too long.,Negative
+1799,30251,Neurology,5,Excellent service and clean environment.,Positive
+1800,4444,Cardiology,1,The waiting time was too long.,Negative
+1801,40127,Neurology,5,The doctor explained everything clearly.,Positive
+1802,16735,Cardiology,5,The hospital staff were very helpful.,Positive
+1803,23536,Cardiology,3,The consultation was okay.,Neutral
+1804,25187,General Medicine,4,The hospital staff were very helpful.,Positive
+1805,2631,Pediatrics,4,The hospital staff were very helpful.,Positive
+1806,31593,General Medicine,1,The staff response was poor.,Negative
+1807,9749,Cardiology,5,Excellent service and clean environment.,Positive
+1808,28676,Orthopedics,5,The hospital staff were very helpful.,Positive
+1809,22975,Orthopedics,5,Excellent service and clean environment.,Positive
+1810,32548,General Medicine,2,The hospital was crowded.,Negative
+1811,30804,Pediatrics,1,The hospital was crowded.,Negative
+1812,18584,Cardiology,2,The hospital was crowded.,Negative
+1813,26510,Neurology,3,The appointment was completed.,Neutral
+1814,7859,General Medicine,5,Excellent service and clean environment.,Positive
+1815,17315,General Medicine,5,The hospital staff were very helpful.,Positive
+1816,22150,Pediatrics,3,The overall experience was normal.,Neutral
+1817,3305,General Medicine,5,The hospital staff were very helpful.,Positive
+1818,1336,Orthopedics,4,The hospital staff were very helpful.,Positive
+1819,28703,Pediatrics,3,The facilities were satisfactory.,Neutral
+1820,32632,Cardiology,1,The service was not satisfactory.,Negative
+1821,5718,General Medicine,3,The overall experience was normal.,Neutral
+1822,32067,Cardiology,3,The appointment was completed.,Neutral
+1823,619,Pediatrics,2,There was a delay in the appointment.,Negative
+1824,1610,Cardiology,3,The facilities were satisfactory.,Neutral
+1825,13749,General Medicine,4,The appointment process was smooth.,Positive
+1826,13100,Pediatrics,2,The hospital was crowded.,Negative
+1827,26053,Neurology,1,The staff response was poor.,Negative
+1828,27433,Cardiology,2,There was a delay in the appointment.,Negative
+1829,5760,General Medicine,1,There was a delay in the appointment.,Negative
+1830,38385,General Medicine,4,The doctor explained everything clearly.,Positive
+1831,12043,Pediatrics,5,The doctor explained everything clearly.,Positive
+1832,35353,Orthopedics,2,The service was not satisfactory.,Negative
+1833,25582,Cardiology,2,The hospital was crowded.,Negative
+1834,32073,Pediatrics,3,The overall experience was normal.,Neutral
+1835,37901,Pediatrics,2,The staff response was poor.,Negative
+1836,28555,Neurology,2,The hospital was crowded.,Negative
+1837,20547,Neurology,1,The staff response was poor.,Negative
+1838,38157,Pediatrics,2,The hospital was crowded.,Negative
+1839,26335,Orthopedics,3,The consultation was okay.,Neutral
+1840,27365,Pediatrics,5,The hospital staff were very helpful.,Positive
+1841,38275,Cardiology,5,The appointment process was smooth.,Positive
+1842,25535,Orthopedics,4,The hospital staff were very helpful.,Positive
+1843,30100,Pediatrics,2,The service was not satisfactory.,Negative
+1844,13708,Pediatrics,5,The hospital staff were very helpful.,Positive
+1845,34909,General Medicine,5,Very good patient care.,Positive
+1846,34834,Pediatrics,4,The hospital staff were very helpful.,Positive
+1847,6664,General Medicine,2,There was a delay in the appointment.,Negative
+1848,27145,Cardiology,4,The hospital staff were very helpful.,Positive
+1849,21016,Pediatrics,2,There was a delay in the appointment.,Negative
+1850,35440,Cardiology,2,There was a delay in the appointment.,Negative
+1851,37122,Neurology,1,The service was not satisfactory.,Negative
+1852,39733,Orthopedics,4,Very good patient care.,Positive
+1853,6092,Pediatrics,3,The appointment was completed.,Neutral
+1854,29058,General Medicine,1,There was a delay in the appointment.,Negative
+1855,12273,Pediatrics,1,The staff response was poor.,Negative
+1856,27152,Pediatrics,3,The facilities were satisfactory.,Neutral
+1857,21026,Cardiology,4,Excellent service and clean environment.,Positive
+1858,35335,Orthopedics,1,The staff response was poor.,Negative
+1859,26027,Cardiology,1,The hospital was crowded.,Negative
+1860,33411,Neurology,5,Excellent service and clean environment.,Positive
+1861,36321,Pediatrics,3,The hospital service was average.,Neutral
+1862,3461,Orthopedics,2,There was a delay in the appointment.,Negative
+1863,31555,Orthopedics,5,The hospital staff were very helpful.,Positive
+1864,10332,Neurology,1,The hospital was crowded.,Negative
+1865,17809,Neurology,5,Very good patient care.,Positive
+1866,34897,Cardiology,2,The waiting time was too long.,Negative
+1867,13666,Neurology,2,The service was not satisfactory.,Negative
+1868,691,Pediatrics,3,The hospital service was average.,Neutral
+1869,26544,General Medicine,5,The appointment process was smooth.,Positive
+1870,18180,Neurology,5,Very good patient care.,Positive
+1871,1938,General Medicine,4,The doctor explained everything clearly.,Positive
+1872,11374,General Medicine,2,The service was not satisfactory.,Negative
+1873,14195,Neurology,2,The staff response was poor.,Negative
+1874,31154,Neurology,2,The hospital was crowded.,Negative
+1875,21669,Neurology,5,Excellent service and clean environment.,Positive
+1876,40130,General Medicine,5,The appointment process was smooth.,Positive
+1877,22268,Neurology,4,Excellent service and clean environment.,Positive
+1878,18333,Orthopedics,2,The hospital was crowded.,Negative
+1879,21722,General Medicine,4,The hospital staff were very helpful.,Positive
+1880,5260,Cardiology,4,The doctor explained everything clearly.,Positive
+1881,21872,Cardiology,5,The hospital staff were very helpful.,Positive
+1882,10862,Pediatrics,4,The hospital staff were very helpful.,Positive
+1883,27587,Neurology,1,The service was not satisfactory.,Negative
+1884,38115,Orthopedics,1,The waiting time was too long.,Negative
+1885,26879,Cardiology,5,Excellent service and clean environment.,Positive
+1886,22135,Cardiology,2,The waiting time was too long.,Negative
+1887,3194,Pediatrics,1,The service was not satisfactory.,Negative
+1888,3482,Pediatrics,4,The appointment process was smooth.,Positive
+1889,29678,Orthopedics,1,The hospital was crowded.,Negative
+1890,18554,Neurology,2,There was a delay in the appointment.,Negative
+1891,22963,Orthopedics,2,The service was not satisfactory.,Negative
+1892,6314,Pediatrics,1,The service was not satisfactory.,Negative
+1893,26326,Cardiology,1,There was a delay in the appointment.,Negative
+1894,39397,General Medicine,1,The staff response was poor.,Negative
+1895,36726,Orthopedics,4,The hospital staff were very helpful.,Positive
+1896,23346,Cardiology,4,The doctor explained everything clearly.,Positive
+1897,27498,General Medicine,2,There was a delay in the appointment.,Negative
+1898,6880,Orthopedics,2,The hospital was crowded.,Negative
+1899,32009,Pediatrics,2,The staff response was poor.,Negative
+1900,6206,Orthopedics,2,The service was not satisfactory.,Negative
+1901,19092,Neurology,4,The appointment process was smooth.,Positive
+1902,5569,Neurology,5,The appointment process was smooth.,Positive
+1903,34405,Neurology,1,The hospital was crowded.,Negative
+1904,19417,Orthopedics,3,The facilities were satisfactory.,Neutral
+1905,5768,Pediatrics,1,The waiting time was too long.,Negative
+1906,12292,General Medicine,5,Excellent service and clean environment.,Positive
+1907,1122,Orthopedics,4,Excellent service and clean environment.,Positive
+1908,39336,Cardiology,5,The appointment process was smooth.,Positive
+1909,4430,Cardiology,3,The overall experience was normal.,Neutral
+1910,16089,Cardiology,1,The waiting time was too long.,Negative
+1911,37345,Cardiology,3,The consultation was okay.,Neutral
+1912,30643,Orthopedics,5,Very good patient care.,Positive
+1913,21753,Orthopedics,4,The doctor explained everything clearly.,Positive
+1914,843,Pediatrics,4,The doctor explained everything clearly.,Positive
+1915,38723,Pediatrics,1,The service was not satisfactory.,Negative
+1916,25324,Neurology,3,The facilities were satisfactory.,Neutral
+1917,11222,General Medicine,4,The doctor explained everything clearly.,Positive
+1918,21994,Cardiology,1,The service was not satisfactory.,Negative
+1919,22488,Cardiology,5,The hospital staff were very helpful.,Positive
+1920,17381,Pediatrics,3,The consultation was okay.,Neutral
+1921,19909,Neurology,4,The appointment process was smooth.,Positive
+1922,30459,Neurology,3,The hospital service was average.,Neutral
+1923,26128,Cardiology,5,Excellent service and clean environment.,Positive
+1924,5507,Orthopedics,3,The facilities were satisfactory.,Neutral
+1925,16765,Cardiology,5,The doctor explained everything clearly.,Positive
+1926,4754,General Medicine,2,The service was not satisfactory.,Negative
+1927,29478,Neurology,1,The waiting time was too long.,Negative
+1928,37599,General Medicine,3,The consultation was okay.,Neutral
+1929,39267,Neurology,1,There was a delay in the appointment.,Negative
+1930,15922,Cardiology,3,The overall experience was normal.,Neutral
+1931,19980,Pediatrics,4,The hospital staff were very helpful.,Positive
+1932,37307,General Medicine,4,Very good patient care.,Positive
+1933,6708,General Medicine,5,The appointment process was smooth.,Positive
+1934,36990,Pediatrics,5,The hospital staff were very helpful.,Positive
+1935,29151,General Medicine,2,The staff response was poor.,Negative
+1936,39831,Neurology,3,The facilities were satisfactory.,Neutral
+1937,25008,Pediatrics,5,The hospital staff were very helpful.,Positive
+1938,10014,Cardiology,3,The overall experience was normal.,Neutral
+1939,5748,Pediatrics,3,The hospital service was average.,Neutral
+1940,9403,Pediatrics,3,The facilities were satisfactory.,Neutral
+1941,23404,Neurology,4,Very good patient care.,Positive
+1942,865,Neurology,4,Very good patient care.,Positive
+1943,14253,General Medicine,2,The waiting time was too long.,Negative
+1944,32577,Cardiology,2,The waiting time was too long.,Negative
+1945,35488,Pediatrics,1,The hospital was crowded.,Negative
+1946,17643,Orthopedics,4,Very good patient care.,Positive
+1947,38641,Neurology,4,Very good patient care.,Positive
+1948,24713,Cardiology,5,The hospital staff were very helpful.,Positive
+1949,22258,Orthopedics,1,The waiting time was too long.,Negative
+1950,3260,Cardiology,5,Very good patient care.,Positive
+1951,7077,Pediatrics,1,There was a delay in the appointment.,Negative
+1952,25514,Orthopedics,2,The hospital was crowded.,Negative
+1953,35325,Orthopedics,4,The doctor explained everything clearly.,Positive
+1954,11787,Cardiology,2,The service was not satisfactory.,Negative
+1955,19041,Cardiology,5,The appointment process was smooth.,Positive
+1956,3345,Orthopedics,5,Excellent service and clean environment.,Positive
+1957,31237,Orthopedics,4,The doctor explained everything clearly.,Positive
+1958,6879,General Medicine,2,The waiting time was too long.,Negative
+1959,18497,Pediatrics,2,The service was not satisfactory.,Negative
+1960,21269,Cardiology,1,There was a delay in the appointment.,Negative
+1961,25490,Neurology,1,The hospital was crowded.,Negative
+1962,10900,Orthopedics,3,The facilities were satisfactory.,Neutral
+1963,31064,General Medicine,1,The service was not satisfactory.,Negative
+1964,18245,Orthopedics,1,The staff response was poor.,Negative
+1965,25260,Neurology,1,There was a delay in the appointment.,Negative
+1966,5529,Pediatrics,1,There was a delay in the appointment.,Negative
+1967,7879,Neurology,2,The service was not satisfactory.,Negative
+1968,15415,Cardiology,4,The hospital staff were very helpful.,Positive
+1969,36204,Cardiology,3,The appointment was completed.,Neutral
+1970,19036,Orthopedics,5,Excellent service and clean environment.,Positive
+1971,35606,General Medicine,3,The consultation was okay.,Neutral
+1972,19796,Pediatrics,1,The staff response was poor.,Negative
+1973,20912,Pediatrics,4,The hospital staff were very helpful.,Positive
+1974,7959,Orthopedics,5,The doctor explained everything clearly.,Positive
+1975,1052,Orthopedics,5,Excellent service and clean environment.,Positive
+1976,30459,Neurology,5,The appointment process was smooth.,Positive
+1977,23201,Cardiology,1,The service was not satisfactory.,Negative
+1978,32611,Neurology,1,The hospital was crowded.,Negative
+1979,27302,Pediatrics,3,The appointment was completed.,Neutral
+1980,23694,Neurology,3,The hospital service was average.,Neutral
+1981,14240,Pediatrics,3,The overall experience was normal.,Neutral
+1982,3320,Neurology,4,Very good patient care.,Positive
+1983,27259,Orthopedics,5,The hospital staff were very helpful.,Positive
+1984,31442,Pediatrics,4,Very good patient care.,Positive
+1985,39521,General Medicine,5,Very good patient care.,Positive
+1986,31365,General Medicine,3,The overall experience was normal.,Neutral
+1987,21334,Pediatrics,2,The service was not satisfactory.,Negative
+1988,5964,Orthopedics,5,Excellent service and clean environment.,Positive
+1989,23826,General Medicine,1,The service was not satisfactory.,Negative
+1990,24285,Cardiology,3,The hospital service was average.,Neutral
+1991,27804,Orthopedics,3,The hospital service was average.,Neutral
+1992,5304,Orthopedics,1,The hospital was crowded.,Negative
+1993,19440,General Medicine,1,The waiting time was too long.,Negative
+1994,3213,Orthopedics,2,There was a delay in the appointment.,Negative
+1995,11361,Neurology,2,The staff response was poor.,Negative
+1996,28420,Neurology,3,The consultation was okay.,Neutral
+1997,28394,Pediatrics,2,There was a delay in the appointment.,Negative
+1998,4490,Cardiology,3,The consultation was okay.,Neutral
+1999,10813,Orthopedics,3,The appointment was completed.,Neutral
+2000,38028,Neurology,2,The staff response was poor.,Negative

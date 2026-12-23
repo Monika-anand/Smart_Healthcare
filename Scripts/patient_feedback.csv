@@ -1,0 +1,2001 @@
+Feedback_ID,Department,Hospital,Rating,Feedback,Feedback_Date
+F0001,Dermatology,Apollo Hospital,3,Average hospital experience,2025-12-28
+F0002,Dermatology,City Hospital,2,Staff support needs improvement,2026-11-06
+F0003,Cardiology,Government Hospital,5,Excellent hospital experience,2026-02-12
+F0004,Cardiology,Apollo Hospital,2,Waiting time was high,2026-10-20
+F0005,Emergency,Care Hospital,2,Staff support needs improvement,2026-04-10
+F0006,Pediatrics,Government Hospital,2,Waiting time was high,2026-06-13
+F0007,Dermatology,Government Hospital,1,Not satisfied with treatment,2026-07-02
+F0008,General Medicine,Sunrise Hospital,1,Long waiting time,2026-08-08
+F0009,Cardiology,Sunrise Hospital,5,Excellent hospital experience,2026-06-19
+F0010,Pediatrics,Government Hospital,2,Waiting time was high,2026-06-15
+F0011,General Medicine,Apollo Hospital,5,Excellent hospital experience,2026-01-09
+F0012,Cardiology,City Hospital,5,Excellent treatment,2026-12-19
+F0013,Emergency,Sunrise Hospital,1,Very poor service,2026-04-23
+F0014,Dermatology,Apollo Hospital,2,Staff support needs improvement,2026-12-02
+F0015,Emergency,Government Hospital,2,Waiting time was high,2026-05-21
+F0016,General Medicine,Care Hospital,5,Excellent hospital experience,2026-06-13
+F0017,Orthopedics,Care Hospital,1,Very poor service,2026-09-20
+F0018,Gynecology,Government Hospital,4,Helpful doctors and nurses,2026-11-15
+F0019,Gynecology,City Hospital,3,Service was satisfactory,2026-11-06
+F0020,Neurology,Care Hospital,2,Waiting time was high,2026-07-24
+F0021,Gynecology,Apollo Hospital,4,Good service,2026-06-15
+F0022,Dermatology,City Hospital,2,Waiting time was high,2026-12-17
+F0023,Cardiology,Government Hospital,5,Excellent treatment,2026-06-26
+F0024,General Medicine,Apollo Hospital,4,Good service,2026-07-16
+F0025,Cardiology,Apollo Hospital,4,Helpful doctors and nurses,2026-04-13
+F0026,Orthopedics,Care Hospital,1,Long waiting time,2026-11-28
+F0027,General Medicine,Care Hospital,3,Average hospital experience,2026-04-30
+F0028,Dermatology,City Hospital,5,Excellent hospital experience,2026-10-13
+F0029,Dermatology,Apollo Hospital,5,Excellent treatment,2026-11-19
+F0030,Emergency,Sunrise Hospital,3,Service was satisfactory,2026-08-09
+F0031,Neurology,Apollo Hospital,3,Average hospital experience,2026-05-03
+F0032,General Medicine,Apollo Hospital,2,Waiting time was high,2026-10-12
+F0033,Gynecology,Government Hospital,2,Staff support needs improvement,2026-05-04
+F0034,Emergency,Apollo Hospital,1,Long waiting time,2026-03-21
+F0035,Neurology,City Hospital,3,Average hospital experience,2026-04-27
+F0036,Neurology,Care Hospital,2,Waiting time was high,2026-01-03
+F0037,Pediatrics,City Hospital,2,Waiting time was high,2026-07-06
+F0038,Cardiology,Government Hospital,3,Service was satisfactory,2026-06-01
+F0039,Dermatology,Sunrise Hospital,2,Waiting time was high,2026-12-05
+F0040,General Medicine,Apollo Hospital,1,Very poor service,2026-04-28
+F0041,Orthopedics,Apollo Hospital,1,Very poor service,2026-11-19
+F0042,General Medicine,Care Hospital,4,Helpful doctors and nurses,2026-06-13
+F0043,General Medicine,Apollo Hospital,1,Not satisfied with treatment,2026-12-09
+F0044,General Medicine,Government Hospital,4,Good service,2026-10-16
+F0045,Cardiology,Apollo Hospital,1,Not satisfied with treatment,2026-04-28
+F0046,Gynecology,City Hospital,4,Helpful doctors and nurses,2026-06-01
+F0047,Emergency,Apollo Hospital,4,Good service,2026-09-23
+F0048,Gynecology,Apollo Hospital,3,Average hospital experience,2026-07-30
+F0049,Orthopedics,Government Hospital,5,Very friendly staff,2026-02-06
+F0050,Gynecology,City Hospital,4,Good service,2026-03-14
+F0051,Pediatrics,Sunrise Hospital,3,Average hospital experience,2026-06-07
+F0052,Cardiology,Sunrise Hospital,5,Excellent hospital experience,2026-08-15
+F0053,Gynecology,Government Hospital,3,Service was satisfactory,2026-04-19
+F0054,Pediatrics,City Hospital,4,Helpful doctors and nurses,2026-08-04
+F0055,Cardiology,Government Hospital,5,Excellent treatment,2026-08-30
+F0056,Emergency,Care Hospital,4,Good service,2026-03-24
+F0057,Orthopedics,Apollo Hospital,2,Staff support needs improvement,2026-10-30
+F0058,Orthopedics,Care Hospital,5,Very friendly staff,2026-11-22
+F0059,Pediatrics,Apollo Hospital,3,Service was satisfactory,2026-09-23
+F0060,Cardiology,Government Hospital,3,Average hospital experience,2026-02-21
+F0061,Gynecology,Care Hospital,5,Very friendly staff,2026-09-15
+F0062,Cardiology,City Hospital,2,Waiting time was high,2026-04-13
+F0063,Orthopedics,City Hospital,2,Staff support needs improvement,2026-02-15
+F0064,Orthopedics,Apollo Hospital,1,Long waiting time,2026-07-04
+F0065,Cardiology,City Hospital,2,Waiting time was high,2026-07-08
+F0066,Pediatrics,City Hospital,5,Excellent hospital experience,2025-12-25
+F0067,Emergency,Sunrise Hospital,3,Average hospital experience,2026-11-13
+F0068,Emergency,Apollo Hospital,3,Average hospital experience,2026-07-19
+F0069,Gynecology,Government Hospital,4,Good service,2026-01-27
+F0070,Emergency,Apollo Hospital,5,Excellent hospital experience,2025-12-30
+F0071,Dermatology,Government Hospital,5,Excellent hospital experience,2026-09-22
+F0072,Pediatrics,City Hospital,3,Service was satisfactory,2026-10-16
+F0073,Pediatrics,Care Hospital,5,Very friendly staff,2026-12-04
+F0074,General Medicine,Sunrise Hospital,5,Excellent treatment,2026-08-29
+F0075,Orthopedics,Government Hospital,3,Service was satisfactory,2026-11-11
+F0076,General Medicine,Government Hospital,2,Staff support needs improvement,2026-01-29
+F0077,Orthopedics,Apollo Hospital,1,Not satisfied with treatment,2026-08-07
+F0078,Neurology,City Hospital,1,Not satisfied with treatment,2026-06-24
+F0079,Dermatology,Sunrise Hospital,1,Not satisfied with treatment,2026-11-26
+F0080,Dermatology,Sunrise Hospital,4,Helpful doctors and nurses,2026-09-26
+F0081,Dermatology,City Hospital,3,Service was satisfactory,2026-03-16
+F0082,Orthopedics,Apollo Hospital,5,Very friendly staff,2026-01-21
+F0083,Neurology,City Hospital,1,Long waiting time,2026-12-03
+F0084,General Medicine,Government Hospital,3,Average hospital experience,2026-10-28
+F0085,General Medicine,Care Hospital,4,Good service,2026-09-29
+F0086,Gynecology,City Hospital,3,Service was satisfactory,2026-02-19
+F0087,Dermatology,Apollo Hospital,2,Waiting time was high,2026-02-13
+F0088,Orthopedics,Apollo Hospital,1,Long waiting time,2026-07-04
+F0089,Neurology,Government Hospital,5,Very friendly staff,2026-03-19
+F0090,Cardiology,Sunrise Hospital,2,Staff support needs improvement,2026-11-01
+F0091,Emergency,City Hospital,2,Staff support needs improvement,2026-11-23
+F0092,Gynecology,Apollo Hospital,1,Very poor service,2026-07-23
+F0093,Pediatrics,Government Hospital,1,Very poor service,2026-09-06
+F0094,Neurology,Sunrise Hospital,4,Helpful doctors and nurses,2026-10-22
+F0095,Neurology,City Hospital,4,Helpful doctors and nurses,2026-01-16
+F0096,Dermatology,Government Hospital,2,Waiting time was high,2026-06-14
+F0097,Neurology,Sunrise Hospital,4,Helpful doctors and nurses,2026-11-28
+F0098,Neurology,Care Hospital,3,Average hospital experience,2026-08-27
+F0099,General Medicine,City Hospital,2,Staff support needs improvement,2025-12-29
+F0100,Orthopedics,Care Hospital,5,Excellent treatment,2026-05-23
+F0101,Dermatology,Care Hospital,4,Helpful doctors and nurses,2026-03-28
+F0102,Gynecology,Government Hospital,5,Excellent treatment,2026-08-22
+F0103,Cardiology,Care Hospital,4,Good service,2025-12-20
+F0104,Pediatrics,Apollo Hospital,1,Very poor service,2026-05-05
+F0105,Cardiology,Sunrise Hospital,2,Waiting time was high,2026-10-17
+F0106,Pediatrics,Care Hospital,4,Helpful doctors and nurses,2026-09-08
+F0107,General Medicine,Sunrise Hospital,3,Service was satisfactory,2026-11-16
+F0108,Neurology,Care Hospital,5,Very friendly staff,2026-07-07
+F0109,Dermatology,City Hospital,1,Long waiting time,2025-12-27
+F0110,General Medicine,City Hospital,2,Waiting time was high,2026-10-06
+F0111,Emergency,Sunrise Hospital,3,Service was satisfactory,2026-03-21
+F0112,Gynecology,Care Hospital,4,Helpful doctors and nurses,2026-01-19
+F0113,Neurology,Sunrise Hospital,1,Very poor service,2026-09-23
+F0114,Dermatology,City Hospital,5,Very friendly staff,2026-02-12
+F0115,Orthopedics,City Hospital,3,Service was satisfactory,2026-01-01
+F0116,Cardiology,Government Hospital,3,Service was satisfactory,2026-06-13
+F0117,Gynecology,City Hospital,3,Average hospital experience,2026-07-30
+F0118,Gynecology,Government Hospital,2,Staff support needs improvement,2026-07-20
+F0119,General Medicine,Apollo Hospital,4,Helpful doctors and nurses,2026-02-14
+F0120,Gynecology,Care Hospital,2,Staff support needs improvement,2026-05-26
+F0121,Pediatrics,City Hospital,1,Long waiting time,2026-04-01
+F0122,Pediatrics,Care Hospital,5,Excellent hospital experience,2026-05-28
+F0123,Orthopedics,Apollo Hospital,1,Very poor service,2026-09-23
+F0124,Gynecology,City Hospital,2,Staff support needs improvement,2026-12-04
+F0125,Emergency,Sunrise Hospital,2,Staff support needs improvement,2026-08-02
+F0126,Cardiology,Apollo Hospital,1,Long waiting time,2026-01-06
+F0127,Gynecology,Apollo Hospital,4,Helpful doctors and nurses,2026-02-19
+F0128,Emergency,Government Hospital,5,Excellent treatment,2026-03-13
+F0129,General Medicine,Government Hospital,3,Average hospital experience,2026-01-02
+F0130,Pediatrics,Care Hospital,4,Good service,2026-11-25
+F0131,Orthopedics,Apollo Hospital,2,Staff support needs improvement,2026-01-23
+F0132,Cardiology,City Hospital,4,Helpful doctors and nurses,2026-04-02
+F0133,Pediatrics,Care Hospital,2,Waiting time was high,2026-01-23
+F0134,Neurology,Government Hospital,2,Staff support needs improvement,2026-08-13
+F0135,Gynecology,Government Hospital,4,Good service,2026-06-25
+F0136,Dermatology,Care Hospital,4,Good service,2026-07-19
+F0137,Emergency,Care Hospital,1,Not satisfied with treatment,2026-04-03
+F0138,Neurology,Government Hospital,5,Excellent hospital experience,2026-02-12
+F0139,General Medicine,Government Hospital,1,Long waiting time,2026-04-18
+F0140,Neurology,Government Hospital,3,Average hospital experience,2026-08-01
+F0141,Orthopedics,City Hospital,2,Staff support needs improvement,2026-03-31
+F0142,Pediatrics,City Hospital,3,Service was satisfactory,2026-01-06
+F0143,Dermatology,Sunrise Hospital,3,Service was satisfactory,2026-08-10
+F0144,Orthopedics,Government Hospital,1,Not satisfied with treatment,2026-02-25
+F0145,Gynecology,Government Hospital,2,Staff support needs improvement,2026-01-03
+F0146,Pediatrics,Government Hospital,2,Waiting time was high,2026-01-18
+F0147,Neurology,Care Hospital,4,Good service,2026-10-16
+F0148,General Medicine,Apollo Hospital,3,Service was satisfactory,2026-01-19
+F0149,Dermatology,Government Hospital,2,Staff support needs improvement,2026-07-16
+F0150,Neurology,Sunrise Hospital,3,Average hospital experience,2026-02-24
+F0151,General Medicine,Sunrise Hospital,4,Good service,2026-11-23
+F0152,Dermatology,Care Hospital,5,Very friendly staff,2026-10-20
+F0153,Pediatrics,Apollo Hospital,4,Good service,2026-11-23
+F0154,Gynecology,Apollo Hospital,3,Service was satisfactory,2026-05-25
+F0155,Gynecology,Government Hospital,2,Waiting time was high,2026-11-09
+F0156,Cardiology,City Hospital,3,Service was satisfactory,2026-01-30
+F0157,Pediatrics,Care Hospital,3,Average hospital experience,2026-09-04
+F0158,Pediatrics,Care Hospital,4,Helpful doctors and nurses,2026-11-05
+F0159,Dermatology,Sunrise Hospital,4,Helpful doctors and nurses,2026-05-28
+F0160,Orthopedics,Government Hospital,1,Very poor service,2026-12-01
+F0161,Orthopedics,City Hospital,3,Average hospital experience,2026-03-24
+F0162,Emergency,Government Hospital,2,Waiting time was high,2026-08-27
+F0163,Neurology,Apollo Hospital,1,Very poor service,2026-06-07
+F0164,Neurology,Sunrise Hospital,1,Not satisfied with treatment,2026-07-21
+F0165,Emergency,Sunrise Hospital,5,Excellent hospital experience,2026-02-18
+F0166,Gynecology,Government Hospital,2,Waiting time was high,2026-06-28
+F0167,Cardiology,Apollo Hospital,2,Waiting time was high,2026-05-28
+F0168,Cardiology,Care Hospital,2,Waiting time was high,2026-09-03
+F0169,Cardiology,Sunrise Hospital,1,Not satisfied with treatment,2026-06-16
+F0170,Cardiology,Care Hospital,3,Average hospital experience,2026-03-22
+F0171,Cardiology,City Hospital,1,Not satisfied with treatment,2026-01-20
+F0172,Gynecology,Sunrise Hospital,1,Very poor service,2026-05-21
+F0173,Gynecology,Apollo Hospital,5,Excellent treatment,2026-08-13
+F0174,Dermatology,City Hospital,1,Not satisfied with treatment,2026-07-19
+F0175,Pediatrics,Sunrise Hospital,5,Excellent treatment,2026-08-04
+F0176,General Medicine,Government Hospital,5,Excellent treatment,2026-02-07
+F0177,Orthopedics,Care Hospital,1,Very poor service,2026-04-10
+F0178,Orthopedics,Government Hospital,3,Service was satisfactory,2026-03-28
+F0179,Cardiology,Care Hospital,3,Service was satisfactory,2026-09-29
+F0180,Gynecology,Government Hospital,2,Waiting time was high,2026-01-02
+F0181,General Medicine,City Hospital,1,Not satisfied with treatment,2026-12-14
+F0182,General Medicine,Care Hospital,4,Good service,2026-10-05
+F0183,Orthopedics,Sunrise Hospital,1,Long waiting time,2026-08-11
+F0184,Cardiology,City Hospital,3,Average hospital experience,2026-04-27
+F0185,Emergency,Government Hospital,1,Long waiting time,2026-07-25
+F0186,Cardiology,City Hospital,1,Very poor service,2026-11-02
+F0187,Emergency,Sunrise Hospital,2,Staff support needs improvement,2026-07-05
+F0188,Emergency,Apollo Hospital,1,Very poor service,2026-06-13
+F0189,Gynecology,Government Hospital,4,Helpful doctors and nurses,2026-05-30
+F0190,Pediatrics,City Hospital,4,Good service,2026-05-19
+F0191,General Medicine,Sunrise Hospital,1,Not satisfied with treatment,2026-09-30
+F0192,Gynecology,Apollo Hospital,4,Helpful doctors and nurses,2026-03-04
+F0193,Cardiology,Apollo Hospital,3,Service was satisfactory,2026-02-10
+F0194,Dermatology,Sunrise Hospital,4,Good service,2026-10-24
+F0195,Emergency,City Hospital,1,Not satisfied with treatment,2026-08-09
+F0196,Orthopedics,Government Hospital,5,Excellent hospital experience,2026-02-28
+F0197,General Medicine,Sunrise Hospital,5,Excellent hospital experience,2026-01-02
+F0198,Emergency,Sunrise Hospital,2,Waiting time was high,2026-04-18
+F0199,Cardiology,City Hospital,5,Excellent hospital experience,2026-02-10
+F0200,Gynecology,Sunrise Hospital,2,Waiting time was high,2026-04-06
+F0201,Emergency,Apollo Hospital,1,Long waiting time,2026-04-13
+F0202,Orthopedics,Care Hospital,3,Service was satisfactory,2026-11-25
+F0203,General Medicine,Sunrise Hospital,4,Helpful doctors and nurses,2026-08-22
+F0204,General Medicine,Sunrise Hospital,5,Very friendly staff,2026-05-05
+F0205,Gynecology,City Hospital,3,Average hospital experience,2026-10-21
+F0206,Cardiology,Care Hospital,4,Good service,2026-05-23
+F0207,Neurology,Care Hospital,1,Not satisfied with treatment,2026-02-14
+F0208,Gynecology,Government Hospital,2,Staff support needs improvement,2026-01-19
+F0209,Gynecology,Government Hospital,1,Not satisfied with treatment,2026-08-28
+F0210,Gynecology,Government Hospital,5,Excellent hospital experience,2026-02-16
+F0211,General Medicine,Apollo Hospital,4,Good service,2026-10-23
+F0212,Neurology,Care Hospital,3,Service was satisfactory,2026-06-22
+F0213,Pediatrics,Sunrise Hospital,1,Very poor service,2026-11-27
+F0214,Neurology,Care Hospital,4,Good service,2026-10-27
+F0215,Dermatology,Apollo Hospital,2,Staff support needs improvement,2026-10-20
+F0216,General Medicine,Sunrise Hospital,2,Waiting time was high,2026-06-30
+F0217,Gynecology,Sunrise Hospital,5,Excellent hospital experience,2026-10-18
+F0218,Pediatrics,Sunrise Hospital,5,Excellent treatment,2026-04-06
+F0219,Dermatology,Care Hospital,5,Very friendly staff,2026-11-26
+F0220,Pediatrics,Apollo Hospital,5,Excellent treatment,2026-09-21
+F0221,Emergency,Care Hospital,4,Helpful doctors and nurses,2026-01-18
+F0222,Orthopedics,Government Hospital,4,Helpful doctors and nurses,2026-02-12
+F0223,Gynecology,Apollo Hospital,3,Average hospital experience,2026-07-23
+F0224,Neurology,Care Hospital,4,Helpful doctors and nurses,2026-02-15
+F0225,Orthopedics,Apollo Hospital,5,Excellent treatment,2026-01-31
+F0226,Neurology,Government Hospital,5,Excellent hospital experience,2025-12-20
+F0227,Pediatrics,Care Hospital,2,Staff support needs improvement,2025-12-22
+F0228,Gynecology,Care Hospital,1,Not satisfied with treatment,2026-06-23
+F0229,Neurology,Sunrise Hospital,4,Good service,2026-01-09
+F0230,Cardiology,Sunrise Hospital,5,Excellent treatment,2026-10-27
+F0231,Cardiology,Apollo Hospital,1,Long waiting time,2026-01-11
+F0232,Neurology,Apollo Hospital,2,Waiting time was high,2026-07-27
+F0233,Cardiology,Government Hospital,3,Service was satisfactory,2026-09-07
+F0234,Orthopedics,Care Hospital,1,Long waiting time,2026-02-08
+F0235,Neurology,City Hospital,2,Staff support needs improvement,2026-04-03
+F0236,Emergency,Care Hospital,4,Good service,2026-05-21
+F0237,Orthopedics,Care Hospital,1,Long waiting time,2026-08-14
+F0238,Emergency,Care Hospital,2,Waiting time was high,2026-01-30
+F0239,Gynecology,Apollo Hospital,2,Waiting time was high,2026-07-23
+F0240,General Medicine,Sunrise Hospital,2,Waiting time was high,2026-09-23
+F0241,Neurology,Apollo Hospital,4,Good service,2026-07-31
+F0242,Cardiology,Government Hospital,5,Very friendly staff,2026-08-12
+F0243,Pediatrics,Government Hospital,2,Waiting time was high,2026-11-30
+F0244,Neurology,Sunrise Hospital,5,Excellent hospital experience,2026-01-16
+F0245,General Medicine,Government Hospital,5,Excellent hospital experience,2026-06-20
+F0246,General Medicine,Care Hospital,2,Waiting time was high,2026-09-17
+F0247,Dermatology,City Hospital,4,Helpful doctors and nurses,2026-03-17
+F0248,Emergency,Government Hospital,2,Staff support needs improvement,2026-09-02
+F0249,Gynecology,Care Hospital,3,Average hospital experience,2026-08-31
+F0250,Emergency,Sunrise Hospital,1,Very poor service,2026-01-12
+F0251,Orthopedics,City Hospital,5,Excellent hospital experience,2026-02-05
+F0252,General Medicine,Sunrise Hospital,3,Service was satisfactory,2026-06-08
+F0253,Cardiology,Care Hospital,5,Very friendly staff,2026-07-29
+F0254,Gynecology,Sunrise Hospital,5,Excellent treatment,2026-04-04
+F0255,Orthopedics,Government Hospital,3,Average hospital experience,2026-01-21
+F0256,Cardiology,City Hospital,1,Very poor service,2026-09-26
+F0257,Dermatology,City Hospital,2,Waiting time was high,2026-01-04
+F0258,Dermatology,City Hospital,5,Excellent hospital experience,2025-12-26
+F0259,Gynecology,Government Hospital,2,Waiting time was high,2026-12-08
+F0260,Cardiology,Apollo Hospital,1,Long waiting time,2026-11-13
+F0261,Orthopedics,Government Hospital,5,Very friendly staff,2026-11-14
+F0262,Dermatology,Sunrise Hospital,4,Helpful doctors and nurses,2026-05-04
+F0263,General Medicine,Care Hospital,1,Very poor service,2026-06-04
+F0264,Cardiology,City Hospital,5,Very friendly staff,2026-11-18
+F0265,Neurology,Government Hospital,5,Excellent hospital experience,2026-10-27
+F0266,Gynecology,Sunrise Hospital,1,Long waiting time,2026-07-29
+F0267,Pediatrics,Care Hospital,1,Very poor service,2026-04-22
+F0268,Neurology,Apollo Hospital,2,Staff support needs improvement,2026-06-03
+F0269,Pediatrics,City Hospital,3,Average hospital experience,2026-12-15
+F0270,Dermatology,Care Hospital,1,Not satisfied with treatment,2026-03-02
+F0271,Orthopedics,Government Hospital,1,Very poor service,2026-07-17
+F0272,Pediatrics,Apollo Hospital,4,Good service,2026-01-24
+F0273,Neurology,Apollo Hospital,2,Waiting time was high,2026-02-08
+F0274,Cardiology,Care Hospital,2,Staff support needs improvement,2026-01-11
+F0275,Neurology,City Hospital,5,Very friendly staff,2026-11-13
+F0276,Gynecology,Government Hospital,1,Long waiting time,2026-09-10
+F0277,Orthopedics,City Hospital,2,Staff support needs improvement,2026-01-11
+F0278,Orthopedics,Government Hospital,5,Very friendly staff,2026-11-15
+F0279,Neurology,Care Hospital,4,Good service,2026-07-05
+F0280,Emergency,Government Hospital,5,Very friendly staff,2026-03-05
+F0281,Emergency,Apollo Hospital,2,Waiting time was high,2026-12-18
+F0282,Emergency,Apollo Hospital,4,Helpful doctors and nurses,2026-08-01
+F0283,Gynecology,Government Hospital,4,Helpful doctors and nurses,2026-04-28
+F0284,General Medicine,Apollo Hospital,4,Good service,2026-03-13
+F0285,Orthopedics,Government Hospital,3,Average hospital experience,2026-10-10
+F0286,Cardiology,Care Hospital,1,Not satisfied with treatment,2026-12-11
+F0287,Orthopedics,City Hospital,4,Helpful doctors and nurses,2026-02-21
+F0288,Gynecology,Apollo Hospital,5,Very friendly staff,2026-03-19
+F0289,Neurology,Apollo Hospital,4,Helpful doctors and nurses,2026-08-28
+F0290,General Medicine,Sunrise Hospital,5,Very friendly staff,2026-04-03
+F0291,Orthopedics,Care Hospital,5,Excellent hospital experience,2026-12-15
+F0292,Pediatrics,Sunrise Hospital,2,Waiting time was high,2026-04-01
+F0293,Pediatrics,Sunrise Hospital,2,Staff support needs improvement,2026-03-06
+F0294,Gynecology,Apollo Hospital,1,Very poor service,2026-08-30
+F0295,Orthopedics,City Hospital,3,Average hospital experience,2026-06-14
+F0296,Dermatology,Sunrise Hospital,5,Very friendly staff,2026-06-19
+F0297,Emergency,City Hospital,1,Not satisfied with treatment,2026-11-30
+F0298,Neurology,Government Hospital,5,Excellent hospital experience,2026-01-30
+F0299,Pediatrics,Sunrise Hospital,5,Excellent hospital experience,2026-03-04
+F0300,General Medicine,Care Hospital,4,Helpful doctors and nurses,2026-06-16
+F0301,Dermatology,Government Hospital,4,Helpful doctors and nurses,2026-08-28
+F0302,Cardiology,Care Hospital,4,Good service,2026-04-18
+F0303,Orthopedics,City Hospital,4,Helpful doctors and nurses,2026-09-27
+F0304,Pediatrics,Apollo Hospital,2,Staff support needs improvement,2026-10-05
+F0305,Orthopedics,Sunrise Hospital,5,Very friendly staff,2026-10-21
+F0306,Gynecology,Sunrise Hospital,1,Very poor service,2026-04-18
+F0307,Dermatology,City Hospital,5,Excellent treatment,2026-09-29
+F0308,Pediatrics,Apollo Hospital,1,Not satisfied with treatment,2026-10-16
+F0309,Pediatrics,City Hospital,5,Excellent treatment,2026-11-30
+F0310,Dermatology,Care Hospital,3,Average hospital experience,2026-09-19
+F0311,Orthopedics,Sunrise Hospital,3,Service was satisfactory,2026-11-07
+F0312,Orthopedics,Sunrise Hospital,4,Good service,2026-09-24
+F0313,Neurology,Apollo Hospital,5,Excellent hospital experience,2026-09-18
+F0314,General Medicine,Apollo Hospital,3,Service was satisfactory,2026-05-02
+F0315,General Medicine,City Hospital,4,Good service,2026-10-14
+F0316,Dermatology,Apollo Hospital,5,Excellent hospital experience,2026-04-06
+F0317,Gynecology,Care Hospital,1,Not satisfied with treatment,2026-09-21
+F0318,General Medicine,City Hospital,1,Long waiting time,2026-03-23
+F0319,Cardiology,Sunrise Hospital,2,Staff support needs improvement,2026-02-15
+F0320,Dermatology,Apollo Hospital,3,Service was satisfactory,2026-11-28
+F0321,General Medicine,Sunrise Hospital,4,Good service,2026-06-24
+F0322,Orthopedics,City Hospital,3,Service was satisfactory,2026-04-20
+F0323,Dermatology,Government Hospital,5,Excellent treatment,2026-03-17
+F0324,Cardiology,Care Hospital,1,Not satisfied with treatment,2025-12-22
+F0325,Cardiology,Sunrise Hospital,1,Not satisfied with treatment,2026-03-29
+F0326,Emergency,Sunrise Hospital,2,Staff support needs improvement,2026-01-02
+F0327,Dermatology,Care Hospital,1,Long waiting time,2026-10-02
+F0328,Dermatology,Care Hospital,3,Service was satisfactory,2026-03-21
+F0329,Dermatology,Apollo Hospital,5,Very friendly staff,2026-08-01
+F0330,Gynecology,Apollo Hospital,5,Very friendly staff,2026-03-10
+F0331,Gynecology,Government Hospital,5,Very friendly staff,2026-03-11
+F0332,Dermatology,Apollo Hospital,5,Excellent hospital experience,2026-06-27
+F0333,Gynecology,Apollo Hospital,1,Very poor service,2026-08-25
+F0334,Dermatology,Government Hospital,2,Waiting time was high,2026-04-04
+F0335,Cardiology,City Hospital,2,Waiting time was high,2026-06-04
+F0336,Dermatology,City Hospital,4,Good service,2026-02-16
+F0337,Emergency,City Hospital,3,Average hospital experience,2026-08-29
+F0338,Neurology,Care Hospital,4,Good service,2026-05-29
+F0339,Gynecology,Sunrise Hospital,2,Waiting time was high,2026-01-27
+F0340,Neurology,Apollo Hospital,2,Waiting time was high,2026-01-18
+F0341,Orthopedics,Care Hospital,5,Excellent treatment,2026-04-03
+F0342,Orthopedics,City Hospital,1,Very poor service,2026-06-19
+F0343,Dermatology,Government Hospital,1,Not satisfied with treatment,2026-08-01
+F0344,Orthopedics,Care Hospital,4,Good service,2026-05-27
+F0345,Neurology,Care Hospital,1,Not satisfied with treatment,2026-11-04
+F0346,Neurology,Apollo Hospital,3,Average hospital experience,2026-06-26
+F0347,Cardiology,Government Hospital,4,Good service,2026-05-28
+F0348,General Medicine,Care Hospital,4,Good service,2026-04-05
+F0349,Emergency,City Hospital,5,Excellent hospital experience,2026-07-23
+F0350,Neurology,Sunrise Hospital,3,Service was satisfactory,2026-03-20
+F0351,Orthopedics,Government Hospital,5,Very friendly staff,2026-04-17
+F0352,Cardiology,Sunrise Hospital,4,Good service,2026-02-23
+F0353,Dermatology,Apollo Hospital,3,Average hospital experience,2026-11-16
+F0354,Emergency,Care Hospital,3,Average hospital experience,2026-05-23
+F0355,Neurology,City Hospital,3,Service was satisfactory,2026-08-15
+F0356,Pediatrics,Sunrise Hospital,3,Service was satisfactory,2026-11-12
+F0357,Neurology,Apollo Hospital,3,Average hospital experience,2026-08-31
+F0358,Orthopedics,Apollo Hospital,4,Helpful doctors and nurses,2026-09-09
+F0359,Orthopedics,Apollo Hospital,2,Staff support needs improvement,2026-08-25
+F0360,General Medicine,City Hospital,2,Staff support needs improvement,2026-10-27
+F0361,Cardiology,Sunrise Hospital,5,Very friendly staff,2026-12-17
+F0362,Gynecology,Care Hospital,5,Very friendly staff,2026-07-12
+F0363,Neurology,Sunrise Hospital,4,Good service,2026-09-18
+F0364,Cardiology,Care Hospital,5,Very friendly staff,2026-10-16
+F0365,Cardiology,Care Hospital,4,Helpful doctors and nurses,2026-03-19
+F0366,Pediatrics,Sunrise Hospital,4,Good service,2026-01-03
+F0367,Emergency,City Hospital,5,Excellent treatment,2026-04-29
+F0368,General Medicine,Government Hospital,2,Staff support needs improvement,2026-06-09
+F0369,Pediatrics,Care Hospital,5,Very friendly staff,2026-08-10
+F0370,Gynecology,Care Hospital,2,Staff support needs improvement,2026-08-05
+F0371,Gynecology,Sunrise Hospital,3,Average hospital experience,2026-09-17
+F0372,Emergency,Government Hospital,4,Helpful doctors and nurses,2025-12-27
+F0373,Pediatrics,Care Hospital,3,Average hospital experience,2026-05-04
+F0374,Orthopedics,City Hospital,5,Excellent hospital experience,2026-01-03
+F0375,Dermatology,Sunrise Hospital,3,Average hospital experience,2026-08-22
+F0376,Gynecology,City Hospital,2,Waiting time was high,2026-10-05
+F0377,Pediatrics,Care Hospital,4,Helpful doctors and nurses,2026-04-09
+F0378,Neurology,Care Hospital,4,Good service,2026-07-20
+F0379,Pediatrics,City Hospital,4,Good service,2026-10-31
+F0380,General Medicine,Sunrise Hospital,3,Service was satisfactory,2026-04-21
+F0381,Emergency,Care Hospital,3,Service was satisfactory,2026-06-19
+F0382,Dermatology,City Hospital,3,Service was satisfactory,2026-12-10
+F0383,Pediatrics,Government Hospital,5,Very friendly staff,2026-09-10
+F0384,Gynecology,Sunrise Hospital,3,Average hospital experience,2026-01-10
+F0385,Neurology,Sunrise Hospital,4,Good service,2026-02-09
+F0386,Emergency,Sunrise Hospital,2,Staff support needs improvement,2026-01-27
+F0387,Pediatrics,Government Hospital,1,Very poor service,2026-11-10
+F0388,Neurology,Government Hospital,3,Service was satisfactory,2026-07-11
+F0389,Emergency,Care Hospital,3,Service was satisfactory,2026-05-07
+F0390,Pediatrics,City Hospital,4,Good service,2026-09-26
+F0391,Neurology,City Hospital,2,Waiting time was high,2026-01-16
+F0392,General Medicine,City Hospital,2,Waiting time was high,2026-05-31
+F0393,Cardiology,City Hospital,4,Helpful doctors and nurses,2026-03-15
+F0394,General Medicine,Government Hospital,5,Excellent hospital experience,2026-11-08
+F0395,Dermatology,Government Hospital,2,Waiting time was high,2026-11-07
+F0396,Gynecology,Apollo Hospital,2,Waiting time was high,2026-07-28
+F0397,Cardiology,City Hospital,5,Excellent hospital experience,2026-09-24
+F0398,Gynecology,Sunrise Hospital,3,Service was satisfactory,2026-07-07
+F0399,Pediatrics,Care Hospital,5,Excellent treatment,2026-05-07
+F0400,Gynecology,Care Hospital,5,Very friendly staff,2026-02-18
+F0401,Neurology,Government Hospital,5,Very friendly staff,2026-01-27
+F0402,General Medicine,Sunrise Hospital,5,Very friendly staff,2026-08-26
+F0403,Neurology,Apollo Hospital,3,Service was satisfactory,2026-05-23
+F0404,Pediatrics,Government Hospital,1,Long waiting time,2026-12-20
+F0405,Cardiology,Sunrise Hospital,4,Helpful doctors and nurses,2026-03-22
+F0406,Dermatology,Government Hospital,3,Average hospital experience,2026-12-16
+F0407,Emergency,Apollo Hospital,1,Long waiting time,2026-03-15
+F0408,Dermatology,Apollo Hospital,5,Excellent treatment,2026-05-11
+F0409,Orthopedics,Government Hospital,4,Good service,2026-06-10
+F0410,Orthopedics,Care Hospital,4,Helpful doctors and nurses,2026-02-03
+F0411,Neurology,Sunrise Hospital,3,Average hospital experience,2026-01-22
+F0412,Pediatrics,Government Hospital,1,Very poor service,2026-09-18
+F0413,Gynecology,Government Hospital,4,Helpful doctors and nurses,2026-02-07
+F0414,Cardiology,Apollo Hospital,2,Waiting time was high,2026-07-09
+F0415,Pediatrics,City Hospital,5,Very friendly staff,2026-12-09
+F0416,Gynecology,City Hospital,3,Average hospital experience,2026-10-17
+F0417,Cardiology,Sunrise Hospital,1,Very poor service,2026-10-04
+F0418,Neurology,Sunrise Hospital,3,Service was satisfactory,2026-05-19
+F0419,Cardiology,Government Hospital,4,Good service,2025-12-29
+F0420,Neurology,Sunrise Hospital,2,Waiting time was high,2026-11-22
+F0421,Pediatrics,Apollo Hospital,5,Very friendly staff,2026-04-24
+F0422,General Medicine,Apollo Hospital,4,Helpful doctors and nurses,2026-12-14
+F0423,Cardiology,Apollo Hospital,4,Helpful doctors and nurses,2026-08-16
+F0424,Orthopedics,Sunrise Hospital,1,Long waiting time,2026-03-29
+F0425,Pediatrics,City Hospital,3,Average hospital experience,2026-07-08
+F0426,Neurology,Apollo Hospital,3,Service was satisfactory,2026-04-18
+F0427,Orthopedics,City Hospital,1,Very poor service,2026-01-13
+F0428,Cardiology,Apollo Hospital,4,Helpful doctors and nurses,2026-07-07
+F0429,Dermatology,Apollo Hospital,5,Excellent treatment,2026-10-20
+F0430,Gynecology,Care Hospital,1,Very poor service,2026-02-26
+F0431,Orthopedics,Apollo Hospital,3,Service was satisfactory,2026-11-05
+F0432,Emergency,City Hospital,1,Very poor service,2026-01-03
+F0433,Pediatrics,Care Hospital,3,Average hospital experience,2026-01-24
+F0434,Orthopedics,Government Hospital,2,Staff support needs improvement,2026-04-15
+F0435,Cardiology,Sunrise Hospital,4,Helpful doctors and nurses,2026-09-13
+F0436,Cardiology,Sunrise Hospital,2,Staff support needs improvement,2026-08-14
+F0437,Gynecology,Apollo Hospital,5,Excellent hospital experience,2026-07-23
+F0438,Emergency,Government Hospital,2,Staff support needs improvement,2026-03-17
+F0439,Pediatrics,City Hospital,3,Average hospital experience,2026-02-17
+F0440,Neurology,Care Hospital,4,Helpful doctors and nurses,2026-07-22
+F0441,Dermatology,Apollo Hospital,4,Good service,2026-12-20
+F0442,Orthopedics,Government Hospital,5,Excellent hospital experience,2026-06-17
+F0443,Dermatology,Apollo Hospital,1,Not satisfied with treatment,2026-01-17
+F0444,Pediatrics,Care Hospital,4,Helpful doctors and nurses,2026-03-13
+F0445,Emergency,City Hospital,3,Average hospital experience,2026-05-25
+F0446,General Medicine,City Hospital,5,Excellent treatment,2026-01-17
+F0447,Orthopedics,City Hospital,2,Staff support needs improvement,2026-12-04
+F0448,Cardiology,Care Hospital,2,Staff support needs improvement,2026-10-31
+F0449,Neurology,City Hospital,4,Helpful doctors and nurses,2026-03-26
+F0450,General Medicine,City Hospital,2,Waiting time was high,2026-02-13
+F0451,Gynecology,City Hospital,4,Helpful doctors and nurses,2026-11-10
+F0452,Emergency,City Hospital,5,Excellent hospital experience,2026-05-22
+F0453,Cardiology,City Hospital,3,Service was satisfactory,2026-03-25
+F0454,General Medicine,City Hospital,1,Not satisfied with treatment,2026-09-01
+F0455,Dermatology,Apollo Hospital,2,Waiting time was high,2026-03-23
+F0456,Orthopedics,Care Hospital,5,Excellent hospital experience,2026-01-18
+F0457,Dermatology,City Hospital,2,Staff support needs improvement,2026-03-10
+F0458,Dermatology,City Hospital,4,Good service,2025-12-26
+F0459,Dermatology,Care Hospital,2,Staff support needs improvement,2026-03-14
+F0460,Gynecology,Government Hospital,2,Staff support needs improvement,2026-03-22
+F0461,Emergency,Sunrise Hospital,5,Excellent hospital experience,2026-07-07
+F0462,Orthopedics,Care Hospital,4,Good service,2026-07-08
+F0463,Neurology,Government Hospital,4,Helpful doctors and nurses,2026-03-14
+F0464,Cardiology,City Hospital,4,Helpful doctors and nurses,2026-05-31
+F0465,Pediatrics,Government Hospital,5,Excellent treatment,2026-12-12
+F0466,Orthopedics,Government Hospital,3,Average hospital experience,2026-08-29
+F0467,Pediatrics,City Hospital,3,Average hospital experience,2026-03-12
+F0468,Pediatrics,Apollo Hospital,4,Helpful doctors and nurses,2026-06-21
+F0469,Orthopedics,Apollo Hospital,3,Service was satisfactory,2026-02-25
+F0470,Dermatology,Care Hospital,3,Average hospital experience,2026-11-03
+F0471,Gynecology,Apollo Hospital,1,Long waiting time,2026-07-07
+F0472,Neurology,City Hospital,5,Excellent hospital experience,2026-11-02
+F0473,General Medicine,City Hospital,5,Very friendly staff,2026-06-08
+F0474,Dermatology,City Hospital,3,Average hospital experience,2026-05-12
+F0475,Dermatology,City Hospital,5,Very friendly staff,2026-12-15
+F0476,Emergency,Care Hospital,5,Excellent hospital experience,2026-11-29
+F0477,Orthopedics,Apollo Hospital,2,Waiting time was high,2026-07-06
+F0478,General Medicine,Apollo Hospital,4,Helpful doctors and nurses,2026-05-06
+F0479,Pediatrics,Apollo Hospital,3,Service was satisfactory,2026-06-02
+F0480,Cardiology,Care Hospital,1,Long waiting time,2026-04-21
+F0481,Dermatology,Care Hospital,3,Service was satisfactory,2026-11-07
+F0482,Gynecology,Care Hospital,2,Waiting time was high,2026-10-12
+F0483,Orthopedics,Care Hospital,4,Good service,2026-06-01
+F0484,Neurology,Sunrise Hospital,2,Staff support needs improvement,2026-11-14
+F0485,General Medicine,Sunrise Hospital,5,Very friendly staff,2026-11-05
+F0486,Orthopedics,Government Hospital,3,Service was satisfactory,2026-06-25
+F0487,Cardiology,Government Hospital,5,Excellent treatment,2026-01-19
+F0488,Gynecology,Care Hospital,3,Average hospital experience,2026-02-08
+F0489,Orthopedics,Apollo Hospital,4,Helpful doctors and nurses,2026-11-28
+F0490,General Medicine,City Hospital,2,Waiting time was high,2026-11-07
+F0491,Neurology,City Hospital,5,Very friendly staff,2026-10-06
+F0492,Gynecology,Sunrise Hospital,1,Very poor service,2026-07-17
+F0493,Orthopedics,Apollo Hospital,3,Service was satisfactory,2026-09-04
+F0494,Pediatrics,City Hospital,5,Very friendly staff,2026-04-17
+F0495,Cardiology,Government Hospital,5,Excellent treatment,2026-01-15
+F0496,Orthopedics,Care Hospital,1,Long waiting time,2026-07-28
+F0497,Cardiology,City Hospital,1,Long waiting time,2026-04-26
+F0498,Emergency,City Hospital,3,Average hospital experience,2026-01-15
+F0499,Dermatology,Apollo Hospital,3,Service was satisfactory,2026-01-22
+F0500,General Medicine,Government Hospital,5,Very friendly staff,2025-12-22
+F0501,General Medicine,Apollo Hospital,5,Excellent treatment,2026-03-23
+F0502,Cardiology,City Hospital,5,Excellent treatment,2026-04-30
+F0503,Emergency,Sunrise Hospital,5,Very friendly staff,2026-07-17
+F0504,Emergency,Government Hospital,2,Staff support needs improvement,2026-12-11
+F0505,Neurology,City Hospital,3,Service was satisfactory,2026-08-22
+F0506,Neurology,Apollo Hospital,4,Good service,2026-12-05
+F0507,Pediatrics,City Hospital,3,Service was satisfactory,2026-06-02
+F0508,Orthopedics,Sunrise Hospital,5,Excellent treatment,2026-01-07
+F0509,Dermatology,Government Hospital,5,Excellent hospital experience,2026-10-03
+F0510,Pediatrics,Apollo Hospital,3,Average hospital experience,2026-05-05
+F0511,Orthopedics,Apollo Hospital,5,Very friendly staff,2026-03-18
+F0512,Dermatology,Apollo Hospital,5,Excellent hospital experience,2026-10-12
+F0513,Emergency,City Hospital,5,Excellent hospital experience,2026-10-01
+F0514,Pediatrics,Government Hospital,5,Excellent treatment,2026-10-21
+F0515,Dermatology,Sunrise Hospital,1,Long waiting time,2026-07-10
+F0516,Neurology,Apollo Hospital,4,Good service,2026-01-28
+F0517,Pediatrics,City Hospital,1,Not satisfied with treatment,2026-10-14
+F0518,Orthopedics,Care Hospital,5,Excellent treatment,2026-08-06
+F0519,Cardiology,Government Hospital,2,Waiting time was high,2026-01-03
+F0520,Gynecology,Government Hospital,4,Good service,2026-10-13
+F0521,Gynecology,Apollo Hospital,4,Good service,2026-04-13
+F0522,Cardiology,Sunrise Hospital,2,Waiting time was high,2026-08-27
+F0523,Orthopedics,Apollo Hospital,3,Average hospital experience,2026-05-23
+F0524,Gynecology,Care Hospital,1,Long waiting time,2026-09-21
+F0525,Orthopedics,Sunrise Hospital,3,Service was satisfactory,2026-04-30
+F0526,Dermatology,Government Hospital,1,Long waiting time,2026-02-12
+F0527,Cardiology,Care Hospital,5,Excellent treatment,2026-03-03
+F0528,Cardiology,Apollo Hospital,4,Helpful doctors and nurses,2026-05-01
+F0529,Dermatology,Care Hospital,1,Not satisfied with treatment,2026-03-10
+F0530,Neurology,Sunrise Hospital,1,Long waiting time,2026-09-14
+F0531,Gynecology,Apollo Hospital,3,Service was satisfactory,2026-07-27
+F0532,Cardiology,Care Hospital,3,Average hospital experience,2026-02-10
+F0533,Gynecology,City Hospital,4,Good service,2026-01-24
+F0534,Pediatrics,Sunrise Hospital,2,Staff support needs improvement,2026-02-24
+F0535,Cardiology,Apollo Hospital,3,Service was satisfactory,2026-05-04
+F0536,Orthopedics,Sunrise Hospital,5,Excellent treatment,2025-12-21
+F0537,Pediatrics,City Hospital,3,Average hospital experience,2026-07-08
+F0538,Gynecology,Government Hospital,1,Very poor service,2025-12-24
+F0539,Dermatology,Care Hospital,5,Excellent hospital experience,2025-12-23
+F0540,Dermatology,City Hospital,2,Waiting time was high,2026-06-10
+F0541,Pediatrics,Apollo Hospital,3,Average hospital experience,2026-03-06
+F0542,Cardiology,Sunrise Hospital,2,Staff support needs improvement,2025-12-21
+F0543,Neurology,Apollo Hospital,3,Average hospital experience,2026-05-06
+F0544,Cardiology,Care Hospital,2,Staff support needs improvement,2026-09-08
+F0545,Gynecology,Sunrise Hospital,1,Not satisfied with treatment,2026-04-30
+F0546,Gynecology,Apollo Hospital,1,Very poor service,2026-02-12
+F0547,Gynecology,Sunrise Hospital,5,Very friendly staff,2026-01-17
+F0548,Cardiology,Apollo Hospital,4,Helpful doctors and nurses,2026-11-10
+F0549,Orthopedics,City Hospital,5,Excellent treatment,2026-02-02
+F0550,Emergency,City Hospital,2,Waiting time was high,2026-11-22
+F0551,Neurology,Government Hospital,1,Very poor service,2026-01-13
+F0552,Dermatology,Apollo Hospital,1,Very poor service,2026-10-26
+F0553,Pediatrics,Sunrise Hospital,3,Service was satisfactory,2026-02-11
+F0554,Neurology,Government Hospital,1,Long waiting time,2026-11-03
+F0555,Dermatology,Care Hospital,4,Good service,2026-11-16
+F0556,Pediatrics,City Hospital,3,Service was satisfactory,2026-04-23
+F0557,Dermatology,Care Hospital,3,Average hospital experience,2026-03-26
+F0558,Cardiology,City Hospital,2,Waiting time was high,2026-02-10
+F0559,Neurology,Sunrise Hospital,4,Helpful doctors and nurses,2026-01-02
+F0560,Emergency,Apollo Hospital,3,Service was satisfactory,2026-03-26
+F0561,Gynecology,Sunrise Hospital,5,Excellent treatment,2026-01-31
+F0562,Neurology,Apollo Hospital,5,Excellent treatment,2026-08-23
+F0563,Gynecology,City Hospital,1,Not satisfied with treatment,2026-12-08
+F0564,Dermatology,Sunrise Hospital,2,Waiting time was high,2026-02-08
+F0565,Orthopedics,City Hospital,3,Average hospital experience,2026-06-24
+F0566,General Medicine,Government Hospital,3,Service was satisfactory,2026-08-12
+F0567,Emergency,City Hospital,5,Excellent treatment,2026-03-14
+F0568,Dermatology,Care Hospital,3,Average hospital experience,2026-06-29
+F0569,Emergency,Government Hospital,2,Staff support needs improvement,2026-09-12
+F0570,Pediatrics,Sunrise Hospital,4,Good service,2026-12-02
+F0571,Emergency,Sunrise Hospital,4,Helpful doctors and nurses,2026-03-21
+F0572,Neurology,Care Hospital,1,Not satisfied with treatment,2026-03-29
+F0573,Cardiology,Apollo Hospital,3,Service was satisfactory,2026-03-11
+F0574,Pediatrics,Government Hospital,3,Average hospital experience,2026-11-17
+F0575,Pediatrics,Care Hospital,3,Service was satisfactory,2026-06-11
+F0576,General Medicine,Government Hospital,2,Staff support needs improvement,2026-02-19
+F0577,Dermatology,City Hospital,1,Long waiting time,2026-08-03
+F0578,Gynecology,Government Hospital,2,Waiting time was high,2026-06-13
+F0579,Pediatrics,City Hospital,5,Very friendly staff,2026-07-19
+F0580,General Medicine,Sunrise Hospital,1,Not satisfied with treatment,2026-09-08
+F0581,Pediatrics,Apollo Hospital,1,Long waiting time,2026-04-17
+F0582,Neurology,Government Hospital,4,Good service,2026-03-27
+F0583,Pediatrics,Apollo Hospital,1,Not satisfied with treatment,2026-03-31
+F0584,Dermatology,Care Hospital,1,Very poor service,2026-04-29
+F0585,Cardiology,Care Hospital,1,Very poor service,2026-07-14
+F0586,Cardiology,City Hospital,3,Service was satisfactory,2026-04-25
+F0587,Neurology,Apollo Hospital,1,Long waiting time,2026-02-28
+F0588,Neurology,Government Hospital,2,Staff support needs improvement,2026-09-13
+F0589,General Medicine,Government Hospital,4,Good service,2026-01-11
+F0590,General Medicine,City Hospital,2,Waiting time was high,2026-08-02
+F0591,Emergency,Care Hospital,2,Staff support needs improvement,2026-03-18
+F0592,Neurology,Care Hospital,3,Average hospital experience,2026-10-09
+F0593,Neurology,Care Hospital,2,Staff support needs improvement,2026-11-14
+F0594,Cardiology,Apollo Hospital,5,Excellent treatment,2026-05-07
+F0595,Cardiology,City Hospital,4,Helpful doctors and nurses,2026-01-09
+F0596,Dermatology,Sunrise Hospital,1,Very poor service,2026-11-06
+F0597,Gynecology,Care Hospital,5,Very friendly staff,2026-02-20
+F0598,Orthopedics,Care Hospital,3,Average hospital experience,2026-07-03
+F0599,Pediatrics,City Hospital,4,Helpful doctors and nurses,2026-03-05
+F0600,Neurology,Sunrise Hospital,1,Long waiting time,2026-05-01
+F0601,Pediatrics,Care Hospital,2,Staff support needs improvement,2026-08-28
+F0602,Pediatrics,Government Hospital,3,Service was satisfactory,2026-06-03
+F0603,Cardiology,City Hospital,4,Helpful doctors and nurses,2026-04-15
+F0604,Gynecology,Sunrise Hospital,1,Very poor service,2026-06-24
+F0605,Pediatrics,Care Hospital,3,Average hospital experience,2026-06-25
+F0606,General Medicine,Government Hospital,4,Good service,2025-12-20
+F0607,Gynecology,Sunrise Hospital,3,Service was satisfactory,2026-03-23
+F0608,Orthopedics,Care Hospital,2,Waiting time was high,2026-02-06
+F0609,General Medicine,Government Hospital,4,Good service,2026-06-07
+F0610,Dermatology,Care Hospital,5,Very friendly staff,2026-05-14
+F0611,Orthopedics,Apollo Hospital,5,Excellent hospital experience,2025-12-30
+F0612,Gynecology,City Hospital,1,Not satisfied with treatment,2025-12-21
+F0613,Emergency,Care Hospital,5,Excellent treatment,2026-04-27
+F0614,Neurology,Sunrise Hospital,4,Good service,2026-09-21
+F0615,Dermatology,Government Hospital,5,Very friendly staff,2026-10-26
+F0616,Orthopedics,Apollo Hospital,1,Not satisfied with treatment,2026-11-04
+F0617,Pediatrics,Sunrise Hospital,1,Not satisfied with treatment,2026-10-06
+F0618,Gynecology,Apollo Hospital,3,Average hospital experience,2026-06-04
+F0619,Neurology,Sunrise Hospital,3,Service was satisfactory,2026-07-20
+F0620,Cardiology,Care Hospital,1,Not satisfied with treatment,2026-02-25
+F0621,Neurology,City Hospital,4,Helpful doctors and nurses,2026-10-16
+F0622,Cardiology,Care Hospital,5,Very friendly staff,2026-11-23
+F0623,Cardiology,Apollo Hospital,1,Long waiting time,2026-07-29
+F0624,Emergency,Sunrise Hospital,5,Very friendly staff,2026-06-02
+F0625,Orthopedics,Apollo Hospital,4,Helpful doctors and nurses,2026-05-12
+F0626,Dermatology,Government Hospital,2,Staff support needs improvement,2026-09-15
+F0627,Pediatrics,Apollo Hospital,2,Waiting time was high,2026-07-26
+F0628,Cardiology,Apollo Hospital,1,Not satisfied with treatment,2026-01-23
+F0629,Dermatology,Apollo Hospital,4,Good service,2026-01-18
+F0630,Dermatology,Sunrise Hospital,2,Staff support needs improvement,2026-01-26
+F0631,Gynecology,Care Hospital,5,Very friendly staff,2026-09-19
+F0632,Dermatology,Government Hospital,5,Excellent treatment,2026-05-04
+F0633,Cardiology,Care Hospital,2,Staff support needs improvement,2026-05-17
+F0634,Neurology,Sunrise Hospital,2,Staff support needs improvement,2025-12-21
+F0635,Gynecology,Government Hospital,1,Very poor service,2026-12-01
+F0636,General Medicine,Apollo Hospital,5,Excellent hospital experience,2026-04-18
+F0637,Gynecology,Care Hospital,5,Excellent treatment,2026-07-30
+F0638,General Medicine,Apollo Hospital,5,Very friendly staff,2026-02-11
+F0639,Neurology,Care Hospital,1,Very poor service,2026-01-04
+F0640,Cardiology,Sunrise Hospital,3,Service was satisfactory,2026-03-22
+F0641,Emergency,Sunrise Hospital,5,Very friendly staff,2026-04-24
+F0642,Pediatrics,City Hospital,3,Service was satisfactory,2026-07-25
+F0643,Cardiology,Sunrise Hospital,5,Excellent hospital experience,2026-08-09
+F0644,Cardiology,Government Hospital,2,Waiting time was high,2026-03-02
+F0645,General Medicine,Apollo Hospital,3,Average hospital experience,2026-04-16
+F0646,Pediatrics,Care Hospital,3,Service was satisfactory,2026-08-13
+F0647,Cardiology,City Hospital,3,Average hospital experience,2026-08-11
+F0648,Gynecology,Government Hospital,5,Excellent treatment,2026-10-04
+F0649,Orthopedics,Sunrise Hospital,3,Average hospital experience,2025-12-27
+F0650,Emergency,City Hospital,5,Excellent treatment,2026-12-04
+F0651,Gynecology,Sunrise Hospital,5,Very friendly staff,2026-10-03
+F0652,Gynecology,Apollo Hospital,2,Waiting time was high,2026-01-16
+F0653,Cardiology,Government Hospital,5,Excellent treatment,2026-06-27
+F0654,Gynecology,Sunrise Hospital,1,Long waiting time,2026-09-26
+F0655,Orthopedics,Sunrise Hospital,3,Service was satisfactory,2026-04-21
+F0656,Pediatrics,Care Hospital,4,Helpful doctors and nurses,2026-08-08
+F0657,Gynecology,Sunrise Hospital,1,Not satisfied with treatment,2026-07-26
+F0658,Cardiology,City Hospital,3,Service was satisfactory,2026-03-24
+F0659,Neurology,Government Hospital,4,Helpful doctors and nurses,2026-02-11
+F0660,Neurology,Care Hospital,3,Service was satisfactory,2026-10-31
+F0661,Orthopedics,Care Hospital,4,Good service,2026-01-09
+F0662,Pediatrics,Government Hospital,5,Excellent hospital experience,2026-07-01
+F0663,Cardiology,City Hospital,1,Very poor service,2026-01-10
+F0664,General Medicine,Sunrise Hospital,4,Helpful doctors and nurses,2026-10-31
+F0665,Neurology,Apollo Hospital,2,Waiting time was high,2026-07-28
+F0666,General Medicine,City Hospital,1,Not satisfied with treatment,2026-02-06
+F0667,General Medicine,City Hospital,2,Waiting time was high,2026-02-17
+F0668,Dermatology,Care Hospital,5,Excellent treatment,2026-10-15
+F0669,Pediatrics,Government Hospital,1,Long waiting time,2025-12-29
+F0670,General Medicine,Sunrise Hospital,4,Helpful doctors and nurses,2026-01-16
+F0671,Emergency,Government Hospital,4,Good service,2025-12-31
+F0672,Cardiology,Sunrise Hospital,1,Long waiting time,2026-08-01
+F0673,Neurology,Government Hospital,3,Average hospital experience,2026-11-20
+F0674,Gynecology,Apollo Hospital,4,Helpful doctors and nurses,2026-11-15
+F0675,Gynecology,City Hospital,2,Waiting time was high,2026-01-24
+F0676,Orthopedics,Care Hospital,5,Excellent hospital experience,2026-05-14
+F0677,Neurology,City Hospital,1,Very poor service,2026-05-08
+F0678,Neurology,Sunrise Hospital,1,Very poor service,2026-11-14
+F0679,Cardiology,City Hospital,4,Helpful doctors and nurses,2026-10-05
+F0680,Emergency,Sunrise Hospital,3,Average hospital experience,2026-10-04
+F0681,Gynecology,Sunrise Hospital,5,Very friendly staff,2025-12-23
+F0682,Orthopedics,City Hospital,4,Helpful doctors and nurses,2026-11-15
+F0683,Emergency,Government Hospital,4,Helpful doctors and nurses,2026-10-19
+F0684,General Medicine,Government Hospital,4,Helpful doctors and nurses,2026-11-22
+F0685,Neurology,Apollo Hospital,1,Very poor service,2026-04-29
+F0686,Dermatology,Apollo Hospital,5,Very friendly staff,2026-11-30
+F0687,Emergency,Sunrise Hospital,4,Good service,2026-10-27
+F0688,Pediatrics,City Hospital,4,Good service,2026-09-14
+F0689,Orthopedics,Sunrise Hospital,1,Long waiting time,2026-02-20
+F0690,Neurology,Sunrise Hospital,1,Not satisfied with treatment,2026-03-19
+F0691,Cardiology,Government Hospital,4,Good service,2026-12-12
+F0692,Dermatology,City Hospital,3,Average hospital experience,2026-11-29
+F0693,Pediatrics,Care Hospital,5,Excellent treatment,2026-04-30
+F0694,Pediatrics,Sunrise Hospital,1,Not satisfied with treatment,2026-12-02
+F0695,Cardiology,Apollo Hospital,1,Not satisfied with treatment,2026-04-23
+F0696,Pediatrics,City Hospital,2,Staff support needs improvement,2026-12-13
+F0697,Pediatrics,Care Hospital,1,Very poor service,2026-05-01
+F0698,Gynecology,Care Hospital,1,Not satisfied with treatment,2026-10-23
+F0699,Orthopedics,Sunrise Hospital,2,Staff support needs improvement,2026-11-18
+F0700,General Medicine,Care Hospital,4,Good service,2026-07-07
+F0701,Cardiology,Care Hospital,3,Average hospital experience,2026-09-02
+F0702,General Medicine,Government Hospital,3,Average hospital experience,2026-11-18
+F0703,Emergency,Care Hospital,4,Good service,2026-09-25
+F0704,Cardiology,Apollo Hospital,4,Good service,2026-08-18
+F0705,Pediatrics,City Hospital,5,Very friendly staff,2026-06-11
+F0706,Cardiology,Apollo Hospital,1,Very poor service,2026-12-17
+F0707,Dermatology,Sunrise Hospital,5,Excellent hospital experience,2026-07-28
+F0708,Pediatrics,Government Hospital,2,Staff support needs improvement,2026-09-06
+F0709,Pediatrics,Care Hospital,4,Good service,2026-08-20
+F0710,Gynecology,Care Hospital,5,Excellent treatment,2026-09-19
+F0711,Dermatology,City Hospital,3,Average hospital experience,2026-06-25
+F0712,General Medicine,Care Hospital,2,Staff support needs improvement,2026-10-21
+F0713,Orthopedics,Sunrise Hospital,5,Excellent hospital experience,2026-04-05
+F0714,Cardiology,Apollo Hospital,2,Waiting time was high,2026-08-01
+F0715,Gynecology,Sunrise Hospital,2,Waiting time was high,2026-01-04
+F0716,Cardiology,City Hospital,2,Staff support needs improvement,2026-01-11
+F0717,Dermatology,Government Hospital,3,Service was satisfactory,2026-09-04
+F0718,Cardiology,City Hospital,5,Excellent hospital experience,2026-05-02
+F0719,Pediatrics,Apollo Hospital,1,Very poor service,2026-03-20
+F0720,General Medicine,City Hospital,4,Good service,2026-04-01
+F0721,Emergency,Sunrise Hospital,4,Good service,2026-02-20
+F0722,General Medicine,Government Hospital,3,Average hospital experience,2026-08-25
+F0723,Dermatology,Apollo Hospital,1,Long waiting time,2026-08-21
+F0724,Gynecology,Care Hospital,2,Staff support needs improvement,2026-11-13
+F0725,Pediatrics,Apollo Hospital,1,Not satisfied with treatment,2026-05-11
+F0726,Dermatology,Government Hospital,4,Good service,2026-09-20
+F0727,Emergency,Government Hospital,4,Good service,2026-09-12
+F0728,Cardiology,Care Hospital,3,Average hospital experience,2026-10-16
+F0729,General Medicine,Sunrise Hospital,3,Service was satisfactory,2026-10-12
+F0730,Emergency,Apollo Hospital,4,Helpful doctors and nurses,2026-09-24
+F0731,Pediatrics,Care Hospital,5,Excellent hospital experience,2026-10-01
+F0732,Dermatology,Care Hospital,2,Staff support needs improvement,2026-11-06
+F0733,Gynecology,Sunrise Hospital,2,Staff support needs improvement,2026-02-21
+F0734,Orthopedics,Apollo Hospital,1,Long waiting time,2026-05-15
+F0735,Orthopedics,Care Hospital,4,Good service,2026-02-27
+F0736,Dermatology,City Hospital,5,Excellent treatment,2026-12-18
+F0737,Cardiology,Sunrise Hospital,4,Helpful doctors and nurses,2026-04-06
+F0738,General Medicine,Sunrise Hospital,4,Helpful doctors and nurses,2025-12-29
+F0739,Cardiology,Sunrise Hospital,2,Waiting time was high,2026-11-08
+F0740,Neurology,Apollo Hospital,2,Waiting time was high,2026-06-20
+F0741,Neurology,Apollo Hospital,1,Not satisfied with treatment,2026-04-19
+F0742,Cardiology,Sunrise Hospital,4,Helpful doctors and nurses,2026-03-03
+F0743,Dermatology,Apollo Hospital,2,Staff support needs improvement,2025-12-25
+F0744,Cardiology,City Hospital,4,Helpful doctors and nurses,2025-12-25
+F0745,Cardiology,Government Hospital,3,Service was satisfactory,2026-03-24
+F0746,Orthopedics,City Hospital,3,Service was satisfactory,2025-12-28
+F0747,Emergency,City Hospital,1,Very poor service,2026-04-01
+F0748,Gynecology,Care Hospital,4,Good service,2026-06-16
+F0749,Pediatrics,Care Hospital,3,Average hospital experience,2026-06-16
+F0750,Orthopedics,Apollo Hospital,5,Very friendly staff,2025-12-22
+F0751,General Medicine,Sunrise Hospital,2,Waiting time was high,2026-03-19
+F0752,Emergency,Government Hospital,2,Staff support needs improvement,2026-07-09
+F0753,General Medicine,Government Hospital,3,Service was satisfactory,2026-11-23
+F0754,General Medicine,Sunrise Hospital,4,Helpful doctors and nurses,2026-04-16
+F0755,Emergency,City Hospital,4,Good service,2026-02-06
+F0756,General Medicine,Sunrise Hospital,4,Good service,2026-11-06
+F0757,General Medicine,Apollo Hospital,3,Service was satisfactory,2026-11-11
+F0758,Pediatrics,Sunrise Hospital,1,Very poor service,2025-12-29
+F0759,Cardiology,Government Hospital,2,Staff support needs improvement,2026-03-29
+F0760,Gynecology,Government Hospital,5,Very friendly staff,2026-10-14
+F0761,Cardiology,Government Hospital,4,Good service,2026-01-24
+F0762,Orthopedics,Care Hospital,1,Not satisfied with treatment,2026-12-09
+F0763,Emergency,Government Hospital,3,Service was satisfactory,2026-05-24
+F0764,Gynecology,Sunrise Hospital,5,Very friendly staff,2026-01-14
+F0765,Neurology,Apollo Hospital,5,Very friendly staff,2026-10-14
+F0766,Emergency,Government Hospital,2,Waiting time was high,2026-04-17
+F0767,Neurology,Sunrise Hospital,2,Waiting time was high,2026-06-23
+F0768,Neurology,Apollo Hospital,5,Excellent treatment,2026-09-29
+F0769,Orthopedics,City Hospital,2,Waiting time was high,2026-09-29
+F0770,Pediatrics,Sunrise Hospital,3,Service was satisfactory,2026-03-01
+F0771,Orthopedics,Care Hospital,3,Average hospital experience,2026-09-17
+F0772,Pediatrics,Government Hospital,3,Service was satisfactory,2026-06-27
+F0773,Neurology,City Hospital,5,Excellent treatment,2026-09-28
+F0774,Pediatrics,Sunrise Hospital,4,Helpful doctors and nurses,2026-04-09
+F0775,Emergency,Government Hospital,2,Staff support needs improvement,2026-12-18
+F0776,Pediatrics,Care Hospital,3,Service was satisfactory,2026-03-02
+F0777,General Medicine,Sunrise Hospital,3,Average hospital experience,2026-01-02
+F0778,General Medicine,Government Hospital,2,Waiting time was high,2026-01-07
+F0779,Orthopedics,Sunrise Hospital,4,Helpful doctors and nurses,2026-02-07
+F0780,Cardiology,Care Hospital,1,Not satisfied with treatment,2026-07-06
+F0781,Orthopedics,Government Hospital,2,Waiting time was high,2026-02-25
+F0782,Gynecology,City Hospital,1,Not satisfied with treatment,2026-11-08
+F0783,Gynecology,Government Hospital,4,Good service,2026-09-12
+F0784,Pediatrics,Sunrise Hospital,3,Service was satisfactory,2026-05-31
+F0785,Cardiology,Government Hospital,4,Helpful doctors and nurses,2026-06-13
+F0786,Gynecology,Care Hospital,3,Average hospital experience,2026-07-16
+F0787,Dermatology,Sunrise Hospital,2,Staff support needs improvement,2026-05-07
+F0788,Dermatology,Apollo Hospital,2,Waiting time was high,2026-05-17
+F0789,Neurology,Sunrise Hospital,2,Staff support needs improvement,2026-09-05
+F0790,Dermatology,City Hospital,1,Very poor service,2026-02-21
+F0791,Neurology,Sunrise Hospital,4,Good service,2026-01-27
+F0792,Pediatrics,Apollo Hospital,5,Excellent treatment,2026-04-28
+F0793,Gynecology,City Hospital,4,Helpful doctors and nurses,2026-07-25
+F0794,Gynecology,Care Hospital,5,Excellent hospital experience,2026-07-18
+F0795,Cardiology,City Hospital,4,Good service,2026-08-28
+F0796,Gynecology,City Hospital,3,Service was satisfactory,2026-07-20
+F0797,Gynecology,Apollo Hospital,4,Good service,2026-09-20
+F0798,Gynecology,City Hospital,1,Not satisfied with treatment,2026-08-01
+F0799,Gynecology,Care Hospital,3,Service was satisfactory,2026-02-26
+F0800,Gynecology,City Hospital,3,Service was satisfactory,2026-02-02
+F0801,Cardiology,Government Hospital,5,Excellent treatment,2026-03-01
+F0802,Pediatrics,Government Hospital,5,Very friendly staff,2026-11-21
+F0803,Pediatrics,City Hospital,2,Staff support needs improvement,2026-06-21
+F0804,Emergency,City Hospital,3,Service was satisfactory,2026-05-20
+F0805,General Medicine,Care Hospital,3,Average hospital experience,2026-03-24
+F0806,Pediatrics,Care Hospital,2,Staff support needs improvement,2026-11-02
+F0807,Neurology,Government Hospital,3,Service was satisfactory,2026-01-04
+F0808,Emergency,Apollo Hospital,1,Very poor service,2026-03-22
+F0809,Neurology,Government Hospital,2,Staff support needs improvement,2026-03-30
+F0810,Pediatrics,City Hospital,4,Good service,2026-06-29
+F0811,Orthopedics,Apollo Hospital,2,Waiting time was high,2026-04-07
+F0812,General Medicine,City Hospital,4,Good service,2026-04-29
+F0813,Emergency,Government Hospital,1,Not satisfied with treatment,2026-04-19
+F0814,Gynecology,Care Hospital,3,Service was satisfactory,2026-10-10
+F0815,Neurology,City Hospital,2,Waiting time was high,2025-12-22
+F0816,Pediatrics,Apollo Hospital,2,Staff support needs improvement,2026-10-16
+F0817,Pediatrics,City Hospital,2,Staff support needs improvement,2026-09-04
+F0818,Cardiology,Sunrise Hospital,1,Long waiting time,2026-11-11
+F0819,General Medicine,City Hospital,1,Not satisfied with treatment,2026-09-11
+F0820,Cardiology,Sunrise Hospital,5,Excellent treatment,2026-02-20
+F0821,General Medicine,Government Hospital,3,Average hospital experience,2026-11-28
+F0822,Orthopedics,Care Hospital,1,Very poor service,2026-10-18
+F0823,Emergency,City Hospital,2,Waiting time was high,2026-01-11
+F0824,Emergency,Government Hospital,2,Waiting time was high,2026-07-31
+F0825,Orthopedics,Care Hospital,5,Excellent hospital experience,2026-02-10
+F0826,Cardiology,Care Hospital,1,Very poor service,2026-10-31
+F0827,Pediatrics,Care Hospital,2,Waiting time was high,2026-07-29
+F0828,Gynecology,Government Hospital,1,Not satisfied with treatment,2026-09-02
+F0829,Gynecology,City Hospital,5,Excellent treatment,2026-09-17
+F0830,Dermatology,Apollo Hospital,3,Average hospital experience,2026-06-09
+F0831,Emergency,City Hospital,4,Helpful doctors and nurses,2026-10-24
+F0832,Pediatrics,Sunrise Hospital,1,Long waiting time,2026-03-29
+F0833,Cardiology,City Hospital,3,Service was satisfactory,2026-03-10
+F0834,Dermatology,Government Hospital,4,Helpful doctors and nurses,2026-10-22
+F0835,Gynecology,Apollo Hospital,5,Excellent hospital experience,2026-07-14
+F0836,Dermatology,Apollo Hospital,4,Good service,2026-07-25
+F0837,Emergency,Apollo Hospital,4,Good service,2026-01-07
+F0838,General Medicine,Sunrise Hospital,4,Helpful doctors and nurses,2026-01-10
+F0839,General Medicine,City Hospital,5,Excellent treatment,2026-01-17
+F0840,General Medicine,Apollo Hospital,4,Good service,2026-05-29
+F0841,Emergency,Apollo Hospital,3,Service was satisfactory,2026-09-10
+F0842,Dermatology,Sunrise Hospital,1,Long waiting time,2026-08-23
+F0843,Neurology,Sunrise Hospital,5,Very friendly staff,2026-02-20
+F0844,Dermatology,Sunrise Hospital,4,Helpful doctors and nurses,2026-01-13
+F0845,General Medicine,City Hospital,2,Staff support needs improvement,2026-05-02
+F0846,Orthopedics,Apollo Hospital,4,Good service,2026-04-10
+F0847,General Medicine,Sunrise Hospital,1,Not satisfied with treatment,2026-11-23
+F0848,Dermatology,Care Hospital,1,Not satisfied with treatment,2026-09-20
+F0849,Neurology,Care Hospital,3,Average hospital experience,2026-10-03
+F0850,Gynecology,Sunrise Hospital,1,Very poor service,2026-01-16
+F0851,Gynecology,Sunrise Hospital,3,Service was satisfactory,2026-01-16
+F0852,Cardiology,City Hospital,5,Very friendly staff,2026-06-28
+F0853,Gynecology,Government Hospital,1,Long waiting time,2026-06-07
+F0854,Cardiology,City Hospital,4,Good service,2026-04-29
+F0855,Neurology,Apollo Hospital,5,Very friendly staff,2026-01-17
+F0856,Neurology,Sunrise Hospital,4,Helpful doctors and nurses,2026-10-13
+F0857,Gynecology,Care Hospital,1,Not satisfied with treatment,2026-03-04
+F0858,Gynecology,Sunrise Hospital,5,Excellent hospital experience,2026-03-03
+F0859,Cardiology,Sunrise Hospital,2,Staff support needs improvement,2026-04-05
+F0860,Dermatology,Care Hospital,4,Helpful doctors and nurses,2026-02-21
+F0861,Cardiology,City Hospital,3,Average hospital experience,2026-07-09
+F0862,Emergency,Care Hospital,2,Waiting time was high,2026-06-16
+F0863,General Medicine,Sunrise Hospital,3,Service was satisfactory,2026-06-09
+F0864,Emergency,City Hospital,3,Average hospital experience,2026-05-24
+F0865,Neurology,Care Hospital,2,Waiting time was high,2026-08-22
+F0866,General Medicine,Government Hospital,1,Very poor service,2026-07-17
+F0867,Emergency,City Hospital,1,Long waiting time,2026-03-20
+F0868,Dermatology,Government Hospital,4,Good service,2026-03-05
+F0869,Cardiology,Government Hospital,4,Helpful doctors and nurses,2026-02-22
+F0870,Emergency,Care Hospital,5,Excellent treatment,2026-06-04
+F0871,Orthopedics,Government Hospital,4,Helpful doctors and nurses,2026-10-30
+F0872,Emergency,Apollo Hospital,5,Excellent hospital experience,2026-01-13
+F0873,Dermatology,Apollo Hospital,3,Service was satisfactory,2026-06-17
+F0874,Orthopedics,Government Hospital,1,Long waiting time,2026-03-21
+F0875,Dermatology,Apollo Hospital,1,Not satisfied with treatment,2026-07-21
+F0876,General Medicine,Care Hospital,1,Long waiting time,2026-02-27
+F0877,Gynecology,Sunrise Hospital,3,Average hospital experience,2026-11-16
+F0878,Neurology,Care Hospital,3,Service was satisfactory,2026-11-11
+F0879,Emergency,Apollo Hospital,4,Helpful doctors and nurses,2026-01-15
+F0880,Gynecology,Care Hospital,4,Good service,2026-08-14
+F0881,Pediatrics,Care Hospital,1,Long waiting time,2026-02-02
+F0882,Gynecology,Government Hospital,2,Staff support needs improvement,2026-01-16
+F0883,Cardiology,Care Hospital,5,Excellent treatment,2026-02-03
+F0884,Pediatrics,Apollo Hospital,3,Average hospital experience,2026-04-28
+F0885,Dermatology,Government Hospital,3,Average hospital experience,2026-05-12
+F0886,Neurology,Government Hospital,2,Waiting time was high,2026-05-23
+F0887,Orthopedics,Sunrise Hospital,3,Average hospital experience,2026-01-03
+F0888,Orthopedics,City Hospital,1,Very poor service,2026-10-05
+F0889,Gynecology,Care Hospital,3,Service was satisfactory,2026-04-27
+F0890,Cardiology,Apollo Hospital,4,Good service,2026-01-23
+F0891,Cardiology,Government Hospital,3,Service was satisfactory,2026-10-12
+F0892,Cardiology,Sunrise Hospital,5,Excellent treatment,2026-09-21
+F0893,Emergency,Care Hospital,1,Long waiting time,2026-11-08
+F0894,Emergency,City Hospital,1,Long waiting time,2026-05-26
+F0895,General Medicine,Care Hospital,2,Waiting time was high,2026-08-22
+F0896,Neurology,Sunrise Hospital,5,Excellent treatment,2026-01-14
+F0897,General Medicine,Government Hospital,2,Staff support needs improvement,2026-02-16
+F0898,Orthopedics,Sunrise Hospital,5,Excellent treatment,2026-06-04
+F0899,Pediatrics,Apollo Hospital,2,Staff support needs improvement,2026-10-27
+F0900,Neurology,Care Hospital,4,Good service,2026-05-25
+F0901,Emergency,City Hospital,4,Helpful doctors and nurses,2026-03-22
+F0902,Gynecology,Apollo Hospital,5,Very friendly staff,2026-05-18
+F0903,Gynecology,Government Hospital,2,Staff support needs improvement,2026-06-18
+F0904,Cardiology,City Hospital,1,Not satisfied with treatment,2026-01-24
+F0905,Dermatology,Government Hospital,2,Staff support needs improvement,2026-08-13
+F0906,Orthopedics,Sunrise Hospital,1,Long waiting time,2026-03-22
+F0907,Neurology,Government Hospital,1,Very poor service,2026-06-02
+F0908,Orthopedics,Apollo Hospital,2,Staff support needs improvement,2026-07-21
+F0909,Dermatology,City Hospital,3,Service was satisfactory,2026-01-25
+F0910,Gynecology,Sunrise Hospital,1,Long waiting time,2026-04-13
+F0911,Pediatrics,Government Hospital,4,Good service,2026-10-30
+F0912,Emergency,Sunrise Hospital,3,Average hospital experience,2026-05-19
+F0913,Pediatrics,Sunrise Hospital,1,Not satisfied with treatment,2026-01-26
+F0914,Dermatology,Apollo Hospital,2,Staff support needs improvement,2026-12-19
+F0915,General Medicine,City Hospital,3,Average hospital experience,2026-03-01
+F0916,Pediatrics,Care Hospital,2,Staff support needs improvement,2026-03-31
+F0917,Gynecology,Apollo Hospital,3,Service was satisfactory,2026-05-03
+F0918,Emergency,Government Hospital,2,Waiting time was high,2026-01-03
+F0919,Emergency,Apollo Hospital,1,Long waiting time,2026-05-22
+F0920,Orthopedics,City Hospital,4,Good service,2026-03-03
+F0921,Orthopedics,City Hospital,5,Very friendly staff,2026-01-23
+F0922,Pediatrics,City Hospital,2,Staff support needs improvement,2026-08-08
+F0923,Neurology,Apollo Hospital,5,Excellent treatment,2026-05-15
+F0924,General Medicine,City Hospital,3,Service was satisfactory,2026-09-24
+F0925,Gynecology,City Hospital,4,Good service,2026-01-10
+F0926,Neurology,Government Hospital,2,Staff support needs improvement,2026-09-14
+F0927,Dermatology,Apollo Hospital,4,Good service,2026-10-15
+F0928,Orthopedics,Sunrise Hospital,3,Average hospital experience,2026-01-08
+F0929,Cardiology,Government Hospital,4,Helpful doctors and nurses,2026-10-07
+F0930,Gynecology,Apollo Hospital,2,Staff support needs improvement,2026-02-07
+F0931,Gynecology,City Hospital,5,Excellent treatment,2026-01-04
+F0932,Emergency,Sunrise Hospital,4,Good service,2026-10-13
+F0933,Dermatology,Care Hospital,4,Helpful doctors and nurses,2025-12-23
+F0934,Cardiology,City Hospital,1,Long waiting time,2026-11-02
+F0935,Emergency,Care Hospital,2,Waiting time was high,2026-04-23
+F0936,Dermatology,Government Hospital,1,Long waiting time,2026-08-13
+F0937,Cardiology,Care Hospital,3,Average hospital experience,2026-10-14
+F0938,Gynecology,Government Hospital,3,Service was satisfactory,2026-09-25
+F0939,Emergency,Care Hospital,2,Staff support needs improvement,2026-11-05
+F0940,General Medicine,Government Hospital,2,Waiting time was high,2026-08-09
+F0941,Neurology,Government Hospital,2,Staff support needs improvement,2026-04-09
+F0942,Neurology,Care Hospital,3,Service was satisfactory,2026-08-08
+F0943,Emergency,Sunrise Hospital,4,Good service,2026-09-27
+F0944,Gynecology,City Hospital,5,Excellent treatment,2026-01-18
+F0945,Orthopedics,Apollo Hospital,2,Waiting time was high,2026-11-23
+F0946,Pediatrics,Sunrise Hospital,4,Helpful doctors and nurses,2026-08-09
+F0947,Cardiology,Sunrise Hospital,1,Long waiting time,2026-04-11
+F0948,Gynecology,Sunrise Hospital,5,Excellent treatment,2026-04-16
+F0949,Emergency,City Hospital,2,Waiting time was high,2026-10-18
+F0950,Pediatrics,Care Hospital,3,Service was satisfactory,2026-09-19
+F0951,Orthopedics,Care Hospital,5,Excellent treatment,2026-01-15
+F0952,Pediatrics,Sunrise Hospital,5,Excellent treatment,2026-03-03
+F0953,General Medicine,Government Hospital,2,Waiting time was high,2026-04-09
+F0954,General Medicine,Sunrise Hospital,3,Service was satisfactory,2026-01-06
+F0955,Emergency,Apollo Hospital,5,Excellent treatment,2026-10-27
+F0956,Gynecology,Sunrise Hospital,1,Not satisfied with treatment,2026-04-29
+F0957,Cardiology,Government Hospital,3,Average hospital experience,2026-02-19
+F0958,Emergency,Care Hospital,5,Excellent treatment,2026-05-03
+F0959,Neurology,Government Hospital,2,Waiting time was high,2026-11-26
+F0960,Dermatology,City Hospital,1,Long waiting time,2026-03-15
+F0961,Orthopedics,Sunrise Hospital,3,Average hospital experience,2026-09-20
+F0962,Pediatrics,Sunrise Hospital,1,Long waiting time,2026-09-05
+F0963,Pediatrics,City Hospital,3,Service was satisfactory,2026-01-23
+F0964,Neurology,Care Hospital,4,Good service,2026-05-13
+F0965,General Medicine,Government Hospital,3,Average hospital experience,2026-01-14
+F0966,Dermatology,Sunrise Hospital,4,Helpful doctors and nurses,2026-05-06
+F0967,Dermatology,City Hospital,5,Very friendly staff,2026-02-16
+F0968,Pediatrics,Sunrise Hospital,3,Service was satisfactory,2026-02-09
+F0969,Emergency,Sunrise Hospital,1,Not satisfied with treatment,2026-11-30
+F0970,Pediatrics,Sunrise Hospital,2,Waiting time was high,2026-01-23
+F0971,Dermatology,City Hospital,3,Service was satisfactory,2026-04-25
+F0972,Pediatrics,Government Hospital,3,Average hospital experience,2026-10-05
+F0973,Neurology,Care Hospital,5,Excellent treatment,2026-05-16
+F0974,Cardiology,Care Hospital,5,Excellent treatment,2026-11-11
+F0975,Dermatology,City Hospital,5,Very friendly staff,2026-05-17
+F0976,Emergency,Government Hospital,5,Excellent hospital experience,2026-08-13
+F0977,Cardiology,City Hospital,1,Not satisfied with treatment,2026-04-07
+F0978,Pediatrics,Sunrise Hospital,4,Good service,2026-09-20
+F0979,Neurology,Government Hospital,1,Not satisfied with treatment,2026-05-21
+F0980,Gynecology,Care Hospital,4,Helpful doctors and nurses,2026-01-11
+F0981,Orthopedics,Apollo Hospital,3,Average hospital experience,2026-09-16
+F0982,General Medicine,Sunrise Hospital,5,Excellent hospital experience,2026-08-10
+F0983,Dermatology,City Hospital,1,Very poor service,2026-12-18
+F0984,Gynecology,Sunrise Hospital,2,Staff support needs improvement,2026-01-19
+F0985,Neurology,Care Hospital,5,Excellent hospital experience,2026-04-15
+F0986,Dermatology,Government Hospital,3,Average hospital experience,2026-01-01
+F0987,Cardiology,Apollo Hospital,2,Waiting time was high,2026-10-12
+F0988,Orthopedics,City Hospital,1,Very poor service,2025-12-29
+F0989,Pediatrics,Apollo Hospital,4,Helpful doctors and nurses,2026-01-22
+F0990,General Medicine,Government Hospital,5,Very friendly staff,2026-09-14
+F0991,Dermatology,City Hospital,2,Waiting time was high,2026-04-22
+F0992,Gynecology,Sunrise Hospital,2,Staff support needs improvement,2026-10-03
+F0993,Orthopedics,Apollo Hospital,1,Long waiting time,2026-05-04
+F0994,Cardiology,Government Hospital,5,Excellent treatment,2026-06-03
+F0995,Dermatology,Sunrise Hospital,1,Long waiting time,2026-02-01
+F0996,Neurology,City Hospital,5,Very friendly staff,2026-02-18
+F0997,Gynecology,Apollo Hospital,4,Good service,2026-04-16
+F0998,Dermatology,Care Hospital,5,Very friendly staff,2026-12-11
+F0999,Neurology,Sunrise Hospital,5,Very friendly staff,2026-11-18
+F1000,Emergency,Sunrise Hospital,1,Not satisfied with treatment,2026-04-11
+F1001,Pediatrics,Government Hospital,4,Good service,2026-12-10
+F1002,Gynecology,Apollo Hospital,4,Good service,2026-06-27
+F1003,Emergency,Care Hospital,5,Excellent hospital experience,2026-01-04
+F1004,Neurology,Sunrise Hospital,4,Helpful doctors and nurses,2026-10-14
+F1005,Pediatrics,Care Hospital,3,Average hospital experience,2026-04-23
+F1006,General Medicine,Sunrise Hospital,3,Average hospital experience,2026-01-01
+F1007,Pediatrics,Care Hospital,2,Staff support needs improvement,2026-09-09
+F1008,Gynecology,Government Hospital,1,Very poor service,2026-05-22
+F1009,Cardiology,City Hospital,2,Staff support needs improvement,2026-03-10
+F1010,Pediatrics,Apollo Hospital,3,Average hospital experience,2026-06-21
+F1011,Dermatology,City Hospital,1,Not satisfied with treatment,2026-07-01
+F1012,Orthopedics,Sunrise Hospital,2,Staff support needs improvement,2026-10-20
+F1013,Cardiology,Care Hospital,3,Service was satisfactory,2026-06-22
+F1014,General Medicine,City Hospital,2,Staff support needs improvement,2026-01-01
+F1015,General Medicine,Care Hospital,4,Good service,2026-10-25
+F1016,General Medicine,Apollo Hospital,5,Excellent hospital experience,2026-11-29
+F1017,Emergency,Apollo Hospital,1,Not satisfied with treatment,2026-09-06
+F1018,Gynecology,Care Hospital,3,Service was satisfactory,2025-12-23
+F1019,Emergency,Government Hospital,1,Very poor service,2026-10-03
+F1020,Gynecology,Sunrise Hospital,1,Very poor service,2026-09-08
+F1021,Emergency,Government Hospital,2,Waiting time was high,2026-04-22
+F1022,Emergency,Sunrise Hospital,1,Long waiting time,2026-08-06
+F1023,Dermatology,Apollo Hospital,2,Waiting time was high,2026-10-04
+F1024,Dermatology,Sunrise Hospital,4,Helpful doctors and nurses,2026-05-23
+F1025,Pediatrics,City Hospital,1,Not satisfied with treatment,2026-05-08
+F1026,General Medicine,Government Hospital,5,Very friendly staff,2026-11-15
+F1027,Dermatology,City Hospital,4,Helpful doctors and nurses,2026-09-27
+F1028,Pediatrics,Care Hospital,1,Very poor service,2026-01-16
+F1029,Dermatology,Sunrise Hospital,5,Excellent hospital experience,2026-07-22
+F1030,Emergency,Government Hospital,5,Excellent treatment,2026-07-18
+F1031,Pediatrics,Sunrise Hospital,3,Service was satisfactory,2026-03-25
+F1032,Gynecology,Government Hospital,2,Staff support needs improvement,2026-03-17
+F1033,General Medicine,City Hospital,2,Staff support needs improvement,2026-07-19
+F1034,Neurology,Apollo Hospital,4,Good service,2026-10-17
+F1035,Neurology,Care Hospital,5,Very friendly staff,2026-03-13
+F1036,Cardiology,Care Hospital,2,Staff support needs improvement,2026-12-09
+F1037,Dermatology,Care Hospital,2,Waiting time was high,2026-07-18
+F1038,Neurology,Care Hospital,1,Long waiting time,2026-06-13
+F1039,General Medicine,Sunrise Hospital,1,Long waiting time,2026-11-26
+F1040,Gynecology,Government Hospital,5,Excellent treatment,2026-12-18
+F1041,Orthopedics,Government Hospital,5,Very friendly staff,2026-03-06
+F1042,Pediatrics,Sunrise Hospital,3,Average hospital experience,2026-01-13
+F1043,Orthopedics,Government Hospital,1,Long waiting time,2026-07-06
+F1044,Dermatology,Sunrise Hospital,1,Very poor service,2026-10-06
+F1045,Dermatology,Apollo Hospital,1,Long waiting time,2026-11-19
+F1046,General Medicine,Government Hospital,2,Staff support needs improvement,2026-05-06
+F1047,Dermatology,Government Hospital,5,Excellent hospital experience,2026-03-09
+F1048,Dermatology,Sunrise Hospital,4,Helpful doctors and nurses,2026-01-29
+F1049,Pediatrics,Care Hospital,4,Good service,2026-09-28
+F1050,Gynecology,Apollo Hospital,4,Good service,2025-12-21
+F1051,Gynecology,City Hospital,2,Waiting time was high,2026-05-01
+F1052,General Medicine,Care Hospital,5,Very friendly staff,2026-06-14
+F1053,Emergency,Care Hospital,1,Long waiting time,2026-10-20
+F1054,Pediatrics,City Hospital,1,Long waiting time,2026-03-28
+F1055,Neurology,Government Hospital,3,Service was satisfactory,2026-06-12
+F1056,Pediatrics,Care Hospital,1,Long waiting time,2026-10-08
+F1057,Neurology,Apollo Hospital,1,Very poor service,2026-07-17
+F1058,General Medicine,Care Hospital,4,Helpful doctors and nurses,2026-12-19
+F1059,Dermatology,Sunrise Hospital,1,Not satisfied with treatment,2026-11-28
+F1060,Gynecology,Government Hospital,3,Service was satisfactory,2026-03-06
+F1061,Pediatrics,Apollo Hospital,4,Helpful doctors and nurses,2026-02-13
+F1062,Gynecology,Apollo Hospital,4,Helpful doctors and nurses,2026-01-13
+F1063,Dermatology,Sunrise Hospital,1,Very poor service,2026-02-04
+F1064,Cardiology,Sunrise Hospital,4,Helpful doctors and nurses,2026-06-30
+F1065,Cardiology,Care Hospital,1,Not satisfied with treatment,2026-09-27
+F1066,General Medicine,Care Hospital,3,Average hospital experience,2026-03-08
+F1067,Cardiology,Care Hospital,2,Waiting time was high,2026-02-07
+F1068,Cardiology,City Hospital,4,Good service,2026-04-07
+F1069,Orthopedics,Apollo Hospital,1,Not satisfied with treatment,2026-08-02
+F1070,General Medicine,Care Hospital,5,Excellent hospital experience,2026-05-07
+F1071,Cardiology,Sunrise Hospital,3,Average hospital experience,2026-05-29
+F1072,Pediatrics,Sunrise Hospital,3,Average hospital experience,2026-05-11
+F1073,Dermatology,Government Hospital,5,Excellent treatment,2026-07-11
+F1074,Pediatrics,Government Hospital,1,Very poor service,2026-10-31
+F1075,General Medicine,Apollo Hospital,2,Staff support needs improvement,2026-08-12
+F1076,Pediatrics,City Hospital,4,Helpful doctors and nurses,2026-01-07
+F1077,Cardiology,Government Hospital,2,Staff support needs improvement,2026-12-07
+F1078,Pediatrics,Sunrise Hospital,1,Long waiting time,2026-07-10
+F1079,General Medicine,City Hospital,3,Average hospital experience,2026-06-11
+F1080,Orthopedics,Sunrise Hospital,2,Staff support needs improvement,2026-02-18
+F1081,Cardiology,Government Hospital,1,Long waiting time,2026-08-05
+F1082,General Medicine,Sunrise Hospital,5,Excellent treatment,2026-05-26
+F1083,Orthopedics,City Hospital,4,Helpful doctors and nurses,2026-01-30
+F1084,General Medicine,Apollo Hospital,5,Excellent hospital experience,2026-02-23
+F1085,Dermatology,Sunrise Hospital,2,Waiting time was high,2026-07-18
+F1086,Pediatrics,Government Hospital,5,Excellent hospital experience,2026-09-07
+F1087,Dermatology,Care Hospital,2,Staff support needs improvement,2026-08-17
+F1088,Gynecology,Care Hospital,1,Long waiting time,2026-12-20
+F1089,Cardiology,Sunrise Hospital,2,Staff support needs improvement,2026-12-20
+F1090,Dermatology,Government Hospital,5,Excellent hospital experience,2026-08-14
+F1091,Neurology,City Hospital,2,Waiting time was high,2026-02-24
+F1092,General Medicine,Government Hospital,5,Excellent treatment,2026-03-07
+F1093,General Medicine,Apollo Hospital,4,Helpful doctors and nurses,2025-12-28
+F1094,Emergency,Government Hospital,4,Helpful doctors and nurses,2026-09-04
+F1095,Orthopedics,Government Hospital,4,Helpful doctors and nurses,2026-08-03
+F1096,Emergency,City Hospital,2,Waiting time was high,2026-04-29
+F1097,Gynecology,City Hospital,1,Very poor service,2026-02-12
+F1098,Gynecology,Sunrise Hospital,2,Waiting time was high,2026-05-23
+F1099,Cardiology,Sunrise Hospital,1,Not satisfied with treatment,2026-03-20
+F1100,Dermatology,Care Hospital,1,Long waiting time,2026-06-23
+F1101,Cardiology,City Hospital,4,Helpful doctors and nurses,2026-09-21
+F1102,Gynecology,City Hospital,3,Average hospital experience,2026-09-13
+F1103,Emergency,Apollo Hospital,1,Very poor service,2026-07-30
+F1104,Neurology,Apollo Hospital,5,Excellent treatment,2026-02-03
+F1105,Cardiology,Government Hospital,4,Helpful doctors and nurses,2026-06-18
+F1106,Cardiology,Apollo Hospital,5,Excellent hospital experience,2026-09-04
+F1107,Neurology,Care Hospital,4,Helpful doctors and nurses,2026-10-25
+F1108,Orthopedics,Care Hospital,2,Waiting time was high,2026-03-13
+F1109,Pediatrics,City Hospital,1,Very poor service,2026-02-22
+F1110,Orthopedics,Care Hospital,3,Service was satisfactory,2026-03-04
+F1111,Cardiology,Care Hospital,2,Staff support needs improvement,2026-01-07
+F1112,Cardiology,Sunrise Hospital,5,Excellent hospital experience,2026-05-02
+F1113,Dermatology,Sunrise Hospital,1,Long waiting time,2026-07-08
+F1114,Gynecology,Sunrise Hospital,1,Long waiting time,2026-01-06
+F1115,Orthopedics,City Hospital,5,Very friendly staff,2026-11-28
+F1116,Gynecology,Government Hospital,4,Good service,2026-03-23
+F1117,Emergency,City Hospital,4,Good service,2026-09-12
+F1118,Dermatology,City Hospital,2,Waiting time was high,2026-01-01
+F1119,Emergency,Government Hospital,2,Waiting time was high,2026-09-27
+F1120,Gynecology,Sunrise Hospital,1,Very poor service,2026-12-06
+F1121,Emergency,Government Hospital,5,Excellent treatment,2026-02-03
+F1122,Orthopedics,Government Hospital,1,Very poor service,2026-04-22
+F1123,Orthopedics,City Hospital,3,Service was satisfactory,2026-03-29
+F1124,Gynecology,Care Hospital,1,Very poor service,2026-02-03
+F1125,Cardiology,Sunrise Hospital,1,Long waiting time,2026-11-19
+F1126,Cardiology,Sunrise Hospital,1,Very poor service,2026-10-16
+F1127,Dermatology,City Hospital,3,Average hospital experience,2026-02-11
+F1128,Cardiology,Government Hospital,1,Long waiting time,2026-03-09
+F1129,Dermatology,Apollo Hospital,4,Good service,2026-11-01
+F1130,Gynecology,Sunrise Hospital,4,Good service,2026-06-07
+F1131,Cardiology,Sunrise Hospital,3,Service was satisfactory,2026-01-21
+F1132,General Medicine,City Hospital,5,Excellent treatment,2026-09-13
+F1133,General Medicine,Care Hospital,5,Excellent treatment,2025-12-20
+F1134,Neurology,Government Hospital,5,Very friendly staff,2026-10-17
+F1135,Gynecology,Apollo Hospital,4,Good service,2026-02-06
+F1136,Cardiology,Apollo Hospital,2,Staff support needs improvement,2026-11-28
+F1137,Emergency,Government Hospital,5,Excellent hospital experience,2026-05-11
+F1138,Pediatrics,Sunrise Hospital,5,Very friendly staff,2026-10-07
+F1139,Neurology,Government Hospital,5,Excellent treatment,2026-06-28
+F1140,Pediatrics,City Hospital,5,Excellent treatment,2026-02-23
+F1141,Cardiology,Sunrise Hospital,5,Very friendly staff,2026-03-09
+F1142,Orthopedics,City Hospital,2,Staff support needs improvement,2026-09-09
+F1143,Gynecology,Sunrise Hospital,2,Staff support needs improvement,2026-01-13
+F1144,Emergency,Care Hospital,5,Very friendly staff,2026-03-06
+F1145,Pediatrics,City Hospital,4,Helpful doctors and nurses,2026-07-05
+F1146,Orthopedics,City Hospital,1,Not satisfied with treatment,2026-04-11
+F1147,Orthopedics,Sunrise Hospital,2,Waiting time was high,2025-12-31
+F1148,Emergency,Sunrise Hospital,2,Waiting time was high,2026-04-18
+F1149,Cardiology,Government Hospital,4,Good service,2026-09-17
+F1150,Cardiology,Care Hospital,1,Very poor service,2026-06-20
+F1151,Gynecology,Apollo Hospital,2,Staff support needs improvement,2026-07-25
+F1152,Orthopedics,Apollo Hospital,1,Long waiting time,2026-12-05
+F1153,Neurology,Apollo Hospital,2,Staff support needs improvement,2026-08-30
+F1154,Pediatrics,Apollo Hospital,5,Excellent treatment,2026-08-17
+F1155,General Medicine,City Hospital,2,Waiting time was high,2026-08-08
+F1156,General Medicine,Government Hospital,4,Good service,2026-01-19
+F1157,Orthopedics,Government Hospital,3,Service was satisfactory,2026-05-01
+F1158,Dermatology,City Hospital,2,Waiting time was high,2026-03-26
+F1159,Orthopedics,Apollo Hospital,2,Staff support needs improvement,2026-10-15
+F1160,Dermatology,Apollo Hospital,3,Average hospital experience,2026-07-11
+F1161,Orthopedics,Care Hospital,5,Very friendly staff,2026-02-23
+F1162,Orthopedics,City Hospital,2,Staff support needs improvement,2026-07-06
+F1163,Gynecology,Apollo Hospital,2,Waiting time was high,2026-04-04
+F1164,General Medicine,Apollo Hospital,4,Helpful doctors and nurses,2026-01-15
+F1165,Gynecology,Care Hospital,5,Very friendly staff,2026-06-12
+F1166,Emergency,Care Hospital,2,Staff support needs improvement,2026-07-09
+F1167,Neurology,Care Hospital,4,Helpful doctors and nurses,2026-04-22
+F1168,Cardiology,Apollo Hospital,5,Excellent treatment,2026-01-22
+F1169,Orthopedics,Sunrise Hospital,2,Waiting time was high,2026-05-03
+F1170,Dermatology,Care Hospital,3,Average hospital experience,2026-05-17
+F1171,General Medicine,Apollo Hospital,3,Average hospital experience,2026-08-12
+F1172,Emergency,Apollo Hospital,3,Average hospital experience,2026-05-07
+F1173,Emergency,Sunrise Hospital,4,Helpful doctors and nurses,2026-04-02
+F1174,Dermatology,Government Hospital,4,Helpful doctors and nurses,2026-05-13
+F1175,Dermatology,City Hospital,3,Average hospital experience,2026-08-03
+F1176,Neurology,City Hospital,4,Helpful doctors and nurses,2026-08-23
+F1177,General Medicine,Government Hospital,1,Very poor service,2026-07-23
+F1178,General Medicine,Government Hospital,1,Very poor service,2026-10-21
+F1179,Emergency,Apollo Hospital,5,Excellent hospital experience,2026-09-09
+F1180,Neurology,Government Hospital,3,Average hospital experience,2026-08-14
+F1181,Neurology,City Hospital,5,Very friendly staff,2026-10-11
+F1182,Dermatology,Sunrise Hospital,3,Average hospital experience,2026-06-26
+F1183,Pediatrics,Sunrise Hospital,4,Good service,2026-01-20
+F1184,Gynecology,Apollo Hospital,2,Staff support needs improvement,2026-09-04
+F1185,General Medicine,Government Hospital,4,Good service,2026-06-29
+F1186,Dermatology,Apollo Hospital,4,Helpful doctors and nurses,2025-12-28
+F1187,Cardiology,Government Hospital,4,Good service,2026-03-10
+F1188,Neurology,City Hospital,5,Very friendly staff,2026-10-16
+F1189,Orthopedics,Sunrise Hospital,3,Service was satisfactory,2026-06-30
+F1190,Neurology,Government Hospital,4,Good service,2026-01-01
+F1191,Pediatrics,Apollo Hospital,5,Very friendly staff,2026-12-04
+F1192,Dermatology,Sunrise Hospital,5,Excellent treatment,2026-02-01
+F1193,Dermatology,Apollo Hospital,4,Helpful doctors and nurses,2026-11-18
+F1194,Gynecology,Government Hospital,1,Very poor service,2026-07-05
+F1195,Pediatrics,City Hospital,2,Staff support needs improvement,2026-10-28
+F1196,Orthopedics,City Hospital,1,Long waiting time,2026-09-16
+F1197,Orthopedics,Government Hospital,3,Average hospital experience,2026-09-06
+F1198,Emergency,Care Hospital,4,Good service,2026-11-21
+F1199,Dermatology,Sunrise Hospital,2,Waiting time was high,2026-07-06
+F1200,Dermatology,Sunrise Hospital,1,Not satisfied with treatment,2026-10-15
+F1201,Orthopedics,Apollo Hospital,1,Very poor service,2026-06-04
+F1202,Gynecology,Apollo Hospital,3,Service was satisfactory,2026-05-13
+F1203,Gynecology,Government Hospital,5,Excellent treatment,2026-09-08
+F1204,Gynecology,City Hospital,1,Long waiting time,2026-10-08
+F1205,Emergency,Care Hospital,5,Very friendly staff,2026-08-16
+F1206,Cardiology,City Hospital,4,Helpful doctors and nurses,2026-04-28
+F1207,Neurology,Sunrise Hospital,4,Good service,2026-06-26
+F1208,Pediatrics,Care Hospital,4,Helpful doctors and nurses,2026-08-15
+F1209,Pediatrics,Care Hospital,4,Good service,2026-06-07
+F1210,Cardiology,Apollo Hospital,4,Good service,2025-12-28
+F1211,Neurology,City Hospital,3,Average hospital experience,2026-02-02
+F1212,General Medicine,Government Hospital,4,Good service,2026-05-24
+F1213,Emergency,Sunrise Hospital,1,Long waiting time,2026-04-06
+F1214,Orthopedics,Care Hospital,2,Waiting time was high,2026-08-13
+F1215,General Medicine,Sunrise Hospital,4,Helpful doctors and nurses,2026-12-07
+F1216,Orthopedics,Sunrise Hospital,3,Average hospital experience,2026-05-30
+F1217,General Medicine,Apollo Hospital,1,Long waiting time,2026-08-14
+F1218,Gynecology,City Hospital,4,Good service,2026-04-16
+F1219,Orthopedics,Sunrise Hospital,5,Excellent treatment,2026-01-18
+F1220,Pediatrics,Apollo Hospital,4,Good service,2026-07-31
+F1221,Pediatrics,Government Hospital,5,Excellent treatment,2026-10-30
+F1222,Pediatrics,City Hospital,5,Excellent hospital experience,2026-06-03
+F1223,Neurology,Apollo Hospital,1,Long waiting time,2026-01-08
+F1224,Orthopedics,City Hospital,3,Average hospital experience,2026-09-20
+F1225,Cardiology,Care Hospital,4,Good service,2025-12-29
+F1226,Neurology,Sunrise Hospital,4,Good service,2026-01-01
+F1227,Cardiology,Sunrise Hospital,5,Excellent treatment,2026-12-18
+F1228,Orthopedics,Apollo Hospital,2,Waiting time was high,2026-06-12
+F1229,Cardiology,City Hospital,1,Long waiting time,2026-05-19
+F1230,General Medicine,Apollo Hospital,2,Waiting time was high,2026-01-06
+F1231,Cardiology,Sunrise Hospital,2,Waiting time was high,2026-09-26
+F1232,Orthopedics,Care Hospital,3,Average hospital experience,2026-07-08
+F1233,Dermatology,City Hospital,5,Excellent treatment,2026-06-01
+F1234,Emergency,Government Hospital,2,Waiting time was high,2026-10-27
+F1235,Emergency,City Hospital,1,Long waiting time,2026-05-29
+F1236,Orthopedics,City Hospital,2,Staff support needs improvement,2026-04-30
+F1237,Cardiology,City Hospital,5,Excellent treatment,2026-06-15
+F1238,Gynecology,City Hospital,4,Good service,2026-07-19
+F1239,Emergency,Sunrise Hospital,3,Average hospital experience,2026-11-02
+F1240,Emergency,Sunrise Hospital,3,Average hospital experience,2026-09-22
+F1241,Gynecology,Sunrise Hospital,3,Average hospital experience,2026-12-11
+F1242,Cardiology,Apollo Hospital,5,Excellent treatment,2026-02-23
+F1243,Neurology,Apollo Hospital,5,Excellent hospital experience,2026-10-18
+F1244,General Medicine,City Hospital,4,Good service,2026-08-18
+F1245,Neurology,Apollo Hospital,3,Average hospital experience,2026-04-09
+F1246,Cardiology,Apollo Hospital,4,Helpful doctors and nurses,2026-09-07
+F1247,Neurology,Government Hospital,3,Average hospital experience,2026-10-13
+F1248,Neurology,City Hospital,5,Excellent treatment,2026-05-22
+F1249,Orthopedics,Apollo Hospital,3,Average hospital experience,2026-06-28
+F1250,Orthopedics,Care Hospital,2,Staff support needs improvement,2026-01-03
+F1251,Pediatrics,Sunrise Hospital,5,Excellent hospital experience,2026-07-09
+F1252,Gynecology,City Hospital,1,Very poor service,2026-11-17
+F1253,Pediatrics,Apollo Hospital,1,Very poor service,2026-01-30
+F1254,Orthopedics,Apollo Hospital,1,Not satisfied with treatment,2026-09-23
+F1255,Gynecology,Government Hospital,1,Very poor service,2026-05-16
+F1256,Dermatology,Apollo Hospital,2,Waiting time was high,2026-08-17
+F1257,Gynecology,Apollo Hospital,3,Service was satisfactory,2026-07-27
+F1258,Emergency,Sunrise Hospital,4,Helpful doctors and nurses,2026-11-10
+F1259,Gynecology,Sunrise Hospital,2,Staff support needs improvement,2026-04-23
+F1260,Cardiology,Sunrise Hospital,2,Staff support needs improvement,2026-04-18
+F1261,Pediatrics,Care Hospital,1,Not satisfied with treatment,2026-07-20
+F1262,Dermatology,Sunrise Hospital,2,Staff support needs improvement,2026-08-11
+F1263,Dermatology,Care Hospital,4,Helpful doctors and nurses,2026-07-28
+F1264,Pediatrics,Sunrise Hospital,1,Very poor service,2026-07-03
+F1265,Cardiology,City Hospital,2,Staff support needs improvement,2026-09-14
+F1266,Dermatology,Sunrise Hospital,4,Helpful doctors and nurses,2026-05-27
+F1267,Neurology,Care Hospital,4,Good service,2026-04-14
+F1268,General Medicine,Sunrise Hospital,4,Good service,2026-12-01
+F1269,Neurology,Government Hospital,2,Staff support needs improvement,2026-05-11
+F1270,Cardiology,Sunrise Hospital,3,Service was satisfactory,2025-12-29
+F1271,Gynecology,City Hospital,2,Staff support needs improvement,2026-08-18
+F1272,Pediatrics,Government Hospital,1,Not satisfied with treatment,2025-12-28
+F1273,Pediatrics,Government Hospital,4,Good service,2026-01-06
+F1274,Pediatrics,City Hospital,5,Excellent treatment,2026-02-27
+F1275,Dermatology,Sunrise Hospital,1,Not satisfied with treatment,2026-01-25
+F1276,Orthopedics,Sunrise Hospital,5,Excellent treatment,2026-11-09
+F1277,Neurology,Care Hospital,4,Helpful doctors and nurses,2026-08-13
+F1278,Dermatology,City Hospital,5,Excellent treatment,2026-07-16
+F1279,Pediatrics,Government Hospital,5,Excellent hospital experience,2026-06-27
+F1280,Neurology,City Hospital,2,Waiting time was high,2026-05-31
+F1281,General Medicine,City Hospital,4,Helpful doctors and nurses,2026-12-20
+F1282,Neurology,Sunrise Hospital,5,Excellent treatment,2026-05-21
+F1283,Pediatrics,Apollo Hospital,2,Waiting time was high,2026-06-12
+F1284,General Medicine,Sunrise Hospital,4,Good service,2026-09-18
+F1285,Cardiology,Apollo Hospital,2,Waiting time was high,2026-09-09
+F1286,Gynecology,Care Hospital,3,Average hospital experience,2026-05-25
+F1287,Neurology,City Hospital,2,Staff support needs improvement,2026-11-10
+F1288,General Medicine,Government Hospital,1,Very poor service,2026-08-01
+F1289,Gynecology,Sunrise Hospital,5,Excellent hospital experience,2026-08-22
+F1290,Cardiology,Government Hospital,1,Very poor service,2026-12-16
+F1291,General Medicine,Apollo Hospital,5,Excellent hospital experience,2026-11-29
+F1292,Neurology,Sunrise Hospital,1,Long waiting time,2026-06-11
+F1293,Dermatology,Government Hospital,3,Service was satisfactory,2026-02-14
+F1294,Orthopedics,Government Hospital,3,Service was satisfactory,2026-07-12
+F1295,Cardiology,Government Hospital,4,Helpful doctors and nurses,2026-02-11
+F1296,Gynecology,Sunrise Hospital,1,Not satisfied with treatment,2026-12-19
+F1297,General Medicine,Care Hospital,2,Staff support needs improvement,2026-12-07
+F1298,Gynecology,Care Hospital,2,Staff support needs improvement,2026-06-15
+F1299,Orthopedics,City Hospital,5,Excellent hospital experience,2026-05-23
+F1300,Emergency,City Hospital,3,Service was satisfactory,2026-12-12
+F1301,Gynecology,Sunrise Hospital,4,Good service,2026-08-23
+F1302,Gynecology,City Hospital,3,Service was satisfactory,2026-05-15
+F1303,Orthopedics,Apollo Hospital,3,Average hospital experience,2026-02-13
+F1304,General Medicine,Government Hospital,2,Staff support needs improvement,2026-04-10
+F1305,General Medicine,Sunrise Hospital,2,Waiting time was high,2026-05-06
+F1306,Pediatrics,City Hospital,2,Waiting time was high,2026-09-03
+F1307,Pediatrics,Government Hospital,4,Helpful doctors and nurses,2026-12-06
+F1308,Neurology,Sunrise Hospital,3,Average hospital experience,2026-08-30
+F1309,Gynecology,City Hospital,2,Staff support needs improvement,2026-03-22
+F1310,General Medicine,Government Hospital,2,Staff support needs improvement,2026-03-01
+F1311,Dermatology,Apollo Hospital,4,Good service,2026-01-20
+F1312,Neurology,City Hospital,3,Average hospital experience,2026-10-22
+F1313,Orthopedics,City Hospital,1,Not satisfied with treatment,2026-06-29
+F1314,Emergency,Sunrise Hospital,3,Average hospital experience,2026-10-16
+F1315,Orthopedics,Sunrise Hospital,3,Service was satisfactory,2026-11-19
+F1316,Pediatrics,Care Hospital,3,Average hospital experience,2026-06-17
+F1317,Cardiology,Care Hospital,1,Long waiting time,2026-06-01
+F1318,Neurology,Apollo Hospital,3,Service was satisfactory,2026-10-07
+F1319,Neurology,Apollo Hospital,4,Good service,2026-10-06
+F1320,Neurology,Care Hospital,5,Excellent hospital experience,2026-07-10
+F1321,Gynecology,Apollo Hospital,1,Long waiting time,2026-08-02
+F1322,Dermatology,City Hospital,3,Service was satisfactory,2025-12-25
+F1323,Orthopedics,City Hospital,2,Waiting time was high,2026-09-04
+F1324,Neurology,Apollo Hospital,4,Good service,2026-06-03
+F1325,Emergency,Sunrise Hospital,5,Excellent hospital experience,2026-06-03
+F1326,Dermatology,Sunrise Hospital,4,Good service,2026-06-25
+F1327,Neurology,Apollo Hospital,5,Excellent hospital experience,2026-07-29
+F1328,General Medicine,Apollo Hospital,5,Very friendly staff,2026-06-02
+F1329,Neurology,Sunrise Hospital,5,Excellent hospital experience,2026-11-23
+F1330,Pediatrics,Sunrise Hospital,2,Staff support needs improvement,2026-02-28
+F1331,Orthopedics,Apollo Hospital,3,Average hospital experience,2026-10-07
+F1332,General Medicine,Apollo Hospital,1,Long waiting time,2026-06-18
+F1333,Pediatrics,City Hospital,4,Good service,2026-01-07
+F1334,Pediatrics,City Hospital,3,Average hospital experience,2026-04-22
+F1335,Emergency,Care Hospital,5,Very friendly staff,2026-01-22
+F1336,Dermatology,Apollo Hospital,2,Waiting time was high,2026-02-02
+F1337,Dermatology,Sunrise Hospital,1,Long waiting time,2026-08-19
+F1338,Dermatology,City Hospital,5,Very friendly staff,2026-09-23
+F1339,Gynecology,Government Hospital,4,Good service,2026-08-02
+F1340,General Medicine,City Hospital,1,Long waiting time,2026-10-22
+F1341,Cardiology,Care Hospital,5,Excellent hospital experience,2026-08-27
+F1342,Neurology,City Hospital,5,Excellent hospital experience,2026-04-19
+F1343,Gynecology,Sunrise Hospital,2,Staff support needs improvement,2026-06-07
+F1344,General Medicine,Government Hospital,5,Excellent treatment,2026-10-17
+F1345,Dermatology,City Hospital,5,Very friendly staff,2026-09-17
+F1346,Gynecology,City Hospital,5,Excellent hospital experience,2026-03-21
+F1347,General Medicine,Apollo Hospital,5,Excellent hospital experience,2026-03-20
+F1348,Pediatrics,City Hospital,1,Not satisfied with treatment,2026-09-19
+F1349,General Medicine,City Hospital,4,Good service,2026-07-13
+F1350,Pediatrics,City Hospital,5,Excellent hospital experience,2026-09-06
+F1351,General Medicine,City Hospital,3,Service was satisfactory,2026-12-03
+F1352,Pediatrics,Sunrise Hospital,3,Average hospital experience,2026-03-17
+F1353,Cardiology,Care Hospital,2,Staff support needs improvement,2026-07-20
+F1354,Pediatrics,Care Hospital,5,Very friendly staff,2026-05-07
+F1355,Emergency,Care Hospital,3,Average hospital experience,2026-03-28
+F1356,Cardiology,Apollo Hospital,1,Very poor service,2026-01-15
+F1357,Neurology,Apollo Hospital,2,Waiting time was high,2026-10-09
+F1358,Orthopedics,Care Hospital,5,Very friendly staff,2026-03-13
+F1359,Dermatology,City Hospital,3,Service was satisfactory,2026-10-16
+F1360,Pediatrics,Sunrise Hospital,3,Service was satisfactory,2026-06-08
+F1361,Dermatology,Apollo Hospital,1,Not satisfied with treatment,2026-08-12
+F1362,Neurology,Apollo Hospital,2,Staff support needs improvement,2026-11-14
+F1363,Pediatrics,Sunrise Hospital,5,Excellent treatment,2026-01-18
+F1364,Dermatology,City Hospital,3,Average hospital experience,2026-05-12
+F1365,General Medicine,Care Hospital,1,Very poor service,2026-08-04
+F1366,General Medicine,Government Hospital,5,Excellent hospital experience,2026-05-26
+F1367,Emergency,Government Hospital,1,Very poor service,2026-06-18
+F1368,Cardiology,City Hospital,2,Staff support needs improvement,2026-08-02
+F1369,General Medicine,City Hospital,2,Waiting time was high,2026-06-10
+F1370,Gynecology,City Hospital,5,Excellent hospital experience,2026-07-17
+F1371,Neurology,Care Hospital,3,Service was satisfactory,2025-12-27
+F1372,Cardiology,Apollo Hospital,5,Very friendly staff,2026-10-31
+F1373,Emergency,Care Hospital,4,Helpful doctors and nurses,2026-09-19
+F1374,Pediatrics,Government Hospital,4,Good service,2026-02-20
+F1375,Pediatrics,Apollo Hospital,5,Excellent treatment,2025-12-20
+F1376,Neurology,City Hospital,4,Helpful doctors and nurses,2026-03-05
+F1377,Dermatology,Sunrise Hospital,2,Waiting time was high,2026-01-07
+F1378,Gynecology,Care Hospital,4,Helpful doctors and nurses,2026-06-22
+F1379,Orthopedics,Government Hospital,3,Average hospital experience,2026-05-15
+F1380,Emergency,City Hospital,3,Average hospital experience,2026-05-26
+F1381,General Medicine,Apollo Hospital,1,Not satisfied with treatment,2026-08-20
+F1382,Neurology,Care Hospital,1,Long waiting time,2026-11-07
+F1383,Pediatrics,Sunrise Hospital,1,Long waiting time,2026-05-17
+F1384,General Medicine,Sunrise Hospital,5,Excellent treatment,2026-01-04
+F1385,Cardiology,Sunrise Hospital,5,Excellent hospital experience,2026-09-14
+F1386,Orthopedics,Care Hospital,5,Excellent hospital experience,2026-06-27
+F1387,Gynecology,Apollo Hospital,5,Excellent hospital experience,2026-11-29
+F1388,Pediatrics,City Hospital,5,Very friendly staff,2026-08-27
+F1389,Emergency,City Hospital,2,Staff support needs improvement,2026-04-01
+F1390,Pediatrics,Government Hospital,4,Good service,2026-06-09
+F1391,Orthopedics,Care Hospital,3,Average hospital experience,2026-01-07
+F1392,Gynecology,Government Hospital,3,Service was satisfactory,2026-07-20
+F1393,Dermatology,Apollo Hospital,2,Staff support needs improvement,2026-12-19
+F1394,Gynecology,Care Hospital,5,Very friendly staff,2026-12-02
+F1395,Cardiology,Care Hospital,1,Long waiting time,2026-06-21
+F1396,Emergency,City Hospital,3,Average hospital experience,2026-07-21
+F1397,Dermatology,Government Hospital,3,Average hospital experience,2026-09-16
+F1398,Gynecology,Apollo Hospital,1,Very poor service,2026-05-14
+F1399,Pediatrics,Sunrise Hospital,5,Excellent treatment,2026-04-01
+F1400,Pediatrics,Government Hospital,4,Good service,2026-12-17
+F1401,Emergency,Government Hospital,4,Helpful doctors and nurses,2026-06-01
+F1402,Neurology,City Hospital,4,Helpful doctors and nurses,2026-09-18
+F1403,Pediatrics,Government Hospital,4,Helpful doctors and nurses,2026-09-29
+F1404,Orthopedics,City Hospital,1,Very poor service,2026-06-20
+F1405,Pediatrics,Sunrise Hospital,3,Service was satisfactory,2026-11-30
+F1406,Pediatrics,Apollo Hospital,3,Service was satisfactory,2026-12-04
+F1407,Dermatology,Sunrise Hospital,3,Service was satisfactory,2026-10-21
+F1408,Dermatology,Care Hospital,2,Staff support needs improvement,2026-07-07
+F1409,General Medicine,City Hospital,2,Waiting time was high,2026-10-25
+F1410,Cardiology,Apollo Hospital,2,Waiting time was high,2026-06-27
+F1411,Cardiology,Sunrise Hospital,3,Service was satisfactory,2026-05-15
+F1412,Gynecology,City Hospital,3,Service was satisfactory,2026-07-29
+F1413,Pediatrics,Care Hospital,2,Waiting time was high,2026-02-07
+F1414,General Medicine,Government Hospital,2,Waiting time was high,2026-07-30
+F1415,Gynecology,City Hospital,4,Good service,2026-09-10
+F1416,Pediatrics,Apollo Hospital,2,Waiting time was high,2026-02-21
+F1417,Cardiology,Government Hospital,2,Waiting time was high,2026-05-29
+F1418,Cardiology,Care Hospital,2,Waiting time was high,2026-05-16
+F1419,Dermatology,Sunrise Hospital,1,Not satisfied with treatment,2026-11-24
+F1420,Orthopedics,Apollo Hospital,3,Service was satisfactory,2025-12-27
+F1421,Cardiology,Care Hospital,4,Helpful doctors and nurses,2026-04-19
+F1422,General Medicine,Government Hospital,1,Long waiting time,2026-07-18
+F1423,Dermatology,Apollo Hospital,3,Service was satisfactory,2026-06-24
+F1424,Cardiology,City Hospital,1,Very poor service,2026-09-18
+F1425,Neurology,Sunrise Hospital,3,Service was satisfactory,2026-09-03
+F1426,Dermatology,Apollo Hospital,5,Very friendly staff,2026-10-30
+F1427,Emergency,Government Hospital,4,Good service,2026-06-17
+F1428,Cardiology,Care Hospital,1,Very poor service,2026-01-12
+F1429,Emergency,Care Hospital,3,Service was satisfactory,2026-06-19
+F1430,Neurology,Apollo Hospital,2,Staff support needs improvement,2026-01-22
+F1431,Pediatrics,Care Hospital,1,Very poor service,2026-10-27
+F1432,Orthopedics,Apollo Hospital,1,Not satisfied with treatment,2026-02-23
+F1433,General Medicine,Care Hospital,4,Helpful doctors and nurses,2026-10-31
+F1434,Orthopedics,Care Hospital,3,Average hospital experience,2026-04-22
+F1435,Orthopedics,Sunrise Hospital,1,Not satisfied with treatment,2026-10-16
+F1436,Emergency,Government Hospital,3,Service was satisfactory,2026-03-09
+F1437,General Medicine,Sunrise Hospital,1,Long waiting time,2026-05-11
+F1438,Cardiology,Apollo Hospital,5,Excellent hospital experience,2026-04-07
+F1439,Pediatrics,Government Hospital,3,Average hospital experience,2025-12-29
+F1440,Orthopedics,Sunrise Hospital,5,Very friendly staff,2026-11-19
+F1441,General Medicine,Apollo Hospital,5,Very friendly staff,2026-04-02
+F1442,Dermatology,Sunrise Hospital,5,Excellent hospital experience,2026-06-07
+F1443,Pediatrics,City Hospital,3,Average hospital experience,2026-09-06
+F1444,Cardiology,Care Hospital,5,Very friendly staff,2026-08-31
+F1445,Neurology,Government Hospital,5,Excellent treatment,2025-12-23
+F1446,Neurology,Care Hospital,3,Average hospital experience,2025-12-23
+F1447,Cardiology,Care Hospital,2,Waiting time was high,2026-08-28
+F1448,Pediatrics,Government Hospital,3,Average hospital experience,2026-11-30
+F1449,Orthopedics,Apollo Hospital,3,Average hospital experience,2026-11-24
+F1450,Emergency,Care Hospital,1,Long waiting time,2026-01-22
+F1451,Neurology,Apollo Hospital,3,Service was satisfactory,2026-11-08
+F1452,Emergency,City Hospital,5,Excellent hospital experience,2026-07-23
+F1453,Orthopedics,Government Hospital,1,Very poor service,2026-06-21
+F1454,General Medicine,Sunrise Hospital,3,Service was satisfactory,2026-12-12
+F1455,Orthopedics,Sunrise Hospital,5,Excellent treatment,2026-03-13
+F1456,Orthopedics,Care Hospital,3,Service was satisfactory,2026-08-05
+F1457,Orthopedics,Sunrise Hospital,2,Staff support needs improvement,2026-05-06
+F1458,General Medicine,Sunrise Hospital,2,Waiting time was high,2026-04-19
+F1459,Pediatrics,Apollo Hospital,4,Helpful doctors and nurses,2026-09-17
+F1460,Neurology,City Hospital,2,Staff support needs improvement,2026-01-23
+F1461,Dermatology,Care Hospital,2,Waiting time was high,2026-09-21
+F1462,General Medicine,Sunrise Hospital,1,Very poor service,2026-10-08
+F1463,Dermatology,City Hospital,4,Good service,2026-01-24
+F1464,General Medicine,Sunrise Hospital,1,Long waiting time,2026-02-15
+F1465,Cardiology,City Hospital,1,Very poor service,2026-10-25
+F1466,Neurology,Apollo Hospital,2,Waiting time was high,2026-11-08
+F1467,Emergency,City Hospital,1,Very poor service,2026-10-27
+F1468,Gynecology,Apollo Hospital,2,Staff support needs improvement,2026-04-19
+F1469,Pediatrics,Apollo Hospital,3,Average hospital experience,2026-04-19
+F1470,Neurology,Care Hospital,5,Excellent treatment,2025-12-31
+F1471,General Medicine,Care Hospital,1,Long waiting time,2026-11-28
+F1472,Dermatology,Apollo Hospital,1,Very poor service,2026-04-03
+F1473,Orthopedics,Sunrise Hospital,2,Staff support needs improvement,2026-12-08
+F1474,Neurology,Apollo Hospital,2,Staff support needs improvement,2026-06-23
+F1475,Pediatrics,City Hospital,1,Very poor service,2026-04-13
+F1476,Emergency,City Hospital,1,Not satisfied with treatment,2026-07-29
+F1477,Emergency,City Hospital,3,Average hospital experience,2026-10-21
+F1478,Pediatrics,Sunrise Hospital,5,Excellent hospital experience,2026-10-04
+F1479,Pediatrics,Sunrise Hospital,3,Average hospital experience,2026-02-16
+F1480,Neurology,Government Hospital,3,Average hospital experience,2026-02-04
+F1481,Emergency,Government Hospital,3,Average hospital experience,2026-04-09
+F1482,Pediatrics,Government Hospital,1,Very poor service,2026-10-05
+F1483,Gynecology,City Hospital,4,Good service,2026-05-06
+F1484,Neurology,Apollo Hospital,5,Excellent treatment,2026-05-16
+F1485,Pediatrics,Sunrise Hospital,3,Service was satisfactory,2026-10-16
+F1486,Dermatology,Sunrise Hospital,3,Service was satisfactory,2026-04-11
+F1487,Emergency,Apollo Hospital,5,Excellent hospital experience,2026-01-29
+F1488,Dermatology,Care Hospital,2,Staff support needs improvement,2026-06-07
+F1489,Gynecology,Care Hospital,5,Excellent hospital experience,2026-03-22
+F1490,General Medicine,Care Hospital,2,Staff support needs improvement,2026-06-07
+F1491,Orthopedics,City Hospital,5,Excellent treatment,2026-02-28
+F1492,Orthopedics,City Hospital,3,Service was satisfactory,2026-12-19
+F1493,Pediatrics,City Hospital,5,Excellent treatment,2026-04-22
+F1494,Pediatrics,Government Hospital,3,Service was satisfactory,2026-06-19
+F1495,Dermatology,Apollo Hospital,2,Waiting time was high,2026-03-13
+F1496,Pediatrics,City Hospital,2,Waiting time was high,2026-11-22
+F1497,Dermatology,Government Hospital,4,Good service,2026-12-07
+F1498,General Medicine,Sunrise Hospital,1,Not satisfied with treatment,2026-01-15
+F1499,Pediatrics,Government Hospital,2,Waiting time was high,2026-12-05
+F1500,General Medicine,City Hospital,1,Not satisfied with treatment,2026-08-17
+F1501,Pediatrics,Sunrise Hospital,4,Good service,2026-10-05
+F1502,Neurology,Sunrise Hospital,5,Very friendly staff,2025-12-28
+F1503,Cardiology,Government Hospital,3,Average hospital experience,2026-05-07
+F1504,Cardiology,Care Hospital,2,Waiting time was high,2026-11-20
+F1505,Cardiology,Sunrise Hospital,5,Very friendly staff,2026-09-29
+F1506,Neurology,Care Hospital,4,Helpful doctors and nurses,2026-03-12
+F1507,Pediatrics,Government Hospital,2,Waiting time was high,2026-05-18
+F1508,Pediatrics,Apollo Hospital,5,Very friendly staff,2026-06-10
+F1509,Orthopedics,Sunrise Hospital,5,Excellent treatment,2026-11-22
+F1510,General Medicine,Sunrise Hospital,5,Very friendly staff,2026-02-14
+F1511,Dermatology,Sunrise Hospital,3,Average hospital experience,2026-01-20
+F1512,Dermatology,Apollo Hospital,1,Long waiting time,2026-06-13
+F1513,General Medicine,Government Hospital,1,Not satisfied with treatment,2026-10-28
+F1514,Orthopedics,Government Hospital,3,Average hospital experience,2026-12-06
+F1515,General Medicine,Apollo Hospital,5,Excellent hospital experience,2026-10-27
+F1516,Orthopedics,Care Hospital,1,Very poor service,2026-07-15
+F1517,Neurology,City Hospital,1,Not satisfied with treatment,2026-08-19
+F1518,Gynecology,City Hospital,5,Excellent treatment,2026-11-28
+F1519,Neurology,City Hospital,3,Service was satisfactory,2026-11-03
+F1520,Orthopedics,Government Hospital,3,Service was satisfactory,2026-05-31
+F1521,General Medicine,Government Hospital,3,Service was satisfactory,2026-10-15
+F1522,Pediatrics,City Hospital,5,Excellent hospital experience,2026-10-30
+F1523,Cardiology,Government Hospital,4,Good service,2026-04-20
+F1524,Gynecology,City Hospital,2,Waiting time was high,2026-01-05
+F1525,Pediatrics,Apollo Hospital,2,Staff support needs improvement,2026-09-01
+F1526,Emergency,Government Hospital,4,Helpful doctors and nurses,2026-10-14
+F1527,Cardiology,Sunrise Hospital,5,Excellent treatment,2026-05-14
+F1528,General Medicine,Apollo Hospital,2,Staff support needs improvement,2026-02-11
+F1529,Pediatrics,Government Hospital,1,Not satisfied with treatment,2026-12-13
+F1530,General Medicine,Sunrise Hospital,1,Long waiting time,2026-04-09
+F1531,Pediatrics,City Hospital,2,Staff support needs improvement,2026-07-22
+F1532,Emergency,City Hospital,5,Excellent treatment,2026-06-17
+F1533,Gynecology,Government Hospital,2,Staff support needs improvement,2025-12-22
+F1534,Pediatrics,City Hospital,3,Service was satisfactory,2026-05-08
+F1535,Neurology,Sunrise Hospital,1,Long waiting time,2026-06-17
+F1536,Pediatrics,Sunrise Hospital,5,Very friendly staff,2026-01-06
+F1537,Emergency,Government Hospital,5,Excellent treatment,2026-02-04
+F1538,Gynecology,Government Hospital,4,Good service,2026-04-05
+F1539,Cardiology,Apollo Hospital,5,Excellent hospital experience,2026-01-25
+F1540,Pediatrics,City Hospital,5,Very friendly staff,2026-12-16
+F1541,Dermatology,City Hospital,4,Good service,2026-09-30
+F1542,General Medicine,Government Hospital,4,Helpful doctors and nurses,2026-04-28
+F1543,Gynecology,City Hospital,4,Good service,2026-01-26
+F1544,Dermatology,Sunrise Hospital,2,Waiting time was high,2026-10-26
+F1545,General Medicine,Government Hospital,4,Helpful doctors and nurses,2026-07-05
+F1546,Orthopedics,Sunrise Hospital,5,Excellent treatment,2026-04-16
+F1547,Cardiology,Care Hospital,3,Average hospital experience,2026-05-02
+F1548,Orthopedics,Government Hospital,4,Good service,2026-10-07
+F1549,Cardiology,Government Hospital,5,Very friendly staff,2026-06-09
+F1550,Cardiology,Apollo Hospital,4,Good service,2026-09-02
+F1551,Neurology,Apollo Hospital,4,Good service,2026-08-04
+F1552,Neurology,Sunrise Hospital,2,Waiting time was high,2026-11-15
+F1553,Gynecology,Sunrise Hospital,3,Average hospital experience,2025-12-21
+F1554,Cardiology,City Hospital,3,Service was satisfactory,2026-09-17
+F1555,Pediatrics,Apollo Hospital,3,Service was satisfactory,2026-07-21
+F1556,Gynecology,Care Hospital,4,Good service,2026-04-18
+F1557,Dermatology,City Hospital,4,Good service,2026-06-22
+F1558,Pediatrics,Government Hospital,1,Not satisfied with treatment,2026-01-13
+F1559,Pediatrics,Sunrise Hospital,3,Average hospital experience,2026-12-13
+F1560,General Medicine,Sunrise Hospital,4,Helpful doctors and nurses,2026-07-11
+F1561,Gynecology,Apollo Hospital,5,Excellent hospital experience,2026-12-19
+F1562,General Medicine,City Hospital,4,Good service,2026-01-27
+F1563,Pediatrics,Care Hospital,2,Staff support needs improvement,2026-05-19
+F1564,Orthopedics,Apollo Hospital,2,Waiting time was high,2026-06-25
+F1565,Cardiology,Government Hospital,3,Service was satisfactory,2026-06-17
+F1566,Gynecology,Sunrise Hospital,5,Very friendly staff,2026-10-18
+F1567,Emergency,Care Hospital,4,Helpful doctors and nurses,2026-06-23
+F1568,General Medicine,Apollo Hospital,5,Very friendly staff,2026-07-02
+F1569,Pediatrics,Care Hospital,4,Good service,2026-06-12
+F1570,Dermatology,Government Hospital,5,Excellent hospital experience,2026-05-11
+F1571,Neurology,Care Hospital,4,Good service,2026-01-30
+F1572,General Medicine,City Hospital,1,Not satisfied with treatment,2026-10-28
+F1573,Gynecology,Care Hospital,4,Good service,2026-10-28
+F1574,Cardiology,Government Hospital,4,Helpful doctors and nurses,2026-04-07
+F1575,Gynecology,Care Hospital,2,Staff support needs improvement,2026-08-28
+F1576,Gynecology,City Hospital,1,Long waiting time,2026-09-11
+F1577,Dermatology,City Hospital,4,Helpful doctors and nurses,2026-05-23
+F1578,Neurology,Government Hospital,2,Staff support needs improvement,2026-04-05
+F1579,Orthopedics,City Hospital,3,Service was satisfactory,2026-05-22
+F1580,Cardiology,Apollo Hospital,1,Long waiting time,2026-12-13
+F1581,Emergency,Government Hospital,5,Excellent treatment,2026-02-16
+F1582,Orthopedics,Care Hospital,5,Very friendly staff,2026-05-14
+F1583,Dermatology,City Hospital,2,Staff support needs improvement,2026-02-08
+F1584,Dermatology,Apollo Hospital,2,Staff support needs improvement,2026-01-29
+F1585,Pediatrics,Sunrise Hospital,3,Average hospital experience,2026-03-31
+F1586,Pediatrics,Care Hospital,1,Very poor service,2025-12-22
+F1587,Neurology,Care Hospital,5,Excellent treatment,2026-06-03
+F1588,General Medicine,City Hospital,3,Average hospital experience,2026-09-07
+F1589,Pediatrics,City Hospital,4,Good service,2026-12-15
+F1590,Cardiology,Apollo Hospital,5,Very friendly staff,2026-06-08
+F1591,Orthopedics,Apollo Hospital,3,Service was satisfactory,2026-09-16
+F1592,Orthopedics,Sunrise Hospital,2,Staff support needs improvement,2026-03-21
+F1593,General Medicine,Apollo Hospital,1,Not satisfied with treatment,2026-08-02
+F1594,General Medicine,City Hospital,1,Long waiting time,2026-01-28
+F1595,General Medicine,Apollo Hospital,5,Very friendly staff,2026-10-19
+F1596,General Medicine,City Hospital,3,Service was satisfactory,2026-09-19
+F1597,Dermatology,City Hospital,3,Service was satisfactory,2026-09-05
+F1598,General Medicine,Sunrise Hospital,1,Not satisfied with treatment,2026-05-23
+F1599,Dermatology,Sunrise Hospital,1,Long waiting time,2026-09-04
+F1600,Pediatrics,Government Hospital,4,Good service,2026-09-29
+F1601,Cardiology,City Hospital,2,Staff support needs improvement,2026-01-17
+F1602,Cardiology,Apollo Hospital,3,Service was satisfactory,2026-04-17
+F1603,Cardiology,Care Hospital,1,Very poor service,2026-09-13
+F1604,Pediatrics,Apollo Hospital,5,Very friendly staff,2026-04-02
+F1605,Cardiology,Government Hospital,1,Very poor service,2026-08-31
+F1606,Pediatrics,Government Hospital,2,Staff support needs improvement,2026-11-08
+F1607,General Medicine,Government Hospital,4,Helpful doctors and nurses,2026-09-09
+F1608,Dermatology,Care Hospital,4,Helpful doctors and nurses,2026-04-11
+F1609,Pediatrics,Apollo Hospital,2,Staff support needs improvement,2026-08-14
+F1610,Neurology,Apollo Hospital,4,Good service,2026-10-29
+F1611,Gynecology,Sunrise Hospital,4,Helpful doctors and nurses,2026-05-13
+F1612,General Medicine,Care Hospital,3,Service was satisfactory,2026-02-05
+F1613,Emergency,Government Hospital,4,Good service,2026-09-09
+F1614,Cardiology,Care Hospital,4,Helpful doctors and nurses,2026-09-26
+F1615,Neurology,Care Hospital,5,Excellent hospital experience,2026-05-25
+F1616,Dermatology,City Hospital,5,Excellent treatment,2026-06-23
+F1617,Dermatology,Apollo Hospital,2,Staff support needs improvement,2026-07-08
+F1618,Orthopedics,Government Hospital,2,Staff support needs improvement,2026-11-13
+F1619,General Medicine,City Hospital,2,Staff support needs improvement,2026-07-13
+F1620,Orthopedics,Sunrise Hospital,1,Not satisfied with treatment,2026-07-05
+F1621,General Medicine,Sunrise Hospital,3,Service was satisfactory,2026-08-23
+F1622,Orthopedics,City Hospital,5,Excellent hospital experience,2026-09-03
+F1623,General Medicine,Care Hospital,3,Service was satisfactory,2026-02-12
+F1624,Emergency,Apollo Hospital,4,Good service,2026-07-11
+F1625,Gynecology,City Hospital,1,Long waiting time,2026-04-12
+F1626,General Medicine,Sunrise Hospital,4,Good service,2026-10-20
+F1627,Dermatology,Apollo Hospital,5,Excellent hospital experience,2026-07-06
+F1628,Cardiology,Care Hospital,1,Very poor service,2026-07-28
+F1629,Pediatrics,Sunrise Hospital,4,Good service,2026-07-28
+F1630,Cardiology,Government Hospital,5,Excellent hospital experience,2026-03-25
+F1631,Gynecology,City Hospital,1,Long waiting time,2026-11-15
+F1632,Emergency,Government Hospital,3,Service was satisfactory,2026-08-02
+F1633,Emergency,Sunrise Hospital,1,Not satisfied with treatment,2026-03-11
+F1634,Neurology,Sunrise Hospital,1,Long waiting time,2026-06-02
+F1635,General Medicine,City Hospital,1,Very poor service,2026-06-12
+F1636,Pediatrics,City Hospital,1,Long waiting time,2026-12-15
+F1637,Pediatrics,City Hospital,4,Good service,2026-08-27
+F1638,Cardiology,City Hospital,3,Service was satisfactory,2026-03-20
+F1639,Cardiology,Government Hospital,1,Very poor service,2026-10-25
+F1640,Dermatology,Government Hospital,3,Average hospital experience,2026-07-05
+F1641,Gynecology,City Hospital,2,Waiting time was high,2026-02-25
+F1642,Dermatology,Sunrise Hospital,3,Average hospital experience,2026-10-06
+F1643,Orthopedics,Care Hospital,5,Very friendly staff,2026-03-25
+F1644,Emergency,Sunrise Hospital,4,Good service,2026-07-30
+F1645,Neurology,City Hospital,1,Long waiting time,2026-08-07
+F1646,Orthopedics,City Hospital,5,Excellent treatment,2026-08-18
+F1647,Orthopedics,City Hospital,4,Good service,2026-11-20
+F1648,Orthopedics,Sunrise Hospital,4,Good service,2026-06-06
+F1649,Emergency,Government Hospital,3,Service was satisfactory,2026-09-05
+F1650,General Medicine,Apollo Hospital,2,Waiting time was high,2026-04-06
+F1651,Gynecology,Care Hospital,3,Average hospital experience,2026-06-06
+F1652,General Medicine,Government Hospital,4,Helpful doctors and nurses,2026-09-15
+F1653,Neurology,Care Hospital,2,Waiting time was high,2026-01-03
+F1654,General Medicine,City Hospital,2,Waiting time was high,2026-04-28
+F1655,Pediatrics,Government Hospital,1,Very poor service,2026-04-29
+F1656,Gynecology,Government Hospital,4,Helpful doctors and nurses,2026-01-16
+F1657,General Medicine,Government Hospital,1,Long waiting time,2026-03-14
+F1658,Dermatology,Care Hospital,2,Staff support needs improvement,2026-10-04
+F1659,Cardiology,Sunrise Hospital,5,Very friendly staff,2026-07-03
+F1660,Cardiology,Sunrise Hospital,3,Service was satisfactory,2026-10-31
+F1661,Orthopedics,Sunrise Hospital,2,Waiting time was high,2026-07-23
+F1662,Gynecology,Care Hospital,5,Very friendly staff,2026-08-01
+F1663,Cardiology,Apollo Hospital,1,Very poor service,2026-01-06
+F1664,Cardiology,City Hospital,2,Staff support needs improvement,2026-10-23
+F1665,General Medicine,Government Hospital,2,Waiting time was high,2026-11-17
+F1666,Dermatology,Sunrise Hospital,5,Very friendly staff,2025-12-27
+F1667,Neurology,Sunrise Hospital,1,Very poor service,2026-08-30
+F1668,Emergency,Government Hospital,2,Staff support needs improvement,2026-09-07
+F1669,Pediatrics,Care Hospital,1,Not satisfied with treatment,2026-11-02
+F1670,Neurology,Apollo Hospital,5,Excellent treatment,2026-04-20
+F1671,General Medicine,Apollo Hospital,3,Average hospital experience,2026-01-06
+F1672,Pediatrics,City Hospital,3,Service was satisfactory,2026-05-01
+F1673,Cardiology,Apollo Hospital,4,Helpful doctors and nurses,2026-07-02
+F1674,Cardiology,Care Hospital,1,Long waiting time,2026-09-24
+F1675,Cardiology,Sunrise Hospital,4,Good service,2026-02-25
+F1676,Cardiology,City Hospital,4,Helpful doctors and nurses,2026-10-25
+F1677,Pediatrics,Apollo Hospital,2,Waiting time was high,2026-03-27
+F1678,Emergency,Sunrise Hospital,1,Long waiting time,2026-07-18
+F1679,Neurology,Sunrise Hospital,3,Service was satisfactory,2026-03-16
+F1680,Cardiology,Government Hospital,3,Service was satisfactory,2026-04-30
+F1681,Gynecology,City Hospital,3,Service was satisfactory,2026-03-30
+F1682,Cardiology,Apollo Hospital,5,Very friendly staff,2026-01-27
+F1683,Pediatrics,Government Hospital,2,Staff support needs improvement,2026-01-17
+F1684,Dermatology,Government Hospital,1,Very poor service,2026-08-17
+F1685,Dermatology,City Hospital,1,Long waiting time,2026-09-12
+F1686,Pediatrics,Government Hospital,5,Excellent hospital experience,2026-05-04
+F1687,Dermatology,Care Hospital,3,Service was satisfactory,2026-07-04
+F1688,Orthopedics,City Hospital,3,Service was satisfactory,2026-07-15
+F1689,Dermatology,Sunrise Hospital,5,Excellent hospital experience,2026-10-19
+F1690,General Medicine,City Hospital,3,Service was satisfactory,2026-07-26
+F1691,Pediatrics,Care Hospital,2,Staff support needs improvement,2026-04-26
+F1692,Pediatrics,Government Hospital,5,Very friendly staff,2026-03-10
+F1693,Neurology,City Hospital,3,Service was satisfactory,2026-11-17
+F1694,Neurology,Care Hospital,1,Very poor service,2026-08-31
+F1695,Neurology,City Hospital,1,Long waiting time,2026-04-14
+F1696,Cardiology,City Hospital,3,Service was satisfactory,2026-01-16
+F1697,Neurology,Care Hospital,2,Waiting time was high,2026-06-24
+F1698,Neurology,Apollo Hospital,1,Not satisfied with treatment,2025-12-20
+F1699,General Medicine,Government Hospital,2,Waiting time was high,2026-05-13
+F1700,Emergency,Apollo Hospital,1,Not satisfied with treatment,2026-04-22
+F1701,Dermatology,City Hospital,4,Helpful doctors and nurses,2026-05-18
+F1702,Neurology,Apollo Hospital,3,Service was satisfactory,2026-02-18
+F1703,Pediatrics,Apollo Hospital,3,Service was satisfactory,2026-02-27
+F1704,Orthopedics,Government Hospital,2,Staff support needs improvement,2026-05-21
+F1705,Gynecology,Care Hospital,1,Very poor service,2026-07-21
+F1706,General Medicine,Apollo Hospital,4,Helpful doctors and nurses,2026-05-11
+F1707,Emergency,Sunrise Hospital,3,Service was satisfactory,2026-04-07
+F1708,Dermatology,Sunrise Hospital,4,Helpful doctors and nurses,2026-04-26
+F1709,Cardiology,Sunrise Hospital,1,Very poor service,2026-03-09
+F1710,Neurology,Apollo Hospital,2,Staff support needs improvement,2026-02-09
+F1711,Neurology,City Hospital,2,Staff support needs improvement,2026-02-06
+F1712,Cardiology,Sunrise Hospital,2,Staff support needs improvement,2026-05-28
+F1713,Cardiology,Government Hospital,1,Not satisfied with treatment,2026-11-07
+F1714,General Medicine,Government Hospital,1,Not satisfied with treatment,2026-07-03
+F1715,Emergency,City Hospital,4,Good service,2026-01-01
+F1716,Cardiology,Apollo Hospital,5,Excellent hospital experience,2026-01-09
+F1717,Gynecology,Apollo Hospital,2,Waiting time was high,2026-03-08
+F1718,Neurology,City Hospital,2,Staff support needs improvement,2026-07-19
+F1719,Orthopedics,City Hospital,5,Excellent treatment,2026-01-02
+F1720,General Medicine,Care Hospital,1,Very poor service,2026-10-03
+F1721,General Medicine,Sunrise Hospital,2,Waiting time was high,2026-09-07
+F1722,Dermatology,City Hospital,5,Excellent treatment,2026-05-07
+F1723,Gynecology,Apollo Hospital,3,Average hospital experience,2026-05-27
+F1724,Gynecology,Care Hospital,5,Excellent treatment,2026-08-09
+F1725,Cardiology,Apollo Hospital,4,Good service,2026-10-07
+F1726,Orthopedics,Sunrise Hospital,2,Staff support needs improvement,2026-09-24
+F1727,General Medicine,Care Hospital,3,Service was satisfactory,2026-07-25
+F1728,Neurology,Sunrise Hospital,3,Service was satisfactory,2026-01-13
+F1729,Dermatology,Sunrise Hospital,1,Very poor service,2026-04-27
+F1730,Gynecology,City Hospital,1,Not satisfied with treatment,2026-07-28
+F1731,Neurology,City Hospital,4,Helpful doctors and nurses,2026-12-15
+F1732,Pediatrics,Sunrise Hospital,1,Not satisfied with treatment,2026-06-22
+F1733,Cardiology,Apollo Hospital,4,Helpful doctors and nurses,2026-08-01
+F1734,Orthopedics,Government Hospital,5,Excellent hospital experience,2026-04-07
+F1735,General Medicine,Apollo Hospital,5,Excellent hospital experience,2026-06-04
+F1736,Emergency,Sunrise Hospital,2,Waiting time was high,2026-06-23
+F1737,Neurology,Sunrise Hospital,3,Average hospital experience,2026-01-17
+F1738,Gynecology,Care Hospital,4,Good service,2026-06-11
+F1739,Neurology,Apollo Hospital,5,Excellent hospital experience,2025-12-23
+F1740,Emergency,Care Hospital,3,Service was satisfactory,2026-02-22
+F1741,Cardiology,Apollo Hospital,1,Very poor service,2026-11-27
+F1742,General Medicine,Sunrise Hospital,1,Not satisfied with treatment,2026-01-14
+F1743,Orthopedics,Apollo Hospital,4,Good service,2026-07-08
+F1744,Dermatology,City Hospital,2,Waiting time was high,2026-06-07
+F1745,General Medicine,City Hospital,5,Excellent hospital experience,2026-08-14
+F1746,Emergency,Care Hospital,1,Not satisfied with treatment,2026-05-08
+F1747,Emergency,City Hospital,1,Not satisfied with treatment,2026-09-22
+F1748,Pediatrics,Care Hospital,4,Good service,2026-06-10
+F1749,Gynecology,Sunrise Hospital,2,Staff support needs improvement,2026-08-13
+F1750,Pediatrics,Sunrise Hospital,2,Waiting time was high,2026-09-08
+F1751,Cardiology,City Hospital,1,Very poor service,2026-02-25
+F1752,Cardiology,Government Hospital,1,Long waiting time,2026-10-10
+F1753,General Medicine,Government Hospital,5,Excellent treatment,2026-03-16
+F1754,Orthopedics,Apollo Hospital,5,Excellent hospital experience,2026-04-10
+F1755,Emergency,Government Hospital,4,Good service,2026-04-08
+F1756,Dermatology,Sunrise Hospital,1,Very poor service,2026-05-10
+F1757,Pediatrics,Care Hospital,5,Very friendly staff,2026-11-10
+F1758,Gynecology,Apollo Hospital,1,Very poor service,2026-10-21
+F1759,Emergency,City Hospital,5,Excellent treatment,2026-03-19
+F1760,Dermatology,Government Hospital,3,Average hospital experience,2026-08-14
+F1761,General Medicine,Care Hospital,2,Waiting time was high,2026-07-26
+F1762,Neurology,Sunrise Hospital,5,Excellent hospital experience,2026-02-11
+F1763,General Medicine,Care Hospital,1,Long waiting time,2026-03-16
+F1764,Cardiology,City Hospital,3,Service was satisfactory,2026-01-20
+F1765,Orthopedics,Government Hospital,4,Good service,2026-08-09
+F1766,Emergency,City Hospital,2,Waiting time was high,2026-09-07
+F1767,Cardiology,Government Hospital,4,Good service,2026-11-13
+F1768,General Medicine,Care Hospital,4,Helpful doctors and nurses,2026-02-17
+F1769,Cardiology,City Hospital,2,Waiting time was high,2026-08-04
+F1770,Orthopedics,Government Hospital,4,Helpful doctors and nurses,2026-04-05
+F1771,Orthopedics,City Hospital,4,Good service,2026-07-18
+F1772,Dermatology,City Hospital,1,Not satisfied with treatment,2026-09-11
+F1773,Dermatology,Sunrise Hospital,4,Good service,2026-11-24
+F1774,Dermatology,Care Hospital,4,Good service,2025-12-26
+F1775,General Medicine,Care Hospital,1,Long waiting time,2026-05-10
+F1776,Emergency,Sunrise Hospital,3,Average hospital experience,2026-09-12
+F1777,General Medicine,Care Hospital,2,Waiting time was high,2026-08-24
+F1778,Cardiology,City Hospital,2,Waiting time was high,2026-05-23
+F1779,Cardiology,Apollo Hospital,1,Long waiting time,2026-11-11
+F1780,Cardiology,Government Hospital,2,Staff support needs improvement,2026-07-29
+F1781,Orthopedics,Government Hospital,5,Excellent treatment,2026-01-19
+F1782,Gynecology,City Hospital,5,Excellent hospital experience,2026-05-31
+F1783,Neurology,Care Hospital,1,Very poor service,2026-11-11
+F1784,Emergency,Apollo Hospital,4,Helpful doctors and nurses,2025-12-24
+F1785,Neurology,Apollo Hospital,3,Service was satisfactory,2026-06-16
+F1786,General Medicine,City Hospital,3,Service was satisfactory,2025-12-28
+F1787,Gynecology,Government Hospital,4,Good service,2025-12-24
+F1788,Orthopedics,Government Hospital,2,Waiting time was high,2026-10-11
+F1789,Pediatrics,City Hospital,1,Very poor service,2026-06-13
+F1790,Gynecology,City Hospital,4,Good service,2026-01-22
+F1791,Neurology,Government Hospital,4,Helpful doctors and nurses,2026-12-03
+F1792,Cardiology,Government Hospital,3,Service was satisfactory,2026-11-07
+F1793,Dermatology,Sunrise Hospital,4,Helpful doctors and nurses,2026-12-11
+F1794,Orthopedics,Sunrise Hospital,1,Very poor service,2026-08-28
+F1795,Cardiology,Government Hospital,4,Good service,2026-03-23
+F1796,Cardiology,Care Hospital,5,Very friendly staff,2026-06-25
+F1797,Orthopedics,City Hospital,3,Service was satisfactory,2026-02-21
+F1798,Dermatology,City Hospital,5,Excellent treatment,2026-05-12
+F1799,Neurology,Care Hospital,5,Very friendly staff,2026-06-05
+F1800,Neurology,Apollo Hospital,4,Helpful doctors and nurses,2026-03-02
+F1801,Pediatrics,City Hospital,4,Helpful doctors and nurses,2026-08-21
+F1802,Orthopedics,Care Hospital,3,Service was satisfactory,2026-11-07
+F1803,Dermatology,City Hospital,3,Service was satisfactory,2026-03-03
+F1804,Neurology,Care Hospital,3,Average hospital experience,2026-08-05
+F1805,Emergency,Government Hospital,1,Very poor service,2026-07-16
+F1806,Cardiology,Sunrise Hospital,4,Good service,2026-04-28
+F1807,Emergency,Sunrise Hospital,4,Good service,2026-12-02
+F1808,General Medicine,Government Hospital,4,Helpful doctors and nurses,2026-11-21
+F1809,Pediatrics,Government Hospital,1,Long waiting time,2026-05-09
+F1810,Pediatrics,Apollo Hospital,3,Average hospital experience,2026-04-11
+F1811,Cardiology,Apollo Hospital,2,Waiting time was high,2026-02-07
+F1812,Gynecology,Care Hospital,1,Long waiting time,2026-09-17
+F1813,Orthopedics,City Hospital,1,Not satisfied with treatment,2026-03-12
+F1814,Cardiology,Government Hospital,3,Average hospital experience,2026-08-11
+F1815,Emergency,City Hospital,5,Excellent treatment,2026-08-22
+F1816,General Medicine,Care Hospital,5,Excellent treatment,2026-05-07
+F1817,Emergency,Care Hospital,2,Staff support needs improvement,2026-09-07
+F1818,Dermatology,Government Hospital,4,Good service,2026-11-14
+F1819,Emergency,Government Hospital,1,Long waiting time,2026-07-06
+F1820,Neurology,Care Hospital,3,Average hospital experience,2026-04-24
+F1821,Cardiology,Government Hospital,2,Waiting time was high,2026-06-15
+F1822,General Medicine,Care Hospital,5,Excellent treatment,2026-12-07
+F1823,Emergency,Apollo Hospital,3,Service was satisfactory,2026-04-03
+F1824,Pediatrics,Sunrise Hospital,5,Excellent hospital experience,2026-12-04
+F1825,Orthopedics,Care Hospital,1,Not satisfied with treatment,2026-11-11
+F1826,Dermatology,Care Hospital,5,Excellent hospital experience,2026-02-01
+F1827,Cardiology,Care Hospital,1,Long waiting time,2026-03-25
+F1828,Gynecology,Government Hospital,5,Very friendly staff,2026-03-29
+F1829,Neurology,Apollo Hospital,2,Staff support needs improvement,2026-03-01
+F1830,Orthopedics,Sunrise Hospital,2,Staff support needs improvement,2026-06-18
+F1831,Orthopedics,Sunrise Hospital,1,Not satisfied with treatment,2025-12-31
+F1832,General Medicine,Government Hospital,4,Good service,2026-06-18
+F1833,Gynecology,Care Hospital,3,Average hospital experience,2026-01-20
+F1834,Orthopedics,Care Hospital,4,Good service,2026-05-20
+F1835,Dermatology,Care Hospital,5,Excellent hospital experience,2026-08-17
+F1836,Neurology,Government Hospital,2,Staff support needs improvement,2026-02-13
+F1837,General Medicine,Sunrise Hospital,3,Service was satisfactory,2026-10-21
+F1838,Gynecology,Apollo Hospital,5,Excellent treatment,2026-10-06
+F1839,Pediatrics,City Hospital,4,Helpful doctors and nurses,2026-12-13
+F1840,Gynecology,City Hospital,3,Average hospital experience,2026-03-12
+F1841,Cardiology,Apollo Hospital,1,Very poor service,2026-05-14
+F1842,Dermatology,Sunrise Hospital,2,Staff support needs improvement,2026-04-01
+F1843,Orthopedics,Government Hospital,2,Waiting time was high,2026-05-29
+F1844,General Medicine,City Hospital,3,Average hospital experience,2026-07-01
+F1845,Dermatology,Sunrise Hospital,3,Service was satisfactory,2026-05-05
+F1846,Pediatrics,Apollo Hospital,3,Average hospital experience,2026-04-20
+F1847,Emergency,Sunrise Hospital,2,Staff support needs improvement,2026-12-17
+F1848,Pediatrics,Care Hospital,3,Service was satisfactory,2026-05-10
+F1849,Neurology,Sunrise Hospital,1,Long waiting time,2026-08-24
+F1850,Dermatology,Government Hospital,1,Long waiting time,2026-03-07
+F1851,Pediatrics,Apollo Hospital,4,Good service,2026-07-10
+F1852,Neurology,Care Hospital,2,Staff support needs improvement,2026-05-14
+F1853,Neurology,Apollo Hospital,1,Very poor service,2026-06-26
+F1854,Gynecology,Sunrise Hospital,3,Average hospital experience,2026-08-02
+F1855,Neurology,Care Hospital,2,Waiting time was high,2026-07-26
+F1856,Neurology,Apollo Hospital,2,Waiting time was high,2026-01-13
+F1857,Pediatrics,City Hospital,2,Waiting time was high,2026-03-13
+F1858,Orthopedics,City Hospital,5,Very friendly staff,2026-03-20
+F1859,Orthopedics,Government Hospital,1,Not satisfied with treatment,2026-06-14
+F1860,Pediatrics,Sunrise Hospital,4,Helpful doctors and nurses,2026-05-07
+F1861,General Medicine,Sunrise Hospital,1,Long waiting time,2025-12-24
+F1862,General Medicine,Apollo Hospital,4,Helpful doctors and nurses,2026-08-08
+F1863,General Medicine,Apollo Hospital,1,Not satisfied with treatment,2026-06-22
+F1864,Pediatrics,Care Hospital,1,Long waiting time,2026-07-06
+F1865,General Medicine,Government Hospital,3,Average hospital experience,2026-05-02
+F1866,Emergency,Apollo Hospital,4,Good service,2026-10-30
+F1867,Pediatrics,Care Hospital,1,Long waiting time,2026-08-17
+F1868,Orthopedics,Government Hospital,2,Staff support needs improvement,2026-01-10
+F1869,Pediatrics,Sunrise Hospital,2,Staff support needs improvement,2026-04-16
+F1870,General Medicine,Care Hospital,2,Waiting time was high,2026-09-10
+F1871,General Medicine,Sunrise Hospital,1,Not satisfied with treatment,2026-05-12
+F1872,Pediatrics,City Hospital,5,Very friendly staff,2026-09-05
+F1873,Dermatology,Care Hospital,3,Average hospital experience,2026-02-09
+F1874,Pediatrics,Government Hospital,3,Average hospital experience,2026-04-17
+F1875,Gynecology,Sunrise Hospital,3,Service was satisfactory,2026-01-12
+F1876,Gynecology,Government Hospital,5,Excellent treatment,2026-06-21
+F1877,Neurology,Sunrise Hospital,2,Staff support needs improvement,2026-10-24
+F1878,Dermatology,City Hospital,3,Average hospital experience,2026-08-16
+F1879,General Medicine,Government Hospital,4,Helpful doctors and nurses,2026-07-10
+F1880,Gynecology,Care Hospital,2,Staff support needs improvement,2026-04-17
+F1881,Neurology,Government Hospital,2,Waiting time was high,2026-12-06
+F1882,Emergency,Government Hospital,4,Helpful doctors and nurses,2026-11-19
+F1883,Gynecology,Sunrise Hospital,4,Helpful doctors and nurses,2026-06-03
+F1884,Neurology,Sunrise Hospital,3,Average hospital experience,2026-11-23
+F1885,Cardiology,Government Hospital,3,Service was satisfactory,2026-01-29
+F1886,Pediatrics,Care Hospital,4,Good service,2026-08-29
+F1887,Emergency,Apollo Hospital,1,Not satisfied with treatment,2026-02-09
+F1888,Cardiology,Sunrise Hospital,5,Excellent treatment,2026-12-10
+F1889,General Medicine,City Hospital,3,Average hospital experience,2026-06-23
+F1890,Orthopedics,Apollo Hospital,3,Service was satisfactory,2026-03-21
+F1891,Pediatrics,Government Hospital,2,Staff support needs improvement,2026-07-25
+F1892,Orthopedics,City Hospital,4,Good service,2026-09-01
+F1893,General Medicine,Care Hospital,1,Long waiting time,2026-03-26
+F1894,Pediatrics,Government Hospital,4,Helpful doctors and nurses,2026-11-29
+F1895,Orthopedics,City Hospital,1,Long waiting time,2026-08-25
+F1896,Dermatology,Apollo Hospital,1,Not satisfied with treatment,2026-06-10
+F1897,General Medicine,City Hospital,3,Service was satisfactory,2026-11-07
+F1898,Pediatrics,City Hospital,1,Not satisfied with treatment,2026-12-13
+F1899,Orthopedics,Care Hospital,5,Very friendly staff,2026-06-03
+F1900,Cardiology,Government Hospital,3,Service was satisfactory,2026-05-17
+F1901,General Medicine,Government Hospital,4,Helpful doctors and nurses,2026-09-08
+F1902,Dermatology,City Hospital,4,Good service,2026-07-24
+F1903,Neurology,Sunrise Hospital,4,Helpful doctors and nurses,2026-03-08
+F1904,Orthopedics,Sunrise Hospital,5,Excellent treatment,2026-04-05
+F1905,Emergency,Care Hospital,4,Good service,2026-06-02
+F1906,Cardiology,Sunrise Hospital,4,Good service,2026-08-28
+F1907,Gynecology,Care Hospital,4,Good service,2026-06-14
+F1908,Pediatrics,City Hospital,3,Average hospital experience,2026-07-03
+F1909,Orthopedics,Sunrise Hospital,5,Excellent hospital experience,2026-09-25
+F1910,Pediatrics,Sunrise Hospital,2,Staff support needs improvement,2026-11-08
+F1911,Orthopedics,City Hospital,5,Very friendly staff,2026-03-05
+F1912,Neurology,Government Hospital,3,Average hospital experience,2026-05-24
+F1913,Dermatology,City Hospital,1,Long waiting time,2026-07-09
+F1914,Gynecology,Care Hospital,2,Staff support needs improvement,2026-03-08
+F1915,Orthopedics,Government Hospital,3,Service was satisfactory,2026-01-21
+F1916,General Medicine,City Hospital,4,Helpful doctors and nurses,2026-04-01
+F1917,Pediatrics,City Hospital,1,Very poor service,2026-06-11
+F1918,Pediatrics,Apollo Hospital,5,Very friendly staff,2026-10-19
+F1919,Dermatology,Sunrise Hospital,1,Very poor service,2026-12-01
+F1920,Pediatrics,Care Hospital,5,Very friendly staff,2026-04-15
+F1921,Neurology,City Hospital,4,Helpful doctors and nurses,2026-12-16
+F1922,Neurology,Care Hospital,3,Service was satisfactory,2026-01-08
+F1923,Pediatrics,Apollo Hospital,5,Very friendly staff,2026-06-13
+F1924,Orthopedics,Care Hospital,5,Excellent hospital experience,2026-01-04
+F1925,Neurology,Sunrise Hospital,3,Service was satisfactory,2026-03-30
+F1926,Pediatrics,Apollo Hospital,2,Staff support needs improvement,2026-07-04
+F1927,Dermatology,Apollo Hospital,1,Very poor service,2026-07-11
+F1928,Cardiology,Government Hospital,4,Good service,2026-11-16
+F1929,General Medicine,Care Hospital,2,Staff support needs improvement,2025-12-30
+F1930,Cardiology,Care Hospital,3,Service was satisfactory,2026-11-02
+F1931,General Medicine,Government Hospital,5,Excellent hospital experience,2026-10-01
+F1932,Emergency,City Hospital,5,Excellent treatment,2026-08-27
+F1933,Dermatology,Care Hospital,3,Service was satisfactory,2026-07-28
+F1934,Dermatology,Government Hospital,3,Average hospital experience,2026-02-04
+F1935,Pediatrics,City Hospital,1,Not satisfied with treatment,2026-02-20
+F1936,Pediatrics,Government Hospital,2,Waiting time was high,2026-07-30
+F1937,Dermatology,Government Hospital,2,Staff support needs improvement,2026-03-28
+F1938,Gynecology,Apollo Hospital,5,Excellent treatment,2026-01-12
+F1939,Orthopedics,City Hospital,1,Not satisfied with treatment,2026-08-24
+F1940,Pediatrics,Sunrise Hospital,2,Waiting time was high,2026-10-08
+F1941,Cardiology,Apollo Hospital,3,Service was satisfactory,2026-11-11
+F1942,Gynecology,Government Hospital,4,Helpful doctors and nurses,2026-01-14
+F1943,Orthopedics,Care Hospital,5,Very friendly staff,2026-10-21
+F1944,Gynecology,Government Hospital,4,Helpful doctors and nurses,2026-06-06
+F1945,General Medicine,Care Hospital,5,Excellent treatment,2026-07-11
+F1946,Neurology,Apollo Hospital,2,Staff support needs improvement,2026-01-30
+F1947,Gynecology,Government Hospital,5,Excellent hospital experience,2026-05-08
+F1948,Dermatology,Government Hospital,1,Very poor service,2026-03-10
+F1949,Gynecology,Government Hospital,1,Not satisfied with treatment,2026-06-16
+F1950,Orthopedics,Sunrise Hospital,4,Helpful doctors and nurses,2026-09-02
+F1951,Orthopedics,Sunrise Hospital,2,Staff support needs improvement,2026-12-15
+F1952,Cardiology,Care Hospital,5,Very friendly staff,2026-09-12
+F1953,Emergency,Government Hospital,3,Average hospital experience,2026-11-02
+F1954,Cardiology,Government Hospital,5,Excellent hospital experience,2026-08-03
+F1955,Cardiology,Government Hospital,4,Helpful doctors and nurses,2026-05-31
+F1956,Cardiology,Sunrise Hospital,1,Not satisfied with treatment,2026-03-03
+F1957,Pediatrics,Sunrise Hospital,4,Good service,2026-04-13
+F1958,Cardiology,Care Hospital,1,Not satisfied with treatment,2026-06-14
+F1959,Pediatrics,Apollo Hospital,2,Waiting time was high,2025-12-24
+F1960,Cardiology,Sunrise Hospital,4,Good service,2026-10-20
+F1961,Neurology,Apollo Hospital,3,Average hospital experience,2026-11-01
+F1962,Emergency,Apollo Hospital,3,Service was satisfactory,2026-01-10
+F1963,Dermatology,Sunrise Hospital,5,Excellent hospital experience,2026-12-13
+F1964,Orthopedics,Care Hospital,1,Very poor service,2026-11-17
+F1965,Pediatrics,Sunrise Hospital,3,Average hospital experience,2026-11-08
+F1966,Orthopedics,Care Hospital,3,Service was satisfactory,2026-02-12
+F1967,Cardiology,Government Hospital,2,Staff support needs improvement,2026-01-29
+F1968,General Medicine,Government Hospital,5,Very friendly staff,2026-06-24
+F1969,General Medicine,Care Hospital,5,Very friendly staff,2025-12-29
+F1970,General Medicine,Apollo Hospital,1,Not satisfied with treatment,2026-10-22
+F1971,Emergency,Care Hospital,1,Not satisfied with treatment,2026-09-16
+F1972,Cardiology,Apollo Hospital,1,Not satisfied with treatment,2026-09-25
+F1973,General Medicine,Apollo Hospital,3,Service was satisfactory,2026-04-29
+F1974,Neurology,City Hospital,2,Staff support needs improvement,2026-10-14
+F1975,Neurology,Apollo Hospital,3,Service was satisfactory,2026-09-20
+F1976,Orthopedics,Government Hospital,4,Good service,2026-08-27
+F1977,Neurology,Sunrise Hospital,2,Staff support needs improvement,2026-07-22
+F1978,Emergency,Care Hospital,1,Long waiting time,2026-04-14
+F1979,Gynecology,Apollo Hospital,3,Average hospital experience,2026-01-26
+F1980,Pediatrics,Care Hospital,5,Excellent hospital experience,2026-06-06
+F1981,Dermatology,Government Hospital,2,Staff support needs improvement,2025-12-26
+F1982,Neurology,City Hospital,2,Waiting time was high,2026-06-28
+F1983,Gynecology,Government Hospital,3,Average hospital experience,2026-08-31
+F1984,Pediatrics,Sunrise Hospital,1,Very poor service,2026-03-31
+F1985,Emergency,Government Hospital,4,Helpful doctors and nurses,2026-02-23
+F1986,Emergency,City Hospital,5,Excellent hospital experience,2026-12-03
+F1987,Pediatrics,Sunrise Hospital,3,Service was satisfactory,2026-12-16
+F1988,General Medicine,Apollo Hospital,3,Service was satisfactory,2026-07-01
+F1989,Gynecology,Care Hospital,3,Average hospital experience,2026-09-28
+F1990,Gynecology,Care Hospital,1,Not satisfied with treatment,2026-05-10
+F1991,Gynecology,Apollo Hospital,4,Helpful doctors and nurses,2026-05-30
+F1992,Emergency,Sunrise Hospital,3,Service was satisfactory,2026-02-16
+F1993,Orthopedics,Care Hospital,3,Average hospital experience,2026-11-30
+F1994,Neurology,Care Hospital,4,Helpful doctors and nurses,2026-05-16
+F1995,Pediatrics,Care Hospital,5,Excellent treatment,2026-12-06
+F1996,Orthopedics,Care Hospital,3,Average hospital experience,2026-02-18
+F1997,Emergency,City Hospital,2,Waiting time was high,2026-01-15
+F1998,Emergency,Sunrise Hospital,3,Service was satisfactory,2026-10-09
+F1999,Cardiology,Apollo Hospital,2,Waiting time was high,2026-04-29
+F2000,Neurology,City Hospital,2,Waiting time was high,2026-07-19

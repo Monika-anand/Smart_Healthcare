@@ -1,0 +1,501 @@
+Medicine_ID,Medicine_Name,Category,Hospital,Stock,Monthly_Demand,Expiry_Date,Supplier
+M0001,Ibuprofen,Tablet,Government Hospital,250,278,2028-10-14,MediSupply
+M0002,Ibuprofen,Tablet,Care Hospital,432,82,2029-01-22,ABC Pharma
+M0003,Azithromycin,Capsule,Care Hospital,616,77,2027-04-04,MediSupply
+M0004,Iron Tablets,Injection,Apollo Hospital,459,653,2029-01-01,HealthCare Distributors
+M0005,Paracetamol,Capsule,Sunrise Hospital,348,334,2029-04-06,MediSupply
+M0006,Insulin,Tablet,City Hospital,389,149,2027-08-07,HealthCare Distributors
+M0007,Pantoprazole,Syrup,City Hospital,747,520,2029-05-15,ABC Pharma
+M0008,Dolo,Tablet,Care Hospital,300,693,2029-07-31,HealthCare Distributors
+M0009,Azithromycin,Tablet,City Hospital,677,283,2028-08-12,HealthCare Distributors
+M0010,Vitamin C,Tablet,Sunrise Hospital,284,514,2027-03-21,HealthCare Distributors
+M0011,Pantoprazole,Syrup,Apollo Hospital,686,323,2027-06-14,ABC Pharma
+M0012,Omeprazole,Capsule,Apollo Hospital,473,438,2028-09-13,HealthCare Distributors
+M0013,Iron Tablets,Capsule,Government Hospital,863,107,2029-08-03,MediSupply
+M0014,Amoxicillin,Syrup,Sunrise Hospital,274,117,2029-04-19,MediSupply
+M0015,ORS,Syrup,Apollo Hospital,671,561,2029-07-22,Global Pharma
+M0016,Losartan,Capsule,Government Hospital,142,302,2029-06-22,HealthCare Distributors
+M0017,ORS,Injection,Care Hospital,408,420,2029-02-01,MediSupply
+M0018,Calcium Tablets,Injection,City Hospital,773,98,2027-05-20,ABC Pharma
+M0019,Omeprazole,Injection,Care Hospital,65,444,2027-06-04,Global Pharma
+M0020,Losartan,Syrup,Care Hospital,881,61,2028-08-31,ABC Pharma
+M0021,Iron Tablets,Syrup,Government Hospital,114,350,2028-11-27,Global Pharma
+M0022,Losartan,Tablet,Government Hospital,995,562,2027-06-09,MediSupply
+M0023,Ibuprofen,Syrup,Care Hospital,623,253,2028-06-01,MediSupply
+M0024,Omeprazole,Tablet,Care Hospital,331,550,2028-01-16,ABC Pharma
+M0025,Pantoprazole,Syrup,Apollo Hospital,59,296,2027-04-23,ABC Pharma
+M0026,Amlodipine,Tablet,Care Hospital,784,178,2027-03-27,MediSupply
+M0027,Amlodipine,Capsule,Government Hospital,540,671,2028-11-04,Global Pharma
+M0028,Azithromycin,Capsule,Government Hospital,408,737,2029-09-12,HealthCare Distributors
+M0029,Calcium Tablets,Injection,City Hospital,253,280,2028-03-22,ABC Pharma
+M0030,Paracetamol,Capsule,Care Hospital,225,57,2027-12-11,ABC Pharma
+M0031,Amoxicillin,Capsule,City Hospital,927,82,2028-12-23,HealthCare Distributors
+M0032,Calcium Tablets,Capsule,Government Hospital,685,547,2027-03-12,MediSupply
+M0033,Metformin,Injection,Apollo Hospital,803,534,2028-07-04,Global Pharma
+M0034,Ibuprofen,Tablet,Sunrise Hospital,362,483,2027-07-12,Global Pharma
+M0035,Amoxicillin,Tablet,City Hospital,412,795,2028-04-21,HealthCare Distributors
+M0036,Ibuprofen,Capsule,Apollo Hospital,194,599,2029-03-28,Global Pharma
+M0037,Ciprofloxacin,Capsule,Government Hospital,473,305,2027-05-22,ABC Pharma
+M0038,Iron Tablets,Tablet,City Hospital,667,603,2028-03-27,ABC Pharma
+M0039,Vitamin C,Capsule,Sunrise Hospital,497,542,2027-04-04,MediSupply
+M0040,Dolo,Tablet,Apollo Hospital,388,52,2029-06-02,Global Pharma
+M0041,Losartan,Syrup,Sunrise Hospital,713,798,2027-09-27,Global Pharma
+M0042,Azithromycin,Syrup,Apollo Hospital,991,109,2027-06-06,ABC Pharma
+M0043,Insulin,Tablet,City Hospital,598,538,2029-02-02,MediSupply
+M0044,Calcium Tablets,Tablet,Apollo Hospital,70,659,2027-02-26,ABC Pharma
+M0045,Vitamin C,Injection,City Hospital,964,633,2028-11-20,MediSupply
+M0046,Montelukast,Tablet,Care Hospital,83,479,2028-08-13,HealthCare Distributors
+M0047,Aspirin,Capsule,Government Hospital,244,321,2029-08-13,Global Pharma
+M0048,Atorvastatin,Injection,Government Hospital,951,124,2027-05-13,ABC Pharma
+M0049,Montelukast,Tablet,City Hospital,550,268,2028-04-12,HealthCare Distributors
+M0050,Pantoprazole,Tablet,Apollo Hospital,378,341,2027-05-14,MediSupply
+M0051,Iron Tablets,Syrup,Care Hospital,826,719,2028-03-22,ABC Pharma
+M0052,Iron Tablets,Syrup,City Hospital,961,187,2028-11-12,HealthCare Distributors
+M0053,Ibuprofen,Capsule,Government Hospital,288,669,2027-04-27,MediSupply
+M0054,Insulin,Capsule,Government Hospital,517,550,2029-01-02,HealthCare Distributors
+M0055,Amoxicillin,Tablet,Sunrise Hospital,849,333,2029-07-14,ABC Pharma
+M0056,Insulin,Capsule,Government Hospital,165,502,2027-01-02,Global Pharma
+M0057,Paracetamol,Tablet,City Hospital,967,757,2028-07-26,MediSupply
+M0058,Amoxicillin,Syrup,Care Hospital,565,201,2028-07-10,Global Pharma
+M0059,Amoxicillin,Syrup,Government Hospital,920,90,2027-05-09,HealthCare Distributors
+M0060,Vitamin C,Tablet,Government Hospital,798,623,2027-08-02,Global Pharma
+M0061,Metformin,Capsule,Apollo Hospital,999,231,2028-09-25,Global Pharma
+M0062,Omeprazole,Syrup,Sunrise Hospital,821,735,2027-01-24,MediSupply
+M0063,Omeprazole,Tablet,Sunrise Hospital,893,89,2027-09-29,Global Pharma
+M0064,Azithromycin,Injection,Government Hospital,312,283,2027-08-14,MediSupply
+M0065,Azithromycin,Injection,Government Hospital,285,121,2027-01-23,HealthCare Distributors
+M0066,Calcium Tablets,Injection,Care Hospital,339,78,2027-12-24,ABC Pharma
+M0067,Aspirin,Capsule,Care Hospital,985,321,2029-06-15,ABC Pharma
+M0068,Montelukast,Injection,Government Hospital,746,371,2027-04-20,Global Pharma
+M0069,Calcium Tablets,Tablet,Sunrise Hospital,921,640,2028-09-10,MediSupply
+M0070,Amoxicillin,Injection,City Hospital,532,601,2027-09-16,MediSupply
+M0071,Ciprofloxacin,Tablet,Government Hospital,638,371,2028-01-06,ABC Pharma
+M0072,Atorvastatin,Syrup,Sunrise Hospital,334,462,2029-01-05,HealthCare Distributors
+M0073,Metformin,Capsule,Sunrise Hospital,680,438,2028-07-19,MediSupply
+M0074,ORS,Syrup,Sunrise Hospital,561,50,2028-09-20,HealthCare Distributors
+M0075,Azithromycin,Injection,Care Hospital,621,720,2027-10-19,HealthCare Distributors
+M0076,Losartan,Injection,Apollo Hospital,523,534,2028-04-19,MediSupply
+M0077,Cetirizine,Syrup,Care Hospital,679,698,2028-11-03,HealthCare Distributors
+M0078,Vitamin C,Syrup,Apollo Hospital,825,253,2027-04-04,MediSupply
+M0079,Amoxicillin,Capsule,Sunrise Hospital,625,124,2027-01-24,Global Pharma
+M0080,ORS,Capsule,Sunrise Hospital,506,459,2028-02-27,MediSupply
+M0081,Paracetamol,Tablet,Sunrise Hospital,224,230,2027-05-30,Global Pharma
+M0082,Iron Tablets,Capsule,City Hospital,467,186,2027-02-19,Global Pharma
+M0083,Calcium Tablets,Syrup,Sunrise Hospital,627,786,2028-11-12,Global Pharma
+M0084,Iron Tablets,Injection,Apollo Hospital,761,536,2029-04-28,Global Pharma
+M0085,Vitamin C,Syrup,Care Hospital,496,691,2027-09-21,MediSupply
+M0086,Losartan,Tablet,Government Hospital,240,328,2027-10-07,HealthCare Distributors
+M0087,Iron Tablets,Tablet,Apollo Hospital,154,286,2027-11-22,Global Pharma
+M0088,Metformin,Capsule,City Hospital,424,467,2028-12-09,HealthCare Distributors
+M0089,Losartan,Injection,City Hospital,211,480,2028-07-07,Global Pharma
+M0090,ORS,Tablet,Care Hospital,389,538,2029-07-13,ABC Pharma
+M0091,Pantoprazole,Syrup,Sunrise Hospital,873,479,2029-08-21,MediSupply
+M0092,Vitamin C,Syrup,Sunrise Hospital,497,79,2028-05-12,Global Pharma
+M0093,Dolo,Capsule,Sunrise Hospital,941,180,2027-12-09,ABC Pharma
+M0094,Dolo,Tablet,City Hospital,658,488,2029-07-15,MediSupply
+M0095,Losartan,Capsule,City Hospital,266,438,2029-06-04,HealthCare Distributors
+M0096,Losartan,Syrup,Government Hospital,779,438,2027-08-03,HealthCare Distributors
+M0097,Ciprofloxacin,Syrup,City Hospital,481,69,2029-02-07,ABC Pharma
+M0098,Pantoprazole,Capsule,City Hospital,799,717,2029-08-30,ABC Pharma
+M0099,Paracetamol,Capsule,Apollo Hospital,859,70,2029-02-09,MediSupply
+M0100,Metformin,Injection,City Hospital,577,273,2027-08-31,Global Pharma
+M0101,Aspirin,Syrup,Apollo Hospital,620,671,2028-12-15,ABC Pharma
+M0102,Omeprazole,Syrup,City Hospital,592,76,2029-03-05,HealthCare Distributors
+M0103,Dolo,Injection,Apollo Hospital,77,656,2028-08-10,MediSupply
+M0104,Atorvastatin,Tablet,Care Hospital,801,92,2027-04-13,HealthCare Distributors
+M0105,Ciprofloxacin,Syrup,City Hospital,518,713,2028-06-27,HealthCare Distributors
+M0106,Ciprofloxacin,Injection,City Hospital,443,420,2027-01-11,Global Pharma
+M0107,Metformin,Injection,Apollo Hospital,751,584,2028-12-23,HealthCare Distributors
+M0108,Iron Tablets,Injection,Sunrise Hospital,446,798,2028-09-20,HealthCare Distributors
+M0109,Vitamin C,Tablet,Government Hospital,902,511,2027-11-25,MediSupply
+M0110,Losartan,Injection,Government Hospital,29,556,2029-02-05,HealthCare Distributors
+M0111,Amlodipine,Capsule,Government Hospital,816,314,2027-07-04,HealthCare Distributors
+M0112,Montelukast,Syrup,Care Hospital,10,579,2027-10-12,MediSupply
+M0113,Vitamin C,Injection,Sunrise Hospital,568,296,2027-03-27,Global Pharma
+M0114,Amlodipine,Injection,City Hospital,95,351,2028-10-21,MediSupply
+M0115,Vitamin C,Syrup,Care Hospital,377,534,2028-02-17,HealthCare Distributors
+M0116,Iron Tablets,Syrup,Government Hospital,719,514,2028-03-09,HealthCare Distributors
+M0117,Aspirin,Capsule,City Hospital,738,247,2027-11-08,HealthCare Distributors
+M0118,Iron Tablets,Capsule,Apollo Hospital,221,545,2027-05-01,HealthCare Distributors
+M0119,ORS,Syrup,City Hospital,852,248,2029-01-09,HealthCare Distributors
+M0120,Pantoprazole,Capsule,Government Hospital,14,775,2027-08-19,MediSupply
+M0121,Amoxicillin,Tablet,Care Hospital,299,764,2027-10-06,MediSupply
+M0122,Amlodipine,Tablet,City Hospital,587,341,2028-10-13,Global Pharma
+M0123,Losartan,Syrup,Apollo Hospital,988,102,2028-05-03,HealthCare Distributors
+M0124,Amlodipine,Tablet,City Hospital,410,553,2029-08-19,ABC Pharma
+M0125,Amoxicillin,Capsule,Apollo Hospital,830,626,2028-08-11,HealthCare Distributors
+M0126,Vitamin C,Tablet,Care Hospital,782,476,2027-03-27,MediSupply
+M0127,Calcium Tablets,Injection,Sunrise Hospital,930,503,2029-03-03,HealthCare Distributors
+M0128,ORS,Injection,Government Hospital,582,685,2029-05-28,ABC Pharma
+M0129,Ibuprofen,Capsule,Apollo Hospital,270,726,2028-09-14,ABC Pharma
+M0130,Vitamin C,Capsule,Care Hospital,76,210,2027-06-08,ABC Pharma
+M0131,Losartan,Injection,Government Hospital,33,287,2028-02-21,HealthCare Distributors
+M0132,Atorvastatin,Injection,City Hospital,703,289,2028-12-22,HealthCare Distributors
+M0133,ORS,Capsule,Sunrise Hospital,117,607,2029-03-15,MediSupply
+M0134,Metformin,Syrup,Apollo Hospital,73,111,2028-10-23,MediSupply
+M0135,Atorvastatin,Syrup,Sunrise Hospital,127,529,2029-03-20,HealthCare Distributors
+M0136,Dolo,Syrup,Care Hospital,552,555,2028-12-15,Global Pharma
+M0137,Montelukast,Tablet,Sunrise Hospital,752,380,2027-03-22,HealthCare Distributors
+M0138,Cetirizine,Capsule,Care Hospital,601,71,2027-01-25,HealthCare Distributors
+M0139,Amoxicillin,Capsule,Sunrise Hospital,531,717,2028-08-11,Global Pharma
+M0140,Aspirin,Capsule,Care Hospital,446,700,2029-07-25,Global Pharma
+M0141,Amlodipine,Syrup,Sunrise Hospital,341,378,2027-04-02,ABC Pharma
+M0142,Omeprazole,Syrup,Sunrise Hospital,710,557,2029-05-26,HealthCare Distributors
+M0143,Dolo,Tablet,Sunrise Hospital,90,372,2028-11-07,HealthCare Distributors
+M0144,Ibuprofen,Injection,Care Hospital,844,51,2027-11-26,Global Pharma
+M0145,Amoxicillin,Capsule,Care Hospital,370,687,2028-02-26,Global Pharma
+M0146,Losartan,Tablet,Apollo Hospital,273,612,2028-09-30,MediSupply
+M0147,Atorvastatin,Injection,Sunrise Hospital,124,79,2029-08-05,MediSupply
+M0148,Omeprazole,Syrup,Care Hospital,14,615,2028-12-25,Global Pharma
+M0149,Vitamin C,Tablet,Sunrise Hospital,969,170,2027-04-04,MediSupply
+M0150,Atorvastatin,Syrup,Sunrise Hospital,854,544,2028-05-23,Global Pharma
+M0151,Losartan,Capsule,Sunrise Hospital,195,663,2027-09-05,MediSupply
+M0152,Cetirizine,Syrup,Sunrise Hospital,348,569,2029-06-01,HealthCare Distributors
+M0153,Paracetamol,Syrup,Government Hospital,857,651,2029-04-18,Global Pharma
+M0154,Metformin,Injection,Care Hospital,495,403,2029-06-03,HealthCare Distributors
+M0155,Iron Tablets,Injection,Sunrise Hospital,955,379,2028-07-17,MediSupply
+M0156,Vitamin C,Injection,Apollo Hospital,876,470,2028-12-13,ABC Pharma
+M0157,Amlodipine,Injection,Sunrise Hospital,679,717,2027-11-20,MediSupply
+M0158,Amoxicillin,Capsule,Care Hospital,988,654,2028-05-20,HealthCare Distributors
+M0159,Ibuprofen,Injection,City Hospital,538,517,2029-06-07,ABC Pharma
+M0160,Metformin,Injection,Apollo Hospital,76,530,2029-01-07,HealthCare Distributors
+M0161,Montelukast,Injection,City Hospital,872,386,2027-12-11,Global Pharma
+M0162,Insulin,Injection,Care Hospital,36,682,2029-09-02,ABC Pharma
+M0163,Atorvastatin,Capsule,City Hospital,444,150,2027-08-27,ABC Pharma
+M0164,Omeprazole,Syrup,City Hospital,47,382,2028-03-28,ABC Pharma
+M0165,Pantoprazole,Syrup,Sunrise Hospital,149,300,2027-10-26,Global Pharma
+M0166,Omeprazole,Capsule,Apollo Hospital,80,674,2028-07-31,Global Pharma
+M0167,Vitamin C,Injection,Care Hospital,146,287,2028-09-24,Global Pharma
+M0168,Aspirin,Injection,Government Hospital,682,59,2028-10-13,Global Pharma
+M0169,Atorvastatin,Capsule,City Hospital,452,403,2029-07-09,HealthCare Distributors
+M0170,Ciprofloxacin,Syrup,Sunrise Hospital,865,359,2028-10-14,MediSupply
+M0171,Amlodipine,Tablet,Apollo Hospital,390,635,2028-01-27,HealthCare Distributors
+M0172,Atorvastatin,Syrup,City Hospital,849,724,2028-08-09,Global Pharma
+M0173,Paracetamol,Tablet,Care Hospital,763,558,2027-10-07,HealthCare Distributors
+M0174,Vitamin C,Syrup,Apollo Hospital,651,244,2029-03-03,HealthCare Distributors
+M0175,Metformin,Tablet,City Hospital,316,501,2028-11-23,ABC Pharma
+M0176,Pantoprazole,Capsule,City Hospital,931,352,2028-08-14,HealthCare Distributors
+M0177,Ciprofloxacin,Capsule,Apollo Hospital,135,602,2029-02-02,HealthCare Distributors
+M0178,Calcium Tablets,Syrup,Apollo Hospital,263,543,2028-06-25,HealthCare Distributors
+M0179,Insulin,Tablet,Sunrise Hospital,986,127,2029-02-01,MediSupply
+M0180,Vitamin C,Injection,Care Hospital,374,142,2029-02-09,Global Pharma
+M0181,Aspirin,Tablet,Sunrise Hospital,377,738,2027-01-13,HealthCare Distributors
+M0182,Dolo,Syrup,City Hospital,691,289,2028-08-19,Global Pharma
+M0183,Montelukast,Syrup,Care Hospital,226,713,2027-01-24,ABC Pharma
+M0184,Losartan,Syrup,Sunrise Hospital,119,193,2028-10-10,ABC Pharma
+M0185,Amoxicillin,Syrup,Sunrise Hospital,118,149,2029-08-24,MediSupply
+M0186,Iron Tablets,Capsule,Sunrise Hospital,464,429,2029-06-25,Global Pharma
+M0187,Metformin,Injection,City Hospital,853,551,2028-08-22,Global Pharma
+M0188,Aspirin,Tablet,Government Hospital,222,504,2029-08-17,Global Pharma
+M0189,Vitamin C,Syrup,City Hospital,702,426,2029-08-29,HealthCare Distributors
+M0190,Dolo,Syrup,Apollo Hospital,991,175,2027-03-02,Global Pharma
+M0191,Azithromycin,Tablet,City Hospital,805,391,2027-04-02,MediSupply
+M0192,ORS,Capsule,City Hospital,849,617,2027-05-07,MediSupply
+M0193,Azithromycin,Capsule,Government Hospital,792,201,2028-08-21,ABC Pharma
+M0194,Metformin,Capsule,Care Hospital,256,228,2027-10-09,ABC Pharma
+M0195,Paracetamol,Capsule,City Hospital,366,293,2028-11-05,HealthCare Distributors
+M0196,Omeprazole,Syrup,City Hospital,129,481,2027-01-15,ABC Pharma
+M0197,Cetirizine,Injection,Sunrise Hospital,796,420,2029-01-31,ABC Pharma
+M0198,Calcium Tablets,Capsule,Care Hospital,44,794,2028-04-05,HealthCare Distributors
+M0199,Paracetamol,Tablet,Sunrise Hospital,867,461,2028-04-12,Global Pharma
+M0200,Ibuprofen,Injection,Sunrise Hospital,75,132,2028-12-01,HealthCare Distributors
+M0201,Metformin,Tablet,Apollo Hospital,281,689,2028-09-12,HealthCare Distributors
+M0202,Montelukast,Syrup,Sunrise Hospital,517,669,2028-01-24,Global Pharma
+M0203,Ibuprofen,Capsule,Sunrise Hospital,462,283,2027-04-10,Global Pharma
+M0204,Losartan,Injection,Sunrise Hospital,747,147,2027-12-12,HealthCare Distributors
+M0205,Insulin,Syrup,Government Hospital,976,206,2028-03-11,Global Pharma
+M0206,Cetirizine,Tablet,City Hospital,442,148,2027-03-08,HealthCare Distributors
+M0207,Metformin,Tablet,Care Hospital,979,625,2029-04-09,HealthCare Distributors
+M0208,Ibuprofen,Injection,Government Hospital,894,731,2028-11-15,Global Pharma
+M0209,Amoxicillin,Syrup,Care Hospital,319,410,2029-06-05,ABC Pharma
+M0210,Calcium Tablets,Capsule,Apollo Hospital,672,543,2028-08-12,MediSupply
+M0211,Ibuprofen,Syrup,Care Hospital,376,167,2029-05-15,HealthCare Distributors
+M0212,Vitamin C,Injection,Care Hospital,997,686,2028-08-08,ABC Pharma
+M0213,Aspirin,Tablet,Apollo Hospital,279,769,2028-09-13,HealthCare Distributors
+M0214,Insulin,Syrup,City Hospital,185,196,2029-07-30,Global Pharma
+M0215,Metformin,Tablet,City Hospital,764,593,2027-03-11,MediSupply
+M0216,Ciprofloxacin,Injection,Government Hospital,161,428,2028-01-19,HealthCare Distributors
+M0217,Insulin,Tablet,City Hospital,159,211,2029-01-06,ABC Pharma
+M0218,Cetirizine,Syrup,Sunrise Hospital,677,484,2028-11-19,Global Pharma
+M0219,Losartan,Injection,Government Hospital,220,574,2028-09-11,ABC Pharma
+M0220,Ciprofloxacin,Tablet,Government Hospital,694,744,2027-12-18,Global Pharma
+M0221,Atorvastatin,Tablet,Apollo Hospital,404,663,2028-06-21,ABC Pharma
+M0222,Azithromycin,Syrup,Apollo Hospital,785,190,2027-01-06,HealthCare Distributors
+M0223,Insulin,Tablet,City Hospital,509,490,2027-10-22,MediSupply
+M0224,Dolo,Capsule,Care Hospital,572,734,2027-05-11,HealthCare Distributors
+M0225,Dolo,Tablet,Sunrise Hospital,19,520,2027-03-13,ABC Pharma
+M0226,Insulin,Injection,Care Hospital,414,776,2029-05-30,Global Pharma
+M0227,Ibuprofen,Injection,City Hospital,989,382,2027-10-22,MediSupply
+M0228,Montelukast,Injection,Government Hospital,90,497,2029-03-29,ABC Pharma
+M0229,Ciprofloxacin,Injection,Care Hospital,80,455,2027-09-05,HealthCare Distributors
+M0230,Insulin,Capsule,Government Hospital,797,222,2029-01-31,ABC Pharma
+M0231,Ibuprofen,Capsule,Government Hospital,359,794,2028-06-04,MediSupply
+M0232,Ibuprofen,Capsule,Government Hospital,202,227,2027-08-28,MediSupply
+M0233,Cetirizine,Capsule,Sunrise Hospital,475,627,2029-02-15,Global Pharma
+M0234,ORS,Syrup,Government Hospital,154,500,2028-11-26,ABC Pharma
+M0235,Losartan,Syrup,Government Hospital,605,107,2028-04-23,HealthCare Distributors
+M0236,Cetirizine,Syrup,Sunrise Hospital,462,88,2028-06-01,ABC Pharma
+M0237,Atorvastatin,Tablet,City Hospital,629,658,2028-01-11,Global Pharma
+M0238,ORS,Tablet,Sunrise Hospital,930,635,2028-04-16,MediSupply
+M0239,Montelukast,Injection,Care Hospital,154,113,2027-11-24,Global Pharma
+M0240,Insulin,Tablet,Care Hospital,661,226,2027-04-14,ABC Pharma
+M0241,Losartan,Injection,Care Hospital,535,674,2027-09-09,MediSupply
+M0242,Pantoprazole,Syrup,Sunrise Hospital,418,396,2028-01-06,ABC Pharma
+M0243,Insulin,Tablet,Government Hospital,96,621,2029-03-17,Global Pharma
+M0244,Aspirin,Capsule,Government Hospital,83,646,2027-10-16,MediSupply
+M0245,Pantoprazole,Syrup,Sunrise Hospital,132,659,2029-07-25,ABC Pharma
+M0246,Iron Tablets,Injection,Government Hospital,832,180,2027-11-12,ABC Pharma
+M0247,Ciprofloxacin,Syrup,City Hospital,371,366,2028-10-21,MediSupply
+M0248,Azithromycin,Syrup,Sunrise Hospital,196,281,2029-08-29,MediSupply
+M0249,Cetirizine,Syrup,City Hospital,519,602,2027-06-06,ABC Pharma
+M0250,Insulin,Capsule,Care Hospital,385,207,2028-11-06,MediSupply
+M0251,Montelukast,Capsule,Sunrise Hospital,44,470,2027-07-03,HealthCare Distributors
+M0252,Vitamin C,Injection,Care Hospital,291,509,2028-11-21,MediSupply
+M0253,Vitamin C,Syrup,Sunrise Hospital,925,248,2028-06-28,HealthCare Distributors
+M0254,ORS,Injection,Sunrise Hospital,787,338,2028-11-23,Global Pharma
+M0255,Calcium Tablets,Injection,Apollo Hospital,836,254,2028-05-27,MediSupply
+M0256,Aspirin,Tablet,Sunrise Hospital,895,430,2029-06-10,ABC Pharma
+M0257,Calcium Tablets,Tablet,Government Hospital,85,214,2028-12-27,HealthCare Distributors
+M0258,Calcium Tablets,Capsule,Sunrise Hospital,93,277,2028-04-03,Global Pharma
+M0259,Pantoprazole,Tablet,Sunrise Hospital,54,455,2029-06-22,HealthCare Distributors
+M0260,Dolo,Tablet,Government Hospital,229,78,2027-08-28,HealthCare Distributors
+M0261,Ibuprofen,Syrup,Apollo Hospital,140,89,2029-08-09,HealthCare Distributors
+M0262,Amlodipine,Capsule,Sunrise Hospital,459,680,2029-07-26,ABC Pharma
+M0263,Cetirizine,Tablet,Government Hospital,220,203,2029-07-14,Global Pharma
+M0264,Atorvastatin,Capsule,Government Hospital,124,98,2027-04-22,MediSupply
+M0265,Montelukast,Injection,City Hospital,113,561,2028-03-03,ABC Pharma
+M0266,Calcium Tablets,Capsule,Apollo Hospital,298,489,2028-10-07,ABC Pharma
+M0267,Pantoprazole,Capsule,Care Hospital,426,241,2028-09-19,ABC Pharma
+M0268,Pantoprazole,Tablet,Care Hospital,557,569,2028-06-18,ABC Pharma
+M0269,Amlodipine,Tablet,Sunrise Hospital,382,309,2028-02-02,ABC Pharma
+M0270,Cetirizine,Syrup,Apollo Hospital,750,722,2027-12-30,ABC Pharma
+M0271,ORS,Syrup,Apollo Hospital,45,410,2029-02-27,HealthCare Distributors
+M0272,Omeprazole,Injection,Sunrise Hospital,646,236,2029-04-11,MediSupply
+M0273,Losartan,Tablet,Government Hospital,206,94,2027-03-04,MediSupply
+M0274,Amoxicillin,Syrup,Government Hospital,527,457,2029-06-24,Global Pharma
+M0275,Amoxicillin,Capsule,Government Hospital,365,98,2027-09-15,HealthCare Distributors
+M0276,Ibuprofen,Syrup,Sunrise Hospital,910,459,2027-10-05,Global Pharma
+M0277,Dolo,Syrup,Apollo Hospital,508,758,2029-07-03,Global Pharma
+M0278,Calcium Tablets,Syrup,City Hospital,744,484,2028-01-10,ABC Pharma
+M0279,Montelukast,Capsule,Care Hospital,300,378,2028-03-14,ABC Pharma
+M0280,Insulin,Syrup,Government Hospital,456,667,2027-03-21,Global Pharma
+M0281,Losartan,Syrup,Sunrise Hospital,43,794,2027-06-18,HealthCare Distributors
+M0282,Ciprofloxacin,Syrup,City Hospital,76,737,2028-09-19,Global Pharma
+M0283,Calcium Tablets,Capsule,City Hospital,146,672,2028-01-06,Global Pharma
+M0284,Metformin,Tablet,Apollo Hospital,797,710,2027-02-03,HealthCare Distributors
+M0285,Dolo,Tablet,Care Hospital,157,745,2028-01-04,Global Pharma
+M0286,Pantoprazole,Syrup,Sunrise Hospital,781,128,2029-08-27,MediSupply
+M0287,Pantoprazole,Injection,Government Hospital,665,335,2028-06-24,MediSupply
+M0288,Ibuprofen,Tablet,Apollo Hospital,511,580,2029-09-08,Global Pharma
+M0289,Iron Tablets,Tablet,Government Hospital,793,316,2029-07-22,Global Pharma
+M0290,Montelukast,Syrup,Sunrise Hospital,204,175,2027-08-06,MediSupply
+M0291,Cetirizine,Injection,Apollo Hospital,920,780,2029-05-21,Global Pharma
+M0292,Insulin,Syrup,City Hospital,563,605,2027-03-29,HealthCare Distributors
+M0293,Atorvastatin,Capsule,Apollo Hospital,812,420,2029-06-29,MediSupply
+M0294,Azithromycin,Capsule,Apollo Hospital,809,555,2027-05-03,ABC Pharma
+M0295,Iron Tablets,Syrup,Sunrise Hospital,822,614,2028-01-03,MediSupply
+M0296,Cetirizine,Tablet,Government Hospital,407,784,2028-09-16,Global Pharma
+M0297,Ciprofloxacin,Injection,Care Hospital,75,178,2028-06-20,HealthCare Distributors
+M0298,Cetirizine,Injection,Sunrise Hospital,696,579,2028-10-17,HealthCare Distributors
+M0299,Iron Tablets,Capsule,Apollo Hospital,443,564,2027-05-10,ABC Pharma
+M0300,Ibuprofen,Capsule,Government Hospital,168,215,2029-04-29,HealthCare Distributors
+M0301,Vitamin C,Syrup,Care Hospital,916,340,2029-08-13,ABC Pharma
+M0302,Azithromycin,Syrup,Apollo Hospital,640,360,2027-09-12,ABC Pharma
+M0303,Omeprazole,Capsule,Apollo Hospital,674,689,2028-05-27,HealthCare Distributors
+M0304,ORS,Tablet,City Hospital,83,96,2029-05-10,HealthCare Distributors
+M0305,Azithromycin,Injection,Care Hospital,654,81,2028-10-26,Global Pharma
+M0306,Iron Tablets,Syrup,Government Hospital,494,300,2029-06-27,Global Pharma
+M0307,Losartan,Tablet,City Hospital,161,500,2027-10-30,Global Pharma
+M0308,Losartan,Capsule,Government Hospital,621,197,2028-05-08,HealthCare Distributors
+M0309,Insulin,Syrup,Sunrise Hospital,133,429,2029-05-30,ABC Pharma
+M0310,Vitamin C,Injection,City Hospital,273,510,2027-11-21,MediSupply
+M0311,Ibuprofen,Tablet,Government Hospital,968,443,2027-05-23,Global Pharma
+M0312,Omeprazole,Syrup,Care Hospital,738,370,2027-09-10,MediSupply
+M0313,Omeprazole,Injection,Care Hospital,478,560,2029-02-18,HealthCare Distributors
+M0314,Paracetamol,Tablet,Sunrise Hospital,517,518,2028-05-22,MediSupply
+M0315,ORS,Syrup,City Hospital,51,338,2027-08-07,Global Pharma
+M0316,Amlodipine,Syrup,Care Hospital,8,160,2028-09-01,Global Pharma
+M0317,Aspirin,Syrup,Sunrise Hospital,374,96,2027-05-16,Global Pharma
+M0318,ORS,Capsule,Government Hospital,566,345,2027-02-20,ABC Pharma
+M0319,Calcium Tablets,Injection,Care Hospital,286,688,2028-01-29,ABC Pharma
+M0320,Ibuprofen,Injection,Government Hospital,813,397,2027-05-10,HealthCare Distributors
+M0321,Metformin,Capsule,Care Hospital,521,461,2029-02-10,ABC Pharma
+M0322,Amoxicillin,Capsule,Government Hospital,823,535,2027-02-14,Global Pharma
+M0323,Montelukast,Capsule,Government Hospital,953,677,2027-05-31,HealthCare Distributors
+M0324,Dolo,Syrup,Care Hospital,344,569,2027-06-14,Global Pharma
+M0325,ORS,Syrup,Sunrise Hospital,835,67,2028-12-24,HealthCare Distributors
+M0326,Ibuprofen,Injection,Care Hospital,315,792,2027-12-04,ABC Pharma
+M0327,Amlodipine,Syrup,Care Hospital,591,283,2028-09-01,ABC Pharma
+M0328,Amlodipine,Capsule,Care Hospital,644,788,2028-08-18,Global Pharma
+M0329,Vitamin C,Tablet,Care Hospital,970,767,2027-05-30,ABC Pharma
+M0330,Paracetamol,Injection,Government Hospital,428,205,2027-07-13,Global Pharma
+M0331,Azithromycin,Injection,Care Hospital,793,676,2028-12-06,Global Pharma
+M0332,Amoxicillin,Capsule,Care Hospital,212,624,2029-06-10,HealthCare Distributors
+M0333,Amlodipine,Injection,Government Hospital,979,227,2028-11-07,Global Pharma
+M0334,Iron Tablets,Syrup,Care Hospital,362,742,2029-07-21,HealthCare Distributors
+M0335,Amlodipine,Capsule,Apollo Hospital,285,621,2028-09-14,HealthCare Distributors
+M0336,Atorvastatin,Syrup,Apollo Hospital,706,771,2027-08-17,Global Pharma
+M0337,Amlodipine,Syrup,Care Hospital,956,788,2027-11-19,HealthCare Distributors
+M0338,Ibuprofen,Injection,Sunrise Hospital,838,403,2027-10-20,MediSupply
+M0339,Amoxicillin,Syrup,City Hospital,354,502,2027-10-23,HealthCare Distributors
+M0340,Amlodipine,Capsule,Apollo Hospital,847,601,2029-02-02,HealthCare Distributors
+M0341,Iron Tablets,Syrup,Apollo Hospital,111,680,2029-08-11,MediSupply
+M0342,Amoxicillin,Capsule,Apollo Hospital,53,152,2027-09-04,Global Pharma
+M0343,Amlodipine,Tablet,Apollo Hospital,5,613,2027-12-03,MediSupply
+M0344,Amlodipine,Injection,Apollo Hospital,774,344,2028-02-19,HealthCare Distributors
+M0345,Amoxicillin,Tablet,Care Hospital,237,597,2027-10-18,ABC Pharma
+M0346,Omeprazole,Injection,Apollo Hospital,956,87,2029-07-22,Global Pharma
+M0347,Amlodipine,Capsule,Government Hospital,897,88,2029-03-15,ABC Pharma
+M0348,ORS,Tablet,Government Hospital,291,515,2027-10-31,Global Pharma
+M0349,Metformin,Injection,Government Hospital,197,165,2029-06-27,HealthCare Distributors
+M0350,Losartan,Syrup,Apollo Hospital,14,395,2027-06-14,HealthCare Distributors
+M0351,Azithromycin,Capsule,Care Hospital,876,704,2028-08-02,Global Pharma
+M0352,Ciprofloxacin,Syrup,City Hospital,410,735,2029-04-24,ABC Pharma
+M0353,Metformin,Injection,Government Hospital,958,304,2027-07-07,ABC Pharma
+M0354,Dolo,Capsule,Sunrise Hospital,771,323,2027-09-23,HealthCare Distributors
+M0355,ORS,Tablet,Government Hospital,669,418,2027-11-04,MediSupply
+M0356,Ibuprofen,Injection,Government Hospital,163,465,2027-03-03,HealthCare Distributors
+M0357,Ibuprofen,Syrup,Government Hospital,629,276,2028-12-05,MediSupply
+M0358,Metformin,Injection,Apollo Hospital,465,670,2029-09-05,HealthCare Distributors
+M0359,Iron Tablets,Injection,Care Hospital,821,730,2028-02-28,MediSupply
+M0360,Vitamin C,Tablet,Care Hospital,457,590,2029-02-17,HealthCare Distributors
+M0361,ORS,Tablet,City Hospital,848,610,2027-03-19,MediSupply
+M0362,Iron Tablets,Capsule,Apollo Hospital,335,582,2028-08-07,Global Pharma
+M0363,Azithromycin,Injection,City Hospital,920,572,2027-04-28,Global Pharma
+M0364,Amoxicillin,Injection,Apollo Hospital,525,475,2029-04-06,Global Pharma
+M0365,Amoxicillin,Injection,Government Hospital,740,72,2028-07-29,Global Pharma
+M0366,Paracetamol,Capsule,Care Hospital,74,96,2027-09-16,Global Pharma
+M0367,Cetirizine,Tablet,City Hospital,956,533,2027-12-17,ABC Pharma
+M0368,Ciprofloxacin,Capsule,Apollo Hospital,784,706,2027-10-19,Global Pharma
+M0369,Dolo,Injection,Sunrise Hospital,384,132,2028-01-17,MediSupply
+M0370,Pantoprazole,Tablet,Apollo Hospital,550,452,2028-10-29,MediSupply
+M0371,Vitamin C,Tablet,City Hospital,305,524,2029-01-13,Global Pharma
+M0372,Dolo,Capsule,Apollo Hospital,471,404,2028-06-26,MediSupply
+M0373,Azithromycin,Tablet,City Hospital,828,726,2027-10-08,Global Pharma
+M0374,Paracetamol,Capsule,Apollo Hospital,68,153,2028-09-19,ABC Pharma
+M0375,Montelukast,Tablet,Apollo Hospital,758,95,2028-03-31,Global Pharma
+M0376,Vitamin C,Capsule,City Hospital,143,565,2028-03-23,HealthCare Distributors
+M0377,ORS,Syrup,Care Hospital,612,738,2027-08-26,HealthCare Distributors
+M0378,Atorvastatin,Capsule,Care Hospital,226,473,2027-08-29,HealthCare Distributors
+M0379,Amoxicillin,Capsule,Sunrise Hospital,569,557,2027-10-07,ABC Pharma
+M0380,Dolo,Syrup,Sunrise Hospital,418,202,2027-12-17,HealthCare Distributors
+M0381,Omeprazole,Injection,Apollo Hospital,869,280,2028-01-19,HealthCare Distributors
+M0382,Metformin,Injection,City Hospital,575,472,2029-05-26,Global Pharma
+M0383,Calcium Tablets,Capsule,Sunrise Hospital,248,311,2028-07-22,MediSupply
+M0384,Cetirizine,Injection,Government Hospital,94,598,2027-12-03,MediSupply
+M0385,Aspirin,Injection,Care Hospital,617,90,2027-02-20,ABC Pharma
+M0386,ORS,Capsule,Sunrise Hospital,213,390,2027-07-10,HealthCare Distributors
+M0387,Paracetamol,Capsule,Apollo Hospital,985,170,2029-09-04,Global Pharma
+M0388,Vitamin C,Capsule,Sunrise Hospital,937,295,2029-07-23,HealthCare Distributors
+M0389,Atorvastatin,Injection,Sunrise Hospital,546,714,2029-03-03,HealthCare Distributors
+M0390,Aspirin,Syrup,Care Hospital,903,559,2027-11-10,Global Pharma
+M0391,Amlodipine,Syrup,Apollo Hospital,379,370,2027-04-09,Global Pharma
+M0392,ORS,Capsule,Apollo Hospital,16,317,2027-02-14,Global Pharma
+M0393,Metformin,Capsule,Government Hospital,235,438,2027-10-28,MediSupply
+M0394,Iron Tablets,Syrup,Government Hospital,781,550,2028-05-24,Global Pharma
+M0395,Omeprazole,Syrup,Apollo Hospital,143,787,2028-04-14,Global Pharma
+M0396,Iron Tablets,Tablet,Care Hospital,34,126,2027-07-06,ABC Pharma
+M0397,Paracetamol,Injection,Apollo Hospital,862,695,2029-02-19,MediSupply
+M0398,Metformin,Tablet,Apollo Hospital,517,516,2027-03-09,HealthCare Distributors
+M0399,Montelukast,Injection,Sunrise Hospital,16,56,2027-03-01,Global Pharma
+M0400,Paracetamol,Syrup,Care Hospital,1000,343,2027-01-11,ABC Pharma
+M0401,Ciprofloxacin,Capsule,City Hospital,940,148,2028-05-27,MediSupply
+M0402,Azithromycin,Syrup,Government Hospital,273,456,2027-09-02,ABC Pharma
+M0403,Dolo,Injection,Care Hospital,249,763,2028-01-16,MediSupply
+M0404,Cetirizine,Tablet,City Hospital,415,438,2027-11-02,Global Pharma
+M0405,Amlodipine,Tablet,City Hospital,719,225,2028-07-17,ABC Pharma
+M0406,Ciprofloxacin,Syrup,Care Hospital,1000,147,2028-05-24,ABC Pharma
+M0407,Azithromycin,Injection,Government Hospital,47,126,2027-08-22,HealthCare Distributors
+M0408,Iron Tablets,Tablet,Apollo Hospital,951,372,2029-07-07,ABC Pharma
+M0409,Azithromycin,Capsule,Sunrise Hospital,951,128,2029-09-09,HealthCare Distributors
+M0410,ORS,Capsule,Care Hospital,854,448,2027-06-14,HealthCare Distributors
+M0411,Metformin,Tablet,Care Hospital,763,404,2028-01-27,ABC Pharma
+M0412,Ciprofloxacin,Capsule,City Hospital,348,669,2027-04-09,Global Pharma
+M0413,Insulin,Tablet,Government Hospital,802,511,2029-03-01,Global Pharma
+M0414,Pantoprazole,Injection,Sunrise Hospital,190,746,2027-08-20,Global Pharma
+M0415,Montelukast,Syrup,Apollo Hospital,730,125,2027-03-27,ABC Pharma
+M0416,Metformin,Injection,Apollo Hospital,757,448,2027-09-30,HealthCare Distributors
+M0417,Ibuprofen,Tablet,City Hospital,965,365,2028-01-03,Global Pharma
+M0418,Aspirin,Tablet,Apollo Hospital,89,241,2028-01-02,Global Pharma
+M0419,Iron Tablets,Injection,City Hospital,26,141,2028-04-02,HealthCare Distributors
+M0420,Cetirizine,Syrup,Sunrise Hospital,12,348,2028-07-19,Global Pharma
+M0421,Cetirizine,Capsule,Care Hospital,533,223,2028-01-31,Global Pharma
+M0422,Metformin,Syrup,Government Hospital,274,554,2027-06-21,MediSupply
+M0423,Omeprazole,Injection,Government Hospital,431,356,2027-03-04,Global Pharma
+M0424,Cetirizine,Syrup,Government Hospital,966,302,2029-03-10,Global Pharma
+M0425,Montelukast,Capsule,Sunrise Hospital,109,188,2028-08-29,HealthCare Distributors
+M0426,Dolo,Syrup,Care Hospital,389,387,2027-01-05,Global Pharma
+M0427,Ciprofloxacin,Capsule,Government Hospital,328,667,2027-12-07,MediSupply
+M0428,Insulin,Capsule,Sunrise Hospital,991,376,2028-05-03,HealthCare Distributors
+M0429,Amlodipine,Capsule,Government Hospital,385,337,2029-01-20,Global Pharma
+M0430,Ibuprofen,Capsule,Care Hospital,558,234,2028-01-07,ABC Pharma
+M0431,Losartan,Capsule,Sunrise Hospital,816,348,2029-08-31,ABC Pharma
+M0432,Ciprofloxacin,Injection,Apollo Hospital,648,360,2029-04-16,MediSupply
+M0433,Metformin,Injection,Sunrise Hospital,75,509,2027-09-14,Global Pharma
+M0434,Dolo,Injection,Care Hospital,37,418,2028-08-17,ABC Pharma
+M0435,Vitamin C,Syrup,Apollo Hospital,662,677,2027-04-20,ABC Pharma
+M0436,Dolo,Syrup,Sunrise Hospital,108,60,2028-07-28,ABC Pharma
+M0437,Vitamin C,Capsule,Sunrise Hospital,383,450,2027-09-20,Global Pharma
+M0438,ORS,Capsule,Government Hospital,25,544,2029-02-27,ABC Pharma
+M0439,Ciprofloxacin,Tablet,City Hospital,851,797,2027-10-28,MediSupply
+M0440,Atorvastatin,Syrup,Sunrise Hospital,803,261,2027-12-21,Global Pharma
+M0441,Amlodipine,Tablet,Sunrise Hospital,739,763,2027-12-21,Global Pharma
+M0442,Cetirizine,Syrup,City Hospital,829,777,2027-11-21,ABC Pharma
+M0443,Insulin,Tablet,Apollo Hospital,952,299,2027-01-22,MediSupply
+M0444,Omeprazole,Syrup,Care Hospital,436,523,2028-07-17,MediSupply
+M0445,Dolo,Capsule,Apollo Hospital,655,723,2029-03-25,Global Pharma
+M0446,Paracetamol,Capsule,Sunrise Hospital,606,489,2028-02-08,Global Pharma
+M0447,Azithromycin,Capsule,Government Hospital,770,770,2027-01-03,ABC Pharma
+M0448,Ibuprofen,Capsule,Government Hospital,333,251,2028-08-12,Global Pharma
+M0449,Aspirin,Injection,Care Hospital,989,704,2027-04-25,HealthCare Distributors
+M0450,Dolo,Injection,Care Hospital,116,406,2028-09-01,HealthCare Distributors
+M0451,Losartan,Capsule,Government Hospital,940,679,2029-05-13,ABC Pharma
+M0452,Metformin,Syrup,City Hospital,244,362,2028-11-17,ABC Pharma
+M0453,Pantoprazole,Capsule,Care Hospital,397,478,2027-07-05,MediSupply
+M0454,Dolo,Injection,Apollo Hospital,498,700,2028-08-09,MediSupply
+M0455,Omeprazole,Injection,Government Hospital,143,241,2028-07-20,HealthCare Distributors
+M0456,Losartan,Tablet,Government Hospital,974,59,2029-05-10,Global Pharma
+M0457,Azithromycin,Injection,Care Hospital,517,718,2027-05-18,Global Pharma
+M0458,Amlodipine,Injection,Sunrise Hospital,500,221,2028-02-21,ABC Pharma
+M0459,Paracetamol,Capsule,Government Hospital,33,331,2028-07-30,MediSupply
+M0460,Atorvastatin,Capsule,Sunrise Hospital,579,557,2028-07-02,ABC Pharma
+M0461,Ibuprofen,Syrup,Care Hospital,843,425,2028-08-07,ABC Pharma
+M0462,Losartan,Capsule,Sunrise Hospital,104,719,2029-02-15,MediSupply
+M0463,Amoxicillin,Injection,Government Hospital,356,139,2027-10-30,Global Pharma
+M0464,Ibuprofen,Capsule,Apollo Hospital,830,652,2029-06-03,HealthCare Distributors
+M0465,Montelukast,Injection,Apollo Hospital,630,192,2029-05-29,MediSupply
+M0466,Azithromycin,Tablet,Care Hospital,359,595,2029-04-11,HealthCare Distributors
+M0467,Iron Tablets,Capsule,Government Hospital,720,349,2028-09-01,HealthCare Distributors
+M0468,Aspirin,Tablet,Apollo Hospital,985,471,2028-08-07,ABC Pharma
+M0469,Metformin,Capsule,Apollo Hospital,149,778,2027-10-09,HealthCare Distributors
+M0470,Vitamin C,Injection,Sunrise Hospital,145,641,2029-04-26,HealthCare Distributors
+M0471,Ciprofloxacin,Injection,Sunrise Hospital,77,698,2028-10-02,ABC Pharma
+M0472,Calcium Tablets,Syrup,Government Hospital,465,549,2028-02-15,HealthCare Distributors
+M0473,Paracetamol,Tablet,Sunrise Hospital,650,730,2028-08-16,HealthCare Distributors
+M0474,Cetirizine,Injection,Apollo Hospital,991,489,2029-05-18,MediSupply
+M0475,Aspirin,Syrup,Government Hospital,345,610,2028-05-19,MediSupply
+M0476,Amlodipine,Syrup,City Hospital,47,151,2028-07-31,Global Pharma
+M0477,Ibuprofen,Capsule,Sunrise Hospital,467,50,2027-01-15,Global Pharma
+M0478,Metformin,Syrup,Apollo Hospital,895,330,2027-07-25,ABC Pharma
+M0479,Pantoprazole,Syrup,City Hospital,380,730,2028-10-30,MediSupply
+M0480,Dolo,Syrup,Apollo Hospital,439,721,2027-02-21,ABC Pharma
+M0481,Ibuprofen,Tablet,Apollo Hospital,488,129,2028-12-19,MediSupply
+M0482,Vitamin C,Injection,City Hospital,8,762,2028-08-28,HealthCare Distributors
+M0483,Ibuprofen,Injection,Apollo Hospital,489,122,2029-04-14,MediSupply
+M0484,Cetirizine,Tablet,City Hospital,320,426,2028-01-26,HealthCare Distributors
+M0485,Dolo,Capsule,Apollo Hospital,70,593,2027-05-19,ABC Pharma
+M0486,Omeprazole,Injection,Government Hospital,739,268,2028-09-14,MediSupply
+M0487,Ciprofloxacin,Injection,Apollo Hospital,88,152,2029-07-28,MediSupply
+M0488,Ibuprofen,Injection,Government Hospital,986,489,2029-02-07,HealthCare Distributors
+M0489,Metformin,Capsule,Government Hospital,660,136,2029-03-19,MediSupply
+M0490,Montelukast,Syrup,City Hospital,868,724,2028-07-18,HealthCare Distributors
+M0491,Calcium Tablets,Capsule,Sunrise Hospital,302,711,2027-07-28,ABC Pharma
+M0492,Vitamin C,Injection,Sunrise Hospital,115,296,2029-03-11,Global Pharma
+M0493,Montelukast,Tablet,Care Hospital,910,62,2028-10-13,HealthCare Distributors
+M0494,Insulin,Capsule,Sunrise Hospital,881,632,2029-08-12,Global Pharma
+M0495,Iron Tablets,Capsule,Sunrise Hospital,977,124,2028-01-08,ABC Pharma
+M0496,Cetirizine,Tablet,Government Hospital,220,90,2028-08-22,ABC Pharma
+M0497,Dolo,Syrup,Care Hospital,785,475,2029-08-27,Global Pharma
+M0498,Dolo,Tablet,Care Hospital,550,680,2028-12-17,MediSupply
+M0499,Cetirizine,Syrup,City Hospital,523,258,2027-10-10,MediSupply
+M0500,Insulin,Injection,Care Hospital,649,715,2028-07-01,ABC Pharma

@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+plotly
+requests
+pandas
+scikit-learn==1.10.0
+joblib
+google-genai
+pypdf
+python-dotenv
