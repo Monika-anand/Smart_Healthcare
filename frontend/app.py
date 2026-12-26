@@ -2,10 +2,8 @@ import pandas as pd
 import plotly.express as px
 import requests
 import streamlit as st
-import os 
+import os
 API_URL = os.getenv("API_URL", "http://127.0.0.1:8010")
-
-API_URL = "http://127.0.0.1:8010"
 TEAL, BLUE, AMBER, ROSE, SLATE = "#0F766E", "#2563EB", "#F59E0B", "#E11D48", "#94A3B8"
 PALETTE = [TEAL, BLUE, AMBER, ROSE, "#7C3AED", "#0891B2"]
 
