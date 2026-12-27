@@ -1,8 +1,11 @@
+import hmac
+import os
+
 import pandas as pd
 import plotly.express as px
 import requests
 import streamlit as st
-import os
+
 API_URL = os.getenv("API_URL", "http://127.0.0.1:8010")
 TEAL, BLUE, AMBER, ROSE, SLATE = "#0F766E", "#2563EB", "#F59E0B", "#E11D48", "#94A3B8"
 PALETTE = [TEAL, BLUE, AMBER, ROSE, "#7C3AED", "#0891B2"]
@@ -44,6 +47,46 @@ div.stButton > button:hover, div[data-testid="stFormSubmitButton"] > button:hove
     background: #0B5F59; color: #FFFFFF;}
 </style>
 """, unsafe_allow_html=True)
+
+
+def get_password():
+    """Password from Streamlit secrets or an environment variable. Empty means no login."""
+    try:
+        return str(st.secrets["APP_PASSWORD"])
+    except Exception:
+        return os.getenv("APP_PASSWORD", "")
+
+
+def require_login():
+    """Ask for the password. If no password is set (local use), skip the login."""
+    password = get_password()
+    if not password or st.session_state.get("authenticated"):
+        return
+
+    box = st.empty()
+    with box.container():
+        left, middle, right = st.columns([1, 1.2, 1])
+        with middle:
+            st.write("")
+            st.write("")
+            with st.container(border=True):
+                st.markdown('<p class="page-title">🏥 Smart Healthcare</p>'
+                            '<p class="page-sub">Enter the password to continue</p>',
+                            unsafe_allow_html=True)
+                with st.form("login"):
+                    entered = st.text_input("Password", type="password")
+                    submitted = st.form_submit_button("Sign in")
+                if submitted and not hmac.compare_digest(entered.encode(), password.encode()):
+                    st.error("Wrong password.")
+
+    if submitted and hmac.compare_digest(entered.encode(), password.encode()):
+        st.session_state.authenticated = True
+        box.empty()
+        return
+    st.stop()
+
+
+require_login()
 
 
 def call_api(method, path, **kwargs):
@@ -121,7 +164,13 @@ with st.sidebar:
                                    "Medicine Inventory", "Patient Feedback", "AI Assistant"],
                     label_visibility="collapsed")
     st.divider()
+    if get_password() and st.button("Log out"):
+        st.session_state.logged_in = False
+        st.rerun()
     st.caption("Demo project. Not for medical decisions.")
+    if get_password() and st.button("Sign out"):
+        st.session_state.authenticated = False
+        st.rerun()
 
 
 # ---------- Pages ----------
