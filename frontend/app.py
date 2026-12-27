@@ -173,13 +173,10 @@ with st.sidebar:
                                    "Medicine Inventory", "Patient Feedback", "AI Assistant"],
                     label_visibility="collapsed")
     st.divider()
-    if get_password() and st.button("Log out"):
-        st.session_state.logged_in = False
-        st.rerun()
-    st.caption("Demo project. Not for medical decisions.")
     if get_password() and st.button("Sign out"):
         st.session_state.authenticated = False
         st.rerun()
+    st.caption("Demo project. Not for medical decisions.")
 
 
 # ---------- Pages ----------
