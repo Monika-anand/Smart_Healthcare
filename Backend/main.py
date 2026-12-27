@@ -1,4 +1,7 @@
-from fastapi import FastAPI, HTTPException
+import hmac
+import os
+
+from fastapi import Depends, FastAPI, Header, HTTPException
 from pydantic import BaseModel
 
 from db_connection import (
@@ -14,10 +17,18 @@ from model_service import predict_stay
 from Chat_service import answer_question
 
 
+def check_token(x_api_token: str = Header(default="")):
+    """Reject requests without the shared token. If API_TOKEN is not set, allow all."""
+    expected = os.getenv("API_TOKEN", "")
+    if expected and not hmac.compare_digest(x_api_token, expected):
+        raise HTTPException(status_code=401, detail="Invalid or missing token")
+
+
 app = FastAPI(
     title="Smart Healthcare API",
     description="Backend API for Healthcare Analytics",
-    version="1.0.0"
+    version="1.0.0",
+    dependencies=[Depends(check_token)]
 )
 
 

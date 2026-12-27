@@ -49,6 +49,14 @@ div.stButton > button:hover, div[data-testid="stFormSubmitButton"] > button:hove
 """, unsafe_allow_html=True)
 
 
+def get_secret(name):
+    """Read a value from Streamlit secrets or an environment variable."""
+    try:
+        return str(st.secrets[name])
+    except Exception:
+        return os.getenv(name, "")
+
+
 def get_password():
     """Password from Streamlit secrets or an environment variable. Empty means no login."""
     try:
@@ -92,6 +100,7 @@ require_login()
 def call_api(method, path, **kwargs):
     """Call the backend. Show a message and return None if it fails."""
     try:
+        kwargs["headers"] = {"X-API-Token": get_secret("API_TOKEN")}
         response = requests.request(method, f"{API_URL}{path}", **kwargs)
         response.raise_for_status()
         return response.json()
