@@ -17,7 +17,8 @@ st.markdown("""
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 html, body, [class*="css"], .stMarkdown, button, input, textarea {font-family: 'Inter', sans-serif;}
 #MainMenu, footer, [data-testid="stToolbar"], [data-testid="stDecoration"] {display: none;}
-.block-container {padding-top: 2rem; max-width: 1300px;}
+header[data-testid="stHeader"] {background: transparent;}
+.block-container {padding-top: 4.5rem; max-width: 1300px;}
 
 [data-testid="stSidebar"] {background: #0B1F33;}
 [data-testid="stSidebar"] * {color: #E2E8F0;}
