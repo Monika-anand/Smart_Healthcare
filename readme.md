@@ -57,7 +57,7 @@ Terminal 2, the frontend:
 python -m streamlit run frontend/app.py
 ```
 
-Then open http://localhost:8501. The API documentation is at http://127.0.0.1:8010/docs.
+Then open http://localhost:8501. The API documentation is at (http://127.0.0.1:8010/docs)
 
 The links only work while the matching command is running. When running locally, do not set `API_TOKEN` or `APP_PASSWORD`. Without them there is no login and no token check.
 
