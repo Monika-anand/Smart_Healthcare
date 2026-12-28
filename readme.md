@@ -2,7 +2,7 @@
 
 Healthcare analytics and AI project built with FastAPI, Streamlit, SQLite and scikit-learn.
 
-Live app: https://smarthealthcare-fmsdww349xcsqw98sqk6mh.streamlit.app/(password protected)
+Live app: https://smarthealthcare-fmsdww349xcsqw98sqk6mh.streamlit.app/ (password protected)
 
 ## Features
 
