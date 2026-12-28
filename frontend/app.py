@@ -23,9 +23,12 @@ st.set_page_config(page_title="Smart Healthcare", page_icon="🏥", layout="wide
 
 st.markdown("""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
-html, body, [class*="css"], .stMarkdown, button, input, textarea, label, p {
-    font-family: 'Plus Jakarta Sans', sans-serif;}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+html, body, .stApp, .stApp p, .stApp label, .stApp input, .stApp textarea, .stApp button,
+.stApp li, .stApp h1, .stApp h2, .stApp h3, .stApp [data-baseweb="select"],
+.stApp [data-testid="stMarkdownContainer"], .stApp [data-testid="stChatMessage"],
+.kpi, .mini, .result, .hero, .chip, .brand, .user {
+    font-family: 'Inter', sans-serif !important;}
 #MainMenu, footer, header[data-testid="stHeader"], [data-testid="stToolbar"],
 [data-testid="stDecoration"], [data-testid="stSidebar"],
 [data-testid="stSidebarCollapsedControl"], [data-testid="collapsedControl"] {display: none;}
@@ -214,7 +217,7 @@ def kpi(column, icon, label, value, note, tint="#EDE9FE", color=VIOLET):
 def style(fig, height=300):
     fig.update_layout(height=height, margin=dict(l=8, r=8, t=8, b=8),
                       paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
-                      font=dict(family="Plus Jakarta Sans, sans-serif", color="#4B4870", size=12),
+                      font=dict(family="Inter, sans-serif", color="#4B4870", size=12),
                       legend=dict(orientation="h", y=-0.12, x=0.5, xanchor="center"),
                       hoverlabel=dict(bgcolor="#15132B", font_color="#fff", bordercolor="#15132B"))
     return fig
